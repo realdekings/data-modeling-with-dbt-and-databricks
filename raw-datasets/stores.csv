@@ -1,0 +1,6 @@
+store_id,store_name,address,city,state,store_type,opened_dt,sqm
+3001,Corner Shop Market Street,14 Market Street,Lagos,Lagos,Shop,04/03/2019,180
+3002,Corner Shop Ring Road,52 Ring Road,Ibadan,Oyo,Shop,14/09/2020,140
+3003,Corner Shop Wuse,"7 Aminu Kano Crescent, Wuse II",Abuja,FCT,Shop,03/05/2021,160
+3004,Corner Shop Trans-Amadi,21 Trans-Amadi Road,Port Harcourt,Rivers,Shop,20/02/2023,120
+3005,Corner Shop Online,,,,Online,01/10/2024,

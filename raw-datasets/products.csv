@@ -1,0 +1,61 @@
+prod_id,prod_name,category,brand,size,list_price,unit_cost,is_active
+2001,Bottled water,Drinks,AquaPure,75cl,$3.00,$2.00,Y
+2002,Bread,Bakery,Corner Bakery,1 loaf,$6.60,$3.80,Y
+2003,Carrots,Vegetables,Fresh Farms,1 bunch,$3.00,$1.90,Y
+2004,Oranges,Fruit,Fresh Farms,1 bag,$4.00,$2.57,Y
+2005,Apples,Fruit,Fresh Farms,1 kg,$4.25,$2.55,Y
+2006,Sparkling water,Drinks,AquaPure,50cl,$2.50,$1.40,Y
+2007,Orange juice,Drinks,Sunvale,1 L,$6.05,$3.30,Y
+2008,Cola,Drinks,Fizzo,50cl,$2.00,$0.95,Y
+2009,Lemon soda,Drinks,Fizzo,50cl,$2.00,$0.95,Y
+2010,Malt drink,Drinks,Maltina Gold,33cl,$2.40,$1.25,Y
+2011,Energy drink,Drinks,Volt,25cl,$2.90,$1.60,Y
+2012,Green tea,Drinks,Leafline,20 bags,$4.80,$2.70,Y
+2013,Instant coffee,Drinks ,Morning Cup,100 g,$8.25,$4.60,Y
+2014,Croissant,Bakery,Corner Bakery,each,$2.40,$1.10,Y
+2015,Meat pie,Bakery,Corner Bakery,each,$3.10,$1.40,Y
+2016,Doughnut,BAKERY,Corner Bakery,each,$1.50,$0.60,Y
+2017,Chin chin,Snacks,Mama's Kitchen,250 g,$3.20,$1.70,Y
+2018,Plantain chips,Snacks,Mama's Kitchen,150 g,$2.85,$1.30,Y
+2019,Groundnuts,Snacks,Golden Field,200 g,$2.10,$1.00,Y
+2020,Biscuits,Snacks,Crunchy,pack,$1.60,$0.80,Y
+2021,Chocolate bar,Snacks,Cocoa Coast,50 g,$2.55,$1.20,Y
+2022,Popcorn,Snacks,Crunchy,100 g,$2.00,$0.90,N
+2023,Tomatoes,Vegetables,Fresh Farms,1 kg,$3.95,$2.10,Y
+2024,Onions,Vegetables,Fresh Farms,1 kg,$3.10,$1.60,Y
+2025,Peppers,vegetables,Fresh Farms,500 g,$2.65,$1.30,Y
+2026,Spinach,Vegetables,Fresh Farms,1 bunch,$2.20,$1.10,Y
+2027,Cucumber,Vegetables,Fresh Farms,each,$1.20,$0.55,Y
+2028,Bananas,Fruit ,Fresh Farms,1 bunch,$2.90,$1.60,Y
+2029,Pineapple,Fruit,Fresh Farms,each,$3.80,$2.20,Y
+2030,Watermelon,fruit,Fresh Farms,each,$6.50,$3.90,Y
+2031,Mangoes,Fruit,Fresh Farms,1 kg,$4.40,$2.60,Y
+2032,Milk,Dairy,Dairyland,1 L,$3.75,$2.20,Y
+2033,Yoghurt,DAIRY,Dairyland,500 ml,$3.40,$1.80,Y
+2034,Butter,Dairy,Dairyland,250 g,$5.40,$3.10,Y
+2035,Cheese,Dairy,Dairyland,200 g,$5.80,$3.60,Y
+2036,Eggs,Dairy,Golden Field,crate of 12,$5.70,$3.50,Y
+2037,Powdered milk,dairy,Dairyland,400 g,$9.00,$5.40,Y
+2038,Rice,Pantry,Golden Field,5 kg,$20.35,$13.20,Y
+2039,Beans,Pantry,Golden Field,2 kg,$10.80,$6.60,Y
+2040,Spaghetti,Pantry,Bella Pasta,500 g,$2.10,$1.00,Y
+2041,Instant noodles,Pantry,Quick Bowl,pack of 5,$3.65,$1.90,Y
+2042,Vegetable oil,Pantry,Golden Field,1 L,$7.05,$4.30,Y
+2043,Palm oil,Pantry,Golden Field,1 L,$6.50,$3.90,Y
+2044,Sugar,Pantry,Sweetleaf,1 kg,$2.95,$1.70,Y
+2045,Salt,Pantry,Sweetleaf,500 g,$0.90,$0.40,Y
+2046,Garri,Pantry,Golden Field,2 kg,$5.05,$2.90,Y
+2047,Tomato paste,Pantry,Bella Pasta,400 g,$2.55,$1.30,Y
+2048,Seasoning cubes,Pantry,Mama's Kitchen,pack of 50,$3.40,$1.90,Y
+2049,Oats,Pantry,Morning Cup,500 g,$4.20,$2.50,Y
+2050,Washing powder,Household,Brightwash,1 kg,$5.30,$2.90,Y
+2051,Dish soap,Household,Brightwash,500 ml,$2.60,$1.40,Y
+2052,Toilet roll,Household,Softy,pack of 4,$4.30,$2.30,Y
+2053,Bin bags,household,Brightwash,pack of 20,$2.80,$1.50,Y
+2054,Matches,HOUSEHOLD,Brightwash,pack of 10,$0.80,$0.35,N
+2055,Batteries,Household,Volt,pack of 4,$4.50,$2.60,Y
+2056,Toothpaste,Personal care,Smile,100 ml,$2.90,$1.50,Y
+2057,Bar soap,Personal care,Smile,each,$1.20,$0.55,Y
+2058,Body lotion,Personal care,Smile,400 ml,$6.15,$3.20,Y
+2059,Shampoo,Personal care,Smile,250 ml,$4.70,$2.70,Y
+2060,Hand sanitiser,Personal care,Smile,100 ml,$2.10,$1.00,Y

@@ -1,0 +1,1201 @@
+cust_id,full_name,dob,gender,email,phone,city,segment,signup_dt,signup_channel,updated_at
+1001,Ada Okafor,14/03/1996,F,ada.okafor@example.com,+2345555822620,Lagos,Loyal,2023-06-14,In store,2023-06-14 14:42:00
+1002,Tunde Adeyemi,02/07/1991,m,tunde.adeyemi@example.net,+2345558063049,Ibadan,Regular,2024-02-09,App,2024-02-09 16:30:00
+1003,Grace Bello,19/01/1984,f,grace.bello@example.com,+234 555 444 6009,Abuja,Loyal,2022-11-30,In store,2022-11-30 20:07:00
+1004,Tunde Okonkwo,30/09/1988,M,tunde.okonkwo@example.org,+2345556638246,Lagos,Regular,2025-05-10,App,2025-05-10 09:15:00
+1005,Lanre Okoro,15/04/2006,M,lanre.okoro@example.org,05555767861,Lagos,New,2026-10-04,In store,2026-10-04 16:05:00
+1006,Ahmed Oyelaran,15/03/1985,M,ahmed.oyelaran@example.org,+2345552155460,Ibadan,New,2022-11-30,In store,2022-11-30 13:50:00
+1007,Segun Danjuma,19/10/1964,M,segun.danjuma@example.net,+2345556711961,Abuja,New,2022-02-12,App,2022-02-12 18:36:00
+1008,Oluchi Adeyemi,05/07/1980,F,oluchi.adeyemi@example.org,05559567522,Abuja,Regular,2023-05-03,In store,2023-05-03 20:52:00
+1009,Hauwa Ibrahim,04/01/2002,F,hauwa.ibrahim@example.com,05557014096,Abuja,New,2026-08-18,In store,2026-08-18 14:11:00
+1010,Bayo Oyelaran,28/05/1988,M,bayo.oyelaran@example.org,05552741244,Port Harcourt,New,2025-12-11,App,2025-12-11 13:59:00
+1011,Ifeoma Obi,29/01/1996,Female,ifeoma.obi@example.org,+234 555 429 3680,Port Harcourt,New,2026-08-28,In store,2026-08-28 13:37:00
+1012,Ngozi Lawal,13/07/1979,F,ngozi.lawal@example.org,+234 555 782 3422,Abuja,New,2022-02-22,In store,2022-02-22 10:11:00
+1013,Ngozi Danjuma,10/10/1995,F,ngozi.danjuma@example.com,05553025015,Lagos,Regular,2022-06-11,In store,2022-06-11 15:50:00
+1014,Usman Chukwu,16/05/1997,Male, usman.chukwu@example.org ,+234 555 887 1231,Ibadan,New,2026-07-19,In store,2026-07-19 08:49:00
+1015,Nnamdi Mohammed,17/03/1959,Male,nnamdi.mohammed@example.com,+234 555 216 7528,Abuja,New,2021-05-01,In store,2021-05-01 12:25:00
+1016,Tobi Ibrahim,11/12/1966,Male,tobi.ibrahim@example.net,+2345554472442,Abuja,Loyal,2023-07-08,In store,2023-07-08 16:31:00
+1017,Hauwa Salami,08/06/1994,F,hauwa.salami@example.com,05559471695,Port Harcourt,New,2025-08-05,In store,2025-08-05 13:04:00
+1018,Chioma Effiong,13/01/1995,F,chioma.effiong@example.com,+234 555 290 7759,Port Harcourt,Regular,2025-05-24,In store,2025-05-24 17:54:00
+1019,Uche Etim,26/08/1998,Female,uche.etim@example.com,05552404417,Ibadan,New,2026-01-07,App,2026-01-07 13:37:00
+1020,Funke Obi,24/12/1993,Female,funke.obi@example.org,+2345554654894,Lagos,New,2026-03-04,In store,2026-03-04 13:07:00
+1021,Tolu Eze,15/02/1978,F,tolu.eze@example.org,05556784532,Ibadan,New,2025-09-20,App,2025-09-20 19:58:00
+1022,Gbenga Etim,11/10/2002,M,gbenga.etim@example.net,05555822144,Port Harcourt,Loyal,2023-04-05,In store,2023-04-05 18:01:00
+1023,Usman Bello,05/11/1974,M,usman.bello@example.org,05556304273,Lagos,New,2023-08-06,App,2023-08-06 12:45:00
+1024,Bayo Akinola,23/04/1994,M,bayo.akinola@example.com,+234 555 161 8653,Ibadan,Regular,2023-10-01,In store,2023-10-01 15:31:00
+1025,Ada Chukwu,30/07/1985,F,ada.chukwu@example.org,+234 555 111 3315,Port Harcourt,Loyal,2024-09-25,In store,2024-09-25 08:45:00
+1026,Ese Okafor,25/10/1985,Female,Ese.Okafor@example.com,+2345555566275,Ibadan,Loyal,2023-04-29,In store,2023-04-29 16:11:00
+1027,Yetunde Obi,21/09/1996,f,yetunde.obi@example.org,+2345553355325,Lagos,New,2026-04-16,In store,2026-04-16 08:59:00
+1028,Bayo Ajayi,08/08/1974,M,bayo.ajayi@example.net,+2345558574765,Abuja,Regular,2022-07-08,In store,2022-07-08 10:43:00
+1029,Amaka Oyelaran,09/01/1973,f,amaka.oyelaran@example.org,05555826674,Lagos,Regular,2021-11-21,In store,2021-11-21 12:29:00
+1030,Temitope Nnaji,03/05/1991,F,temitope.nnaji@example.org,+234 555 614 8681,Lagos,New,2026-01-18,App,2026-01-18 18:04:00
+1031,Grace Nnaji,15/09/1968,F, grace.nnaji@example.net ,+2345559184832,Lagos,New,2026-09-14,In store,2026-09-14 17:31:00
+1032,Chioma Danjuma,11/05/1998,f,chioma.danjuma@example.com,+234 555 867 5915,Abuja,Loyal,2022-10-11,In store,2022-10-11 13:10:00
+1033,Ada Akinola,01/02/1974,Female,ada.akinola@example.net,+234 555 724 6171,Lagos,New,2026-07-05,Website,2026-07-05 16:34:00
+1034,Efosa Eze,14/07/1966,Male,EFOSA.EZE@EXAMPLE.ORG,05556791291,Lagos,Regular,2024-08-24,Website,2024-08-24 11:48:00
+1035,Dayo Okoro,02/08/1980,M,dayo.okoro@example.org,+234 555 100 1560,Abuja,New,2022-12-24,App,2022-12-24 19:28:00
+1036,Kemi Onyeka,02/01/2003,F,kemi.onyeka@example.net,+234 555 388 1441,Abuja,Loyal,2025-01-30,App,2025-01-30 14:01:00
+1037,Efosa Adebayo,22/04/2004,M,efosa.adebayo@example.org,+234 555 201 7776,Port Harcourt,Regular,2022-05-28,In store,2022-05-28 15:34:00
+1038,Kelechi Ajayi,21/04/1982,M,kelechi.ajayi@example.net,05557107721,Port Harcourt,New,2026-04-12,In store,2026-04-12 13:09:00
+1039,Esther Abubakar,25/07/2001,F,esther.abubakar@example.com,+234 555 575 1006,Abuja,Regular,2022-04-02,App,2022-04-02 10:55:00
+1040,Chioma Ajayi,06/06/1976,Female,chioma.ajayi@example.net,05551626610,lagos,Loyal,2022-12-02,In store,2022-12-02 20:56:00
+1041,Damilola Yusuf,21/02/2006,f,damilola.yusuf@example.com,+234 555 743 3509,Ibadan,New,2026-08-04,Website,2026-08-04 17:11:00
+1042,Blessing Bakare,01/04/1969,F,blessing.bakare@example.net,+234 555 869 7747,Abuja,New,2026-02-19,In store,2026-02-19 12:59:00
+1043,Folake Okafor,21/06/1988,F,folake.okafor@example.net,+234 555 658 7273,Abuja,Regular,2023-03-15,In store,2023-03-15 10:33:00
+1044,Ikenna Akinola,08/11/2000,M,ikenna.akinola@example.org,+2345558905605,Abuja,New,2026-02-16,In store,2026-02-16 19:01:00
+1045,Wale Fashola,21/06/1988,M,wale.fashola@example.org,+234 555 577 2331,Ibadan,New,2026-01-06,In store,2026-01-06 19:23:00
+1046,Joy Nwachukwu,03/02/1997,Female,joy.nwachukwu@example.com,+234 555 536 8661,Lagos,Regular,2023-10-10,In store,2023-10-10 09:57:00
+1047,Victor Ogbu,10/06/2001,M,VICTOR.OGBU@EXAMPLE.ORG,+2345552298514,Port Harcourt,Regular,2021-05-24,App,2021-05-24 16:10:00
+1048,Sade Yusuf,04/06/1981,F,sade.yusuf@example.com,+234 555 149 6290,Abuja,New,2025-09-09,App,2025-09-09 09:18:00
+1049,Tolu Afolabi,31/12/2004,f,Tolu.Afolabi@example.com,05555416913,Lagos,Regular,2022-02-14,In store,2022-02-14 15:24:00
+1050,Gbenga Ogunleye,12/01/2000,M,gbenga.ogunleye@example.org,+2345555527002,Abuja,Regular,2022-03-30,In store,2022-03-30 12:11:00
+1051,Joy Adebayo,03/10/1965,F,JOY.ADEBAYO@EXAMPLE.ORG,05556006083,Lagos,Loyal,2024-05-28,In store,2024-05-28 12:57:00
+1052,Nneka Uzor,16/12/1970,F,nneka.uzor@example.com,+234 555 113 5543,Port Harcourt,Regular,2025-04-03,In store,2025-04-03 16:40:00
+1053,Bayo Nnaji,28/05/1967,m,bayo.nnaji@example.net,05558106514, Lagos,Regular,2021-04-03,In store,2021-04-03 14:07:00
+1054,Segun Okeke,25/07/1965,M,segun.okeke@example.org,+2345551456904,Abuja,Loyal,2021-06-29,In store,2021-06-29 13:34:00
+1055,Ikenna Abubakar,21/03/1995,Male,ikenna.abubakar@example.com,+2345553487541,Lagos,Regular,2023-08-08,In store,2023-08-08 18:53:00
+1056,Temitope Okeke,12/03/1958,F,temitope.okeke@example.com,+234 555 906 4507,Ibadan,Regular,2024-03-26,App,2024-03-26 11:09:00
+1057,Blessing Aminu,23/03/1990,f,blessing.aminu@example.net,+2345554063901,Lagos,Regular,2023-04-02,In store,2023-04-02 14:13:00
+1058,Ebere Yusuf,25/02/2004,F,ebere.yusuf@example.net,+234 555 567 1996,Ibadan,New,2025-11-16,App,2025-11-16 08:51:00
+1059,Bisi Ajayi,09/07/1997,F,bisi.ajayi@example.net,+2345559183713,Abuja,Regular,2021-04-05,Website,2021-04-05 11:45:00
+1060,Chukwudi Bakare,28/08/1972,m,chukwudi.bakare@example.org,05557811894,Abuja,Loyal,2023-02-21,In store,2023-02-21 16:31:00
+1061,Salamatu Bakare,02/08/1980,F,salamatu.bakare@example.org,+2345552752832,Lagos,Regular,2021-11-03,In store,2021-11-03 15:00:00
+1062,Oluchi Afolabi,30/12/1996,Female,oluchi.afolabi@example.net,+234 555 435 7028,Lagos,Loyal,2024-07-11,In store,2024-07-11 16:43:00
+1063,Usman Okoro,02/08/1982,M,usman.okoro@example.org,05553201827,Lagos,Regular,2022-05-21,In store,2022-05-21 11:18:00
+1064,Tunde Okonkwo,06/05/1992,m,tunde.okonkwo1@example.net,05556754213,Abuja,Regular,2021-06-29,In store,2021-06-29 19:45:00
+1065,Dayo Eze,20/04/1984,m,dayo.eze@example.org,+2345557612829,Lagos,New,2025-10-24,In store,2025-10-24 17:42:00
+1066,Zainab Olawale,07/03/1995,F,Zainab.Olawale@example.com,+2345558805554,lagos,Regular,2024-05-31,App,2024-05-31 11:42:00
+1067,Chukwudi Chukwu,19/05/1964,m,chukwudi.chukwu@example.com,+2345558509681,Ibadan,Regular,2022-02-17,App,2022-02-17 13:54:00
+1068,Joy Salami,18/03/1992,f,joy.salami@example.org,+234 555 263 1992,Lagos,New,2022-11-04,Website,2022-11-04 11:04:00
+1069,Dayo Aminu,16/01/1968,M,dayo.aminu@example.com,+2345556281544,Ibadan,Regular,2024-04-16,In store,2024-04-16 11:31:00
+1070,Esther Okafor,28/09/1966,F,esther.okafor@example.net,+2345559963225,Port Harcourt,Loyal,2021-06-05,App,2021-06-05 17:21:00
+1071,Yusuf Ibrahim,02/12/1978,M,yusuf.ibrahim@example.net,+234 555 831 5016,Abuja,Loyal,2021-10-04,In store,2021-10-04 16:22:00
+1072,Damilola Salami,14/10/1969,F,damilola.salami@example.com,05555666055,Lagos,New,2026-04-14,App,2026-04-14 17:29:00
+1073,Tolu Nwosu,01/01/1976,Female,tolu.nwosu@example.com,05558007755,Abuja,New,2022-10-04,In store,2022-10-04 17:13:00
+1074,Obinna Bakare,12/05/1992,m,obinna.bakare@example.net,+234 555 986 5138,Ibadan,New,2024-09-01,In store,2024-09-01 17:35:00
+1075,Victor Adebayo,10/02/1970,M,victor.adebayo@example.com,05558084140,Lagos,New,2026-05-31,In store,2026-05-31 16:53:00
+1076,Ebere Uzor,25/06/2002,F,ebere.uzor@example.com,+234 555 120 2086,Abuja,Loyal,2024-02-07,Website,2024-02-07 16:06:00
+1077,Yetunde Salami,23/04/1979,F,yetunde.salami@example.org,+2345553706420,LAGOS ,Regular,2021-01-08,App,2021-01-08 10:17:00
+1078,Tunde Nwosu,24/03/1965,M,tunde.nwosu@example.net,+234 555 170 7827,Abuja,New,2023-06-13,In store,2023-06-13 09:38:00
+1079,Precious Danjuma,22/05/1997,F,precious.danjuma@example.org,+2345557542991,Lagos,Loyal,2023-12-31,In store,2023-12-31 13:05:00
+1080,Aliyu Chukwu,02/03/1987,Male,aliyu.chukwu@example.com,+2345556674583,Lagos,Regular,2025-04-29,In store,2025-04-29 09:12:00
+1081,Ada Ibrahim,01/02/1989,F,ada.ibrahim@example.net,05555572514,Lagos,Loyal,2024-05-08,In store,2024-05-08 10:21:00
+1082,Tobi Chukwu,14/09/1962,m,tobi.chukwu@example.net,05555706054,Lagos,New,2023-11-04,App,2023-11-04 15:31:00
+1083,Yetunde Okafor,22/05/1993,F,yetunde.okafor@example.net,+2345551631130,Lagos,New,2026-03-05,In store,2026-03-05 12:55:00
+1084,Amaka Usman,22/10/1978,Female,amaka.usman@example.com,+234 555 910 6222,Lagos,New,2026-02-24,In store,2026-02-24 13:37:00
+1085,Yetunde Danjuma,25/10/1980,F,yetunde.danjuma@example.com,05554888088,Abuja,Regular,2022-10-21,In store,2022-10-21 08:25:00
+1086,Uchenna Etim,29/10/1982,m,uchenna.etim@example.net,+2345554857848,Port Harcourt,Regular,2023-07-14,In store,2023-07-14 16:22:00
+1087,Hauwa Olawale,16/11/2005,F,hauwa.olawale@example.net,+234 555 546 1088,ABUJA ,Loyal,2023-11-30,In store,2023-11-30 12:10:00
+1088,Busola Fashola,25/12/1961,Female,busola.fashola@example.net,+234 555 895 7819,Port Harcourt,New,2025-12-14,In store,2025-12-14 11:36:00
+1089,Bayo Nwosu,04/03/1978,m,bayo.nwosu@example.org,05555318788,Abuja,Loyal,2021-06-09,In store,2021-06-09 12:09:00
+1090,Lanre Olawale,06/12/1993,M,lanre.olawale@example.org,+2345557433595,Lagos,Regular,2024-04-21,In store,2024-04-21 08:35:00
+1091,Precious Chukwu,11/02/1967,F,precious.chukwu@example.com,+2345553493044,Abuja,Regular,2024-08-09,In store,2024-08-09 09:56:00
+1092,Uchenna Adewale,03/10/1973,M,uchenna.adewale@example.net,05555819852,Lagos,New,2026-10-09,App,2026-10-09 20:52:00
+1093,Victor Usman,18/11/2006,m,victor.usman@example.net,05554206858,Abuja,New,2026-02-16,In store,2026-02-16 11:11:00
+1094,Babatunde Onyeka,02/06/1991,Male,babatunde.onyeka@example.net,+2345552015076,Abuja,Loyal,2022-08-17,Website,2022-08-17 18:55:00
+1095,Osaze Salami,29/12/1996,Male,osaze.salami@example.net,05559276270,Lagos,New,2026-07-24,In store,2026-07-24 10:08:00
+1096,Ifeanyi Adeyemi,11/07/1984,Male, ifeanyi.adeyemi@example.org ,+2345558816586,Ibadan,Regular,2024-07-28,In store,2024-07-28 10:18:00
+1097,Victor Yusuf,22/10/1972,M,victor.yusuf@example.com,05556993473,Abuja,Regular,2021-02-22,Website,2021-02-22 09:54:00
+1098,Esther Okoro,22/06/1973,F,esther.okoro@example.net,05555142126,ABUJA ,Regular,2023-10-10,In store,2023-10-10 11:07:00
+1099,Oluchi Aminu,21/01/1988,F,oluchi.aminu@example.org,05551694781,Lagos,Regular,2021-07-05,App,2021-07-05 12:20:00
+1100,Osaze Oyelaran,14/05/1963,M,osaze.oyelaran@example.org,+2345557162263,Ibadan,Regular,2024-07-31,App,2024-07-31 10:02:00
+1101,Bayo Idris,02/12/1981,M,bayo.idris@example.com,05554942146,Lagos,New,2025-06-20,App,2025-06-20 10:05:00
+1102,Ifeanyi Obi,01/12/1959,m, ifeanyi.obi@example.com ,+2345559253657,Abuja,Regular,2021-02-17,In store,2021-02-17 20:21:00
+1103,Ifeoma Idris,09/08/1999,F,Ifeoma.Idris@example.com,05551412114,Abuja,Regular,2022-03-06,In store,2022-03-06 13:31:00
+1104,Suleiman Okeke,15/06/1975,Male, suleiman.okeke@example.com ,+2345559927526,Lagos,Loyal,2024-08-11,In store,2024-08-11 17:51:00
+1105,Maryam Effiong,07/10/1959,Female,maryam.effiong@example.com,+234 555 585 2362,Port Harcourt,Regular,2023-03-29,Website,2023-03-29 08:28:00
+1106,Oluchi Lawal,09/12/1977,f,oluchi.lawal@example.com,05553838933,Abuja,New,2024-08-14,In store,2024-08-14 20:22:00
+1107,Zainab Obi,09/09/1966,F,zainab.obi@example.org,05557146298,Port Harcourt,New,2026-07-02,App,2026-07-02 13:33:00
+1108,Kunle Nnaji,05/05/1959,M, kunle.nnaji@example.net ,+2345551752969,Port Harcourt,New,2022-03-20,In store,2022-03-20 10:01:00
+1109,Daniel Bello,19/06/1959,m,daniel.bello@example.org,+2345551688765,Abuja,Regular,2021-06-18,In store,2021-06-18 17:10:00
+1110,Nnamdi Okafor,24/06/1981,m,nnamdi.okafor@example.org,+2345555481548,Abuja,New,2023-10-27,App,2023-10-27 08:42:00
+1111,Halima Salami,04/09/2002,F,halima.salami@example.org,+234 555 348 2731,Abuja,Regular,2024-01-01,App,2024-01-01 17:02:00
+1112,Sani Okeke,13/04/1979,Male,sani.okeke@example.com,+2345551704400,Lagos,Regular,2024-07-13,App,2024-07-13 12:46:00
+1113,Bayo Ogbu,27/01/1963,M,bayo.ogbu@example.org,+2345554246225,Lagos,Loyal,2024-04-09,In store,2024-04-09 14:40:00
+1114,Kunle Uzor,07/07/1992,M,kunle.uzor@example.org,+234 555 424 4215,Port Harcourt,Regular,2024-01-08,App,2024-01-08 19:59:00
+1115,Damilola Okafor,08/09/1964,Female,damilola.okafor@example.com,05554865971, Lagos,New,2026-07-30,App,2026-07-30 09:28:00
+1116,Grace Garba,22/08/2006,F,grace.garba@example.net,+234 555 560 3132, Ibadan,New,2023-04-13,In store,2023-04-13 14:47:00
+1117,Usman Fashola,06/11/1978,M,usman.fashola@example.org,+2345558814597,port harcourt,Regular,2022-09-30,In store,2022-09-30 12:35:00
+1118,Ada Garba,29/08/1983,F,ada.garba@example.com,05554277696,Ibadan,New,2026-09-02,In store,2026-09-02 12:07:00
+1119,Ngozi Etim,17/08/1963,f,ngozi.etim@example.org,+234 555 359 4427,Abuja,Regular,2022-11-03,In store,2022-11-03 19:22:00
+1120,Tolu Bello,07/05/1996,F,tolu.bello@example.com,05556364587,Port Harcourt,New,2022-09-22,In store,2022-09-22 11:27:00
+1121,Babatunde Balogun,19/12/1960,M,babatunde.balogun@example.net,05554729747,Ibadan,New,2026-05-24,App,2026-05-24 11:58:00
+1122,Kunle Adewale,13/12/1998,m,kunle.adewale@example.net,+234 555 546 8641,Lagos,New,2026-08-31,In store,2026-08-31 13:32:00
+1123,Musa Adebayo,11/10/1968,M,musa.adebayo@example.com,05551422555,Ibadan,Regular,2022-06-14,In store,2022-06-14 19:52:00
+1124,Zainab Okafor,24/12/2004,f,zainab.okafor@example.org,+2345559871323,Lagos,Regular,2023-08-01,In store,2023-08-01 13:36:00
+1125,Temitope Balogun,26/06/1977,f,temitope.balogun@example.com,+234 555 437 3898,Port Harcourt,New,2026-10-13,In store,2026-10-13 14:42:00
+1126,Nneka Ogunleye,19/01/1998,f,nneka.ogunleye@example.org,05557766519,port harcourt,New,2022-09-01,In store,2022-09-01 08:42:00
+1127,Bisi Fashola,06/11/1987,f,bisi.fashola@example.org,+2345557246245,Ibadan,New,2025-10-28,In store,2025-10-28 17:40:00
+1128,Lanre Okoro,17/05/1975,M,lanre.okoro1@example.com,+2345553754161,Lagos,Regular,2023-12-10,In store,2023-12-10 09:51:00
+1129,Chiamaka Effiong,20/10/1963,Female,chiamaka.effiong@example.org,05558031145,Lagos,Loyal,2022-11-12,In store,2022-11-12 14:47:00
+1130,Busola Effiong,07/09/1961,F,busola.effiong@example.net,+2345551751963,PORT HARCOURT ,Loyal,2025-03-13,App,2025-03-13 12:10:00
+1131,Efosa Idris,15/04/2005,M,efosa.idris@example.org,05556967654,Lagos,Regular,2021-10-11,App,2021-10-11 09:02:00
+1132,Damilola Bello,11/05/1968,F,damilola.bello@example.net,05556533605,Lagos,Regular,2021-05-26,App,2021-05-26 18:48:00
+1133,Babatunde Okonkwo,07/01/1995,m,babatunde.okonkwo@example.com,05551627810,Port Harcourt,Regular,2022-02-07,In store,2022-02-07 09:02:00
+1134,Ifeanyi Etim,02/06/1969,M,Ifeanyi.Etim@example.com,+2345553952630,Lagos,New,2024-07-15,In store,2024-07-15 11:02:00
+1135,Yetunde Obi,12/08/1971,Female,Yetunde.Obi1@example.com,+2345551213410,Abuja,Loyal,2021-05-03,App,2021-05-03 11:09:00
+1136,Ahmed Okonkwo,26/04/1996,M,ahmed.okonkwo@example.org,05557203876,lagos,Regular,2023-07-12,In store,2023-07-12 14:11:00
+1137,Tunde Lawal,01/12/1959,M,tunde.lawal@example.org,05559037345,Port Harcourt,Loyal,2022-08-19,In store,2022-08-19 14:47:00
+1138,Oluchi Okonkwo,27/12/1993,f,oluchi.okonkwo@example.org,+2345556111593,Port Harcourt,New,2023-02-11,App,2023-02-11 08:47:00
+1139,Tunde Garba,20/10/1981,M,tunde.garba@example.net,+234 555 912 9907,Port Harcourt,Regular,2023-08-19,In store,2023-08-19 11:56:00
+1140,Femi Bello,10/03/1979,M,femi.bello@example.com,+234 555 886 5357,Port Harcourt,Regular,2022-08-12,In store,2022-08-12 20:33:00
+1141,Ada Eze,24/02/1985,Female,ada.eze@example.com,+2345559997593,Lagos,Regular,2023-01-08,In store,2023-01-08 19:53:00
+1142,Rukayat Fashola,25/04/1976,F,rukayat.fashola@example.com,+234 555 801 1647,Port Harcourt,New,2021-11-27,In store,2021-11-27 09:09:00
+1143,Tunde Akinola,15/01/2003,Male,tunde.akinola@example.com,05557481947,Lagos,Regular,2022-10-24,App,2022-10-24 11:20:00
+1144,Kelechi Olawale,11/09/1985,Male,kelechi.olawale@example.net,+234 555 760 3488,Lagos,New,2026-02-24,In store,2026-02-24 20:03:00
+1145,Daniel Eze,19/01/1986,M,daniel.eze@example.com,+234 555 608 1833,Lagos,Loyal,2021-05-15,Website,2021-05-15 15:58:00
+1146,Adaeze Mohammed,01/12/1959,F,adaeze.mohammed@example.org,+234 555 261 2960,abuja,New,2026-09-06,In store,2026-09-06 11:54:00
+1147,Aisha Adebayo,18/12/1978,F,aisha.adebayo@example.com,05558279507,Port Harcourt,New,2024-10-09,In store,2024-10-09 20:23:00
+1148,Victor Adeyemi,08/07/1968,M,victor.adeyemi@example.com,05555142984,Lagos,New,2026-03-11,App,2026-03-11 11:49:00
+1149,Sade Yusuf,18/10/1986,f,sade.yusuf1@example.net,+234 555 664 6488,Lagos,Loyal,2025-01-18,In store,2025-01-18 14:03:00
+1150,Bayo Idris,29/09/1987,M,bayo.idris1@example.org,05551344273,Lagos,New,2026-04-21,Website,2026-04-21 08:35:00
+1151,Halima Okonkwo,10/03/1999,Female,halima.okonkwo@example.com,+2345554278415,Abuja,New,2026-01-06,In store,2026-01-06 10:09:00
+1152,Osaze Danjuma,02/09/1993,M,osaze.danjuma@example.com,+2345553641890,Abuja,Loyal,2023-04-15,App,2023-04-15 11:20:00
+1153,Chiamaka Etim,10/10/2006,f,chiamaka.etim@example.net,+234 555 320 4260,Ibadan,New,2026-04-18,In store,2026-04-18 11:36:00
+1154,Oluchi Yusuf,08/08/1990,F,oluchi.yusuf@example.com,+234 555 895 7953,Lagos,Regular,2024-12-11,In store,2024-12-11 13:20:00
+1155,Busola Ajayi,09/03/1980,Female,busola.ajayi@example.org,+2345552088020,Ibadan,New,2026-07-18,App,2026-07-18 20:51:00
+1156,Emeka Oyelaran,21/03/1986,m,emeka.oyelaran@example.com,05551589752,Lagos,Regular,2025-03-11,In store,2025-03-11 20:07:00
+1157,Tolu Adeyemi,08/02/1976,f,tolu.adeyemi@example.com,+2345555058019,Lagos,Loyal,2024-09-04,In store,2024-09-04 12:05:00
+1158,Bisi Chukwu,14/04/1983,Female,bisi.chukwu@example.org,05558326546,Abuja,Loyal,2022-09-29,In store,2022-09-29 09:35:00
+1159,Tunde Uzor,20/08/1966,M,tunde.uzor@example.com,+234 555 384 5188,Lagos,Loyal,2023-11-02,Website,2023-11-02 12:24:00
+1160,Ahmed Afolabi,15/05/1971,m,ahmed.afolabi@example.net,+2345559346339, Port Harcourt,New,2026-05-08,In store,2026-05-08 08:47:00
+1161,Chinedu Ibrahim,29/04/1976,m,chinedu.ibrahim@example.org,+234 555 605 2374,LAGOS ,Regular,2024-04-29,In store,2024-04-29 13:17:00
+1162,Tolu Okonkwo,07/11/1994,F,tolu.okonkwo@example.org,+2345559682185,Ibadan,New,2026-06-02,In store,2026-06-02 11:36:00
+1163,Ikenna Obi,10/08/1969,Male,ikenna.obi@example.net,+234 555 294 8014,Abuja,New,2026-05-13,In store,2026-05-13 08:57:00
+1164,Emeka Adewale,27/08/1998,m,emeka.adewale@example.com,+234 555 381 6486,Lagos,New,2025-12-29,In store,2025-12-29 13:40:00
+1165,Blessing Effiong,12/08/1967,F,Blessing.Effiong@example.com,05552373022,Lagos,Regular,2022-06-01,App,2022-06-01 13:34:00
+1166,Hauwa Mohammed,29/11/1999,F,hauwa.mohammed@example.net,+234 555 542 4809,LAGOS ,New,2025-05-30,Website,2025-05-30 09:38:00
+1167,Abdullahi Aminu,21/01/2004,Male,abdullahi.aminu@example.org,+2345554276275,Port Harcourt,New,2022-07-06,App,2022-07-06 09:13:00
+1168,Maryam Akinola,22/07/1962,Female,maryam.akinola@example.org,+2345558698472,Ibadan,New,2025-11-03,App,2025-11-03 17:13:00
+1169,Ada Oyelaran,24/06/1994,F, ada.oyelaran@example.org ,+2345556636130,Abuja,New,2026-04-06,In store,2026-04-06 17:29:00
+1170,Osaze Nnaji,20/04/1962,M,osaze.nnaji@example.net,+234 555 897 2925,Lagos,Regular,2024-08-29,In store,2024-08-29 11:25:00
+1171,Babatunde Nnaji,09/03/1990,M,babatunde.nnaji@example.com,05556564737,Lagos,New,2026-07-11,App,2026-07-11 11:01:00
+1172,Ibrahim Yusuf,18/12/2002,M,ibrahim.yusuf@example.com,05555863482,Abuja,Regular,2021-08-26,In store,2021-08-26 08:02:00
+1173,Zainab Okonkwo,12/10/1981,F,zainab.okonkwo@example.com,+2345555171934,Abuja,New,2025-02-25,App,2025-02-25 20:49:00
+1174,Maryam Fashola,20/08/1983,F,maryam.fashola@example.net,+2345555895755,Abuja,Regular,2021-07-19,In store,2021-07-19 18:04:00
+1175,Abdullahi Eze,14/04/1972,M,abdullahi.eze@example.com,05556606990,Port Harcourt,New,2024-08-02,In store,2024-08-02 20:23:00
+1176,Ibrahim Onyeka,27/12/1963,Male, ibrahim.onyeka@example.net ,05552968422,Abuja,Loyal,2022-03-21,In store,2022-03-21 18:35:00
+1177,Ada Lawal,07/12/1968,f,ada.lawal@example.org,05557161122,Ibadan,Regular,2022-07-08,In store,2022-07-08 15:16:00
+1178,Lanre Oyelaran,20/05/1982,M,lanre.oyelaran@example.com,05558553330,Lagos,New,2026-06-27,In store,2026-06-27 17:22:00
+1179,Tunde Chukwu,28/04/1986,M,tunde.chukwu@example.org,05559667753,Port Harcourt,Regular,2023-06-10,In store,2023-06-10 19:10:00
+1180,Damilola Eze,09/09/1958,f,damilola.eze@example.org,05553476770,Lagos,New,2023-10-01,In store,2023-10-01 16:19:00
+1181,Femi Nwosu,08/12/2000,Male,femi.nwosu@example.org,05557302797,Lagos,New,2026-08-16,In store,2026-08-16 18:58:00
+1182,Gbenga Ibrahim,21/01/1984,M,gbenga.ibrahim@example.com,+234 555 505 2755,Lagos,Regular,2023-05-17,In store,2023-05-17 19:56:00
+1183,Ese Garba,08/02/2001,F,ese.garba@example.org,+2345554013906,Lagos,New,2026-07-12,In store,2026-07-12 19:17:00
+1184,Nnamdi Akinola,29/06/1970,M,nnamdi.akinola@example.com,+234 555 143 4438,Port Harcourt,Regular,2024-11-16,In store,2024-11-16 10:11:00
+1185,Chinedu Mohammed,14/08/1995,M,chinedu.mohammed@example.com,+2345557069883,Ibadan,New,2022-03-01,In store,2022-03-01 17:02:00
+1186,Wale Idris,08/05/1970,m,wale.idris@example.org,+234 555 450 6058,Abuja,Regular,2025-01-05,Website,2025-01-05 13:25:00
+1187,Uche Akinola,02/04/1960,f,uche.akinola@example.com,+234 555 452 7049,Ibadan,Loyal,2022-01-02,In store,2022-01-02 09:39:00
+1188,Ebere Okoro,20/09/1967,F,ebere.okoro@example.com,+234 555 471 9235,abuja,Loyal,2022-02-22,In store,2022-02-22 16:10:00
+1189,Ese Afolabi,15/03/1968,F,ese.afolabi@example.net,05555308056,Abuja,Loyal,2022-08-20,In store,2022-08-20 20:00:00
+1190,Kemi Nwachukwu,20/07/1992,f,kemi.nwachukwu@example.org,+234 555 487 5785,Abuja,New,2026-10-21,In store,2026-10-21 08:43:00
+1191,Uchenna Mohammed,03/12/1992,m,uchenna.mohammed@example.com,+234 555 222 4091,Lagos,Regular,2025-05-01,In store,2025-05-01 20:05:00
+1192,Temitope Okoro,18/03/1992,F,temitope.okoro@example.com,+234 555 693 4327,Port Harcourt,Loyal,2023-06-20,App,2023-06-20 13:06:00
+1193,Grace Fashola,08/10/1969,f,grace.fashola@example.org,+234 555 966 7913,Port Harcourt,New,2024-03-27,App,2024-03-27 18:32:00
+1194,Esther Uzor,08/09/1975,F,esther.uzor@example.com,05556438815,Abuja,Loyal,2022-01-21,Website,2022-01-21 09:04:00
+1195,Rukayat Onyeka,12/08/1976,F,rukayat.onyeka@example.org,05552674411,Abuja,New,2026-07-27,In store,2026-07-27 12:46:00
+1196,Fatima Okafor,08/03/2004,Female,fatima.okafor@example.net,+2345551158362,Lagos,New,2026-04-30,In store,2026-04-30 09:51:00
+1197,Emeka Abubakar,17/06/1958,M,emeka.abubakar@example.org,+234 555 393 1613,lagos,Regular,2022-08-13,App,2022-08-13 20:51:00
+1198,Tobi Nnaji,12/03/1980,M,tobi.nnaji@example.org,+2345555497945,Lagos,Loyal,2024-04-10,App,2024-04-10 18:36:00
+1199,Chukwudi Ekwueme,25/11/1975,Male,chukwudi.ekwueme@example.net,05557632862,Port Harcourt,Regular,2023-11-24,App,2023-11-24 17:41:00
+1200,Obinna Afolabi,23/10/1958,m,obinna.afolabi@example.net,+234 555 130 5172,Port Harcourt,Regular,2021-09-18,In store,2021-09-18 19:02:00
+1201,Chioma Ogbu,27/06/1999,F,chioma.ogbu@example.com,05558433515,Lagos,Regular,2021-09-28,In store,2021-09-28 20:52:00
+1202,Daniel Salami,30/01/1997,M,daniel.salami@example.org,+2345557783442,Lagos,Regular,2023-12-24,App,2023-12-24 10:36:00
+1203,Ikenna Olawale,12/10/1997,M,ikenna.olawale@example.net,+234 555 969 4822,abuja,New,2025-12-29,In store,2025-12-29 16:05:00
+1204,Kelechi Idris,28/01/1993,M,kelechi.idris@example.com,+234 555 964 1073,Ibadan,Regular,2022-10-25,App,2022-10-25 14:05:00
+1205,Chinedu Okafor,07/05/1982,m,chinedu.okafor@example.com,+234 555 358 9390,Ibadan,New,2022-01-21,In store,2022-01-21 19:26:00
+1206,Ifeanyi Yusuf,24/03/1973,M,ifeanyi.yusuf@example.com,+234 555 508 1465,Abuja,Regular,2021-10-10,App,2021-10-10 11:55:00
+1207,Busola Eze,23/03/1983,f,busola.eze@example.org,+2345558056285,Abuja,Loyal,2024-08-29,In store,2024-08-29 11:53:00
+1208,Kemi Bakare,02/09/1968,F,kemi.bakare@example.net,+2345553373159,Port Harcourt,Regular,2024-07-24,In store,2024-07-24 14:40:00
+1209,Chukwudi Balogun,26/06/1984,M,chukwudi.balogun@example.com,+234 555 845 1035,Abuja,New,2026-03-19,In store,2026-03-19 11:04:00
+1210,Tobi Uzor,30/05/2006,m,tobi.uzor@example.net,+234 555 355 6060,Ibadan,New,2022-07-02,App,2022-07-02 20:21:00
+1211,Ifeanyi Yusuf,25/01/2006,Male,ifeanyi.yusuf1@example.net,+234 555 135 6535,ABUJA ,New,2021-05-08,App,2021-05-08 13:41:00
+1212,Daniel Nnaji,14/11/1987,M,daniel.nnaji@example.net,05553476285,Lagos,Regular,2021-03-16,In store,2021-03-16 17:36:00
+1213,Tunde Effiong,28/03/1982,M,tunde.effiong@example.com,+234 555 232 1354,Lagos,Regular,2023-10-20,In store,2023-10-20 20:52:00
+1214,Ebere Okafor,21/01/2004,Female,ebere.okafor@example.com,05557888693,Lagos,New,2025-06-18,App,2025-06-18 12:52:00
+1215,Bisi Aminu,02/09/1965,F,bisi.aminu@example.com,05559518674,Port Harcourt,New,2026-05-13,In store,2026-05-13 11:54:00
+1216,Sani Etim,26/08/1976,M,sani.etim@example.org,+2345557465867,Lagos,Loyal,2024-01-15,App,2024-01-15 15:15:00
+1217,Wale Eze,25/09/1994,m,wale.eze@example.net,+2345558341894,Port Harcourt,Loyal,2025-04-07,In store,2025-04-07 14:09:00
+1218,Ahmed Bakare,24/10/1988,Male,ahmed.bakare@example.org,+234 555 875 3815,Port Harcourt,New,2025-09-14,In store,2025-09-14 11:41:00
+1219,Dayo Afolabi,02/03/1968,M,dayo.afolabi@example.com,+2345551422605,Lagos,New,2025-12-28,In store,2025-12-28 16:36:00
+1220,Emeka Lawal,27/03/1960,Male,emeka.lawal@example.com,+2345559193912,Lagos,Loyal,2024-11-05,In store,2024-11-05 11:47:00
+1221,Yetunde Yusuf,24/06/1977,F,yetunde.yusuf@example.net,+234 555 276 7463,Abuja,New,2025-09-13,In store,2025-09-13 08:11:00
+1222,Precious Onyeka,25/07/1978,F,precious.onyeka@example.org,+234 555 472 1645,Abuja,New,2026-01-20,App,2026-01-20 10:53:00
+1223,Chioma Eze,05/06/2003,F,chioma.eze@example.com,+234 555 455 5592,Lagos,Regular,2021-10-21,App,2021-10-21 15:44:00
+1224,Tunde Okoro,29/12/1998,M,tunde.okoro@example.org,+2345553306582,Abuja,Regular,2021-08-29,In store,2021-08-29 15:51:00
+1225,Chiamaka Onyeka,13/11/1999,F,chiamaka.onyeka@example.org,+2345555576221,Abuja,Regular,2024-12-31,In store,2024-12-31 12:27:00
+1226,Hauwa Afolabi,14/03/1978,Female,hauwa.afolabi@example.org,+2345553893184, Lagos,New,2025-06-09,In store,2025-06-09 08:32:00
+1227,Abdullahi Nwosu,03/07/2006,M,abdullahi.nwosu@example.com,05551068154,Lagos,Regular,2025-04-28,Website,2025-04-28 16:15:00
+1228,Ibrahim Ekwueme,22/04/1981,Male,ibrahim.ekwueme@example.org,05559802966,Lagos,Regular,2024-03-24,In store,2024-03-24 08:05:00
+1229,Uchenna Olawale,06/07/2003,M,uchenna.olawale@example.net,+2345558339692, Lagos,Regular,2024-06-29,In store,2024-06-29 16:41:00
+1230,Babatunde Adeyemi,27/08/1990,M,babatunde.adeyemi@example.net,+234 555 565 8534,Abuja,New,2024-02-21,In store,2024-02-21 09:19:00
+1231,Salamatu Effiong,06/07/1974,Female,salamatu.effiong@example.org,05557547537,Port Harcourt,Loyal,2021-05-29,App,2021-05-29 08:43:00
+1232,Victor Chukwu,07/10/2005,M,victor.chukwu@example.net,+234 555 629 6140,ibadan,New,2026-01-06,In store,2026-01-06 12:08:00
+1233,Suleiman Usman,16/08/1962,M,suleiman.usman@example.net,+2345555183297,Abuja,Regular,2023-05-01,In store,2023-05-01 09:28:00
+1234,Tobi Yusuf,19/04/1990,M,tobi.yusuf@example.net,+234 555 554 7891,Ibadan,New,2026-08-12,App,2026-08-12 10:11:00
+1235,Osaze Ibrahim,21/10/1989,m,osaze.ibrahim@example.com,05558893116,Ibadan,Regular,2024-08-15,App,2024-08-15 15:51:00
+1236,Lanre Ekwueme,31/01/2003,m, lanre.ekwueme@example.org ,05551372697,Lagos,Loyal,2021-03-02,In store,2021-03-02 16:18:00
+1237,Segun Etim,16/11/1976,M,segun.etim@example.com,+2345559275467,Lagos,New,2026-05-28,App,2026-05-28 13:34:00
+1238,Babatunde Idris,11/09/1972,M,babatunde.idris@example.org,05558374536,lagos,Regular,2025-01-19,In store,2025-01-19 17:43:00
+1239,Sani Adeyemi,14/11/1968,M,sani.adeyemi@example.net,+2345552865639,Ibadan,Loyal,2021-04-19,In store,2021-04-19 09:37:00
+1240,Temitope Adewale,17/07/1981,F,temitope.adewale@example.org,05559591592,Ibadan,Loyal,2021-10-23,In store,2021-10-23 14:06:00
+1241,Adaeze Danjuma,22/03/1991,Female,ADAEZE.DANJUMA@EXAMPLE.COM,+234 555 895 5094,Ibadan,New,2021-05-21,App,2021-05-21 17:53:00
+1242,Blessing Ibrahim,13/08/1998,f,blessing.ibrahim@example.net,+2345559713597,Abuja,New,2025-06-07,App,2025-06-07 13:11:00
+1243,Hauwa Afolabi,07/05/1960,f,hauwa.afolabi1@example.org,+2345551047040,Port Harcourt,Loyal,2024-07-31,In store,2024-07-31 20:43:00
+1244,Suleiman Abubakar,02/03/1968,Male,suleiman.abubakar@example.org,05552688055,Port Harcourt,New,2023-09-16,In store,2023-09-16 18:03:00
+1245,Halima Adewale,15/09/1966,f,halima.adewale@example.org,+234 555 796 6398,Abuja,Loyal,2022-07-04,In store,2022-07-04 09:03:00
+1246,Joy Usman,04/12/1997,Female,joy.usman@example.net,+234 555 368 6874,Abuja,New,2025-07-14,In store,2025-07-14 20:04:00
+1247,Zainab Eze,25/03/1963,F,zainab.eze@example.net,05551534877,Lagos,New,2025-11-17,App,2025-11-17 17:46:00
+1248,Uchenna Afolabi,19/07/1988,Male, uchenna.afolabi@example.org ,+2345553426156,LAGOS ,Loyal,2021-06-03,App,2021-06-03 10:58:00
+1249,Ngozi Uzor,18/05/1982,Female, ngozi.uzor@example.com ,05551443985,Lagos,New,2026-09-26,In store,2026-09-26 15:50:00
+1250,Salamatu Salami,11/12/1993,Female,salamatu.salami@example.org,+234 555 648 3711,Abuja,Regular,2021-07-09,Website,2021-07-09 09:25:00
+1251,Usman Usman,13/04/1960,M,usman.usman@example.org,+2345553288965,Abuja,New,2026-10-30,In store,2026-10-30 19:37:00
+1252,Chioma Nwosu,22/03/1999,F,chioma.nwosu@example.net,+2345553674104,Abuja,Loyal,2021-11-02,In store,2021-11-02 15:20:00
+1253,Tobi Balogun,21/11/1992,m,tobi.balogun@example.net,+2345556318601,Lagos,Loyal,2023-01-21,App,2023-01-21 18:39:00
+1254,Adaeze Nwachukwu,02/08/1993,Female,adaeze.nwachukwu@example.com,+234 555 274 5165,Ibadan,Loyal,2024-06-30,App,2024-06-30 20:08:00
+1255,Rukayat Adebayo,16/07/1975,F,rukayat.adebayo@example.com,05555343337,Port Harcourt,New,2025-09-11,In store,2025-09-11 10:24:00
+1256,Kemi Balogun,30/12/1978,f,kemi.balogun@example.com,05558083665,Abuja,Loyal,2023-04-04,In store,2023-04-04 18:45:00
+1257,Gbenga Yusuf,23/01/1964,Male,gbenga.yusuf@example.org,05553117921, Abuja,New,2022-02-08,App,2022-02-08 14:09:00
+1258,Samuel Obi,05/11/2000,M,samuel.obi@example.com,+2345556349487,Port Harcourt,Loyal,2021-06-09,In store,2021-06-09 15:58:00
+1259,Blessing Nwachukwu,16/05/1979,F,blessing.nwachukwu@example.net,+234 555 180 1358,Abuja,New,2025-11-20,In store,2025-11-20 14:16:00
+1260,Tolu Onyeka,10/06/1999,F,tolu.onyeka@example.org,+234 555 578 2688,Lagos,New,2026-05-09,In store,2026-05-09 14:14:00
+1261,Emeka Obi,04/01/1972,Male, emeka.obi@example.com ,+2345551567631,Lagos,Regular,2024-03-16,In store,2024-03-16 10:38:00
+1262,Nnamdi Lawal,07/07/1973,Male,nnamdi.lawal@example.net,+234 555 247 2996,Port Harcourt,New,2026-01-09,App,2026-01-09 13:27:00
+1263,Dayo Ekwueme,23/07/1968,M,dayo.ekwueme@example.com,+234 555 745 6358,Lagos,Loyal,2023-02-10,In store,2023-02-10 14:22:00
+1264,Sani Mohammed,01/06/1969,M,sani.mohammed@example.net,05553638211,Lagos,New,2023-03-19,App,2023-03-19 14:17:00
+1265,Tolu Nnaji,13/06/1984,F,tolu.nnaji@example.org,+234 555 268 4718,Abuja,Regular,2022-11-02,App,2022-11-02 08:10:00
+1266,Nneka Okoro,16/10/1962,F,nneka.okoro@example.net,+2345554596536,lagos,Loyal,2023-09-13,App,2023-09-13 20:25:00
+1267,Esther Nnaji,25/04/2001,Female,esther.nnaji@example.com,+2345551518985,Ibadan,Regular,2021-11-18,App,2021-11-18 14:26:00
+1268,Wale Onyeka,30/07/1999,m,wale.onyeka@example.org,+2345555551205,LAGOS ,Regular,2024-09-11,In store,2024-09-11 17:53:00
+1269,Halima Bello,19/03/1976,Female,HALIMA.BELLO@EXAMPLE.ORG,+2345559048400,Lagos,New,2025-10-23,App,2025-10-23 11:24:00
+1270,Precious Aminu,10/08/1981,F,precious.aminu@example.net,05554969044,Lagos,New,2024-03-02,App,2024-03-02 16:40:00
+1271,Chukwudi Ogunleye,30/01/2001,M,chukwudi.ogunleye@example.com,05557408031,Abuja,Loyal,2022-10-13,Website,2022-10-13 15:23:00
+1272,Yusuf Oyelaran,31/03/1962,M,yusuf.oyelaran@example.org,+234 555 577 5171,Abuja,New,2026-07-24,In store,2026-07-24 14:52:00
+1273,Sade Aminu,15/07/1968,f,sade.aminu@example.com,+234 555 226 5234,Port Harcourt,Loyal,2022-01-11,In store,2022-01-11 09:00:00
+1274,Gbenga Afolabi,30/06/1992,M,gbenga.afolabi@example.com,+234 555 722 2941,Ibadan,Regular,2022-12-26,Website,2022-12-26 20:57:00
+1275,Daniel Nwachukwu,10/03/1961,M,daniel.nwachukwu@example.com,+2345558842921,Port Harcourt,Regular,2023-07-28,In store,2023-07-28 13:49:00
+1276,Sade Nwachukwu,10/02/1959,f,sade.nwachukwu@example.net,+2345558707638,Port Harcourt,New,2021-02-26,Website,2021-02-26 08:04:00
+1277,Ibrahim Abubakar,25/09/1964,Male,ibrahim.abubakar@example.org,+2345554456455,Port Harcourt,New,2026-01-12,App,2026-01-12 09:32:00
+1278,Sade Ogbu,25/03/1977,F,sade.ogbu@example.org,+2345555523962,Abuja,Regular,2023-04-12,In store,2023-04-12 10:13:00
+1279,Precious Okafor,16/11/1982,Female,precious.okafor@example.com,05558865616,Lagos,Regular,2023-09-03,In store,2023-09-03 19:35:00
+1280,Yusuf Ajayi,09/04/1987,m,yusuf.ajayi@example.net,+2345554771136,Lagos,Regular,2025-02-12,App,2025-02-12 13:32:00
+1281,Yetunde Salami,16/04/1961,F,yetunde.salami1@example.org,+234 555 577 2509,Ibadan,Loyal,2024-03-19,In store,2024-03-19 16:53:00
+1282,Esther Usman,21/04/1970,Female,esther.usman@example.net,05554556848,Port Harcourt,Regular,2024-07-05,In store,2024-07-05 11:08:00
+1283,Bisi Oyelaran,16/01/2003,F,BISI.OYELARAN@EXAMPLE.ORG,+234 555 285 8459,Abuja,New,2023-11-19,In store,2023-11-19 08:28:00
+1284,Musa Idris,30/10/2004,M,musa.idris@example.net,05555711878,Port Harcourt,Regular,2021-06-04,In store,2021-06-04 16:22:00
+1285,Aliyu Aminu,19/05/2004,M,aliyu.aminu@example.com,+2345559575248,Lagos,New,2022-08-11,App,2022-08-11 19:25:00
+1286,Suleiman Oyelaran,08/04/1972,m,suleiman.oyelaran@example.net,+234 555 433 2491,Abuja,Regular,2022-01-02,App,2022-01-02 14:29:00
+1287,Ese Nwachukwu,23/05/1979,F,ese.nwachukwu@example.net,05557782936,Ibadan,New,2026-06-11,In store,2026-06-11 16:51:00
+1288,Blessing Effiong,18/02/1980,Female,blessing.effiong1@example.org,+2345559314286,Abuja,New,2026-10-13,In store,2026-10-13 19:51:00
+1289,Esther Olawale,02/09/1987,F,esther.olawale@example.com,+2345557339468,ABUJA ,Loyal,2021-11-28,App,2021-11-28 15:31:00
+1290,Ese Aminu,18/03/2000,Female,ese.aminu@example.net,+2345553697798,Ibadan,New,2025-09-04,App,2025-09-04 13:07:00
+1291,Blessing Adeyemi,08/07/1983,F,blessing.adeyemi@example.net,05559075480,Ibadan,Regular,2025-04-26,In store,2025-04-26 14:03:00
+1292,Suleiman Okoro,24/03/1959,Male,suleiman.okoro@example.org,+2345552133318,Lagos,Loyal,2022-02-02,App,2022-02-02 08:08:00
+1293,Nnamdi Adeyemi,21/04/1967,M,nnamdi.adeyemi@example.com,+2345553133636,ibadan,Regular,2024-09-11,In store,2024-09-11 14:39:00
+1294,Chukwudi Adewale,05/09/1984,M, chukwudi.adewale@example.net ,+234 555 622 9424,Lagos,New,2023-01-15,In store,2023-01-15 16:22:00
+1295,Chiamaka Ajayi,01/03/1960,F,chiamaka.ajayi@example.org,05555066806,Lagos,Regular,2025-04-14,In store,2025-04-14 18:15:00
+1296,Rukayat Bello,30/09/1962,F,rukayat.bello@example.org,05559975884,Port Harcourt,Regular,2022-11-29,In store,2022-11-29 15:47:00
+1297,Bayo Eze,09/03/2004,M,bayo.eze@example.com,05558016879,Abuja,New,2026-10-05,App,2026-10-05 15:34:00
+1298,Temitope Ogbu,13/02/2005,Female,temitope.ogbu@example.net,+2345556107610,Abuja,Loyal,2025-01-08,In store,2025-01-08 10:47:00
+1299,Ifeanyi Yusuf,27/01/1996,M,ifeanyi.yusuf2@example.net,+2345557924277,Ibadan,Regular,2022-08-04,App,2022-08-04 20:04:00
+1300,Samuel Uzor,13/02/1988,M,samuel.uzor@example.org,+2345559674002,Lagos,Regular,2021-01-08,In store,2021-01-08 18:58:00
+1301,Ngozi Etim,14/05/1996,f,ngozi.etim1@example.net,05558349343,Abuja,Regular,2025-02-15,App,2025-02-15 20:22:00
+1302,Hauwa Afolabi,04/02/1994,f,hauwa.afolabi2@example.net,+2345555706856,Lagos,Loyal,2022-02-17,In store,2022-02-17 12:51:00
+1303,Rukayat Ekwueme,29/06/1994,f,rukayat.ekwueme@example.com,+234 555 118 5793,Abuja,Loyal,2022-06-12,App,2022-06-12 09:21:00
+1304,Nnamdi Nnaji,15/09/1966,m,nnamdi.nnaji@example.com,+2345558425071,Abuja,New,2025-06-12,Website,2025-06-12 16:43:00
+1305,Precious Mohammed,01/08/1998,f,Precious.Mohammed@example.com,05556413872,Ibadan,Regular,2021-03-27,App,2021-03-27 19:01:00
+1306,Tolu Effiong,27/03/2006,F,tolu.effiong@example.com,+2345553597437,Ibadan,Regular,2024-03-10,App,2024-03-10 08:38:00
+1307,Salamatu Onyeka,19/04/1986,Female,salamatu.onyeka@example.org,+2345556247191,Lagos,Regular,2023-07-04,In store,2023-07-04 14:12:00
+1308,Tolu Adeyemi,11/03/1994,Female,tolu.adeyemi1@example.net,+234 555 115 4076,Ibadan,Regular,2024-02-27,In store,2024-02-27 20:25:00
+1309,Yusuf Ogunleye,01/04/1969,M,yusuf.ogunleye@example.org,+2345557651767,Abuja,Regular,2021-07-03,App,2021-07-03 08:16:00
+1310,Hauwa Obi,27/04/1981,F,hauwa.obi@example.net,05559622902,Abuja,Regular,2022-10-28,In store,2022-10-28 16:08:00
+1311,Yusuf Oyelaran,22/01/1992,M, yusuf.oyelaran1@example.net ,+234 555 636 4426,Abuja,New,2026-02-22,App,2026-02-22 09:00:00
+1312,Uche Bello,18/06/1979,F, uche.bello@example.net ,05555091644,IBADAN ,New,2025-12-09,In store,2025-12-09 12:09:00
+1313,Gbenga Nnaji,24/06/1981,M,gbenga.nnaji@example.org,+2345551048154,Abuja,Regular,2023-03-11,In store,2023-03-11 12:38:00
+1314,Ibrahim Mohammed,15/11/2003,Male,ibrahim.mohammed@example.net,+2345554014805,Port Harcourt,New,2021-07-25,In store,2021-07-25 10:13:00
+1315,Abdullahi Lawal,03/10/1988,M,abdullahi.lawal@example.org,+2345553108014,Lagos,New,2025-08-12,In store,2025-08-12 12:22:00
+1316,Emeka Balogun,11/06/1978,M,emeka.balogun@example.com,+234 555 369 7885,Ibadan,Regular,2022-01-04,In store,2022-01-04 16:42:00
+1317,Amaka Okafor,10/07/1960,f,amaka.okafor@example.org,+2345558555856,lagos,Regular,2022-08-20,In store,2022-08-20 16:11:00
+1318,Ada Bakare,18/04/1973,F,ada.bakare@example.net,+234 555 768 6654,Lagos,Regular,2024-06-28,In store,2024-06-28 11:16:00
+1319,Chioma Onyeka,01/04/1981,F,chioma.onyeka@example.org,+234 555 797 2626,Ibadan,New,2026-02-10,In store,2026-02-10 20:44:00
+1320,Osaze Idris,28/02/1974,M,osaze.idris@example.net,+234 555 369 1097,Ibadan,Loyal,2022-06-05,Website,2022-06-05 08:29:00
+1321,Funke Yusuf,08/04/1974,f,funke.yusuf@example.net,05551066164,Abuja,Regular,2023-02-13,App,2023-02-13 15:11:00
+1322,Osaze Nwosu,27/02/1969,M,osaze.nwosu@example.org,05552211090,Lagos,New,2024-03-25,In store,2024-03-25 15:00:00
+1323,Femi Nwachukwu,17/10/2005,M,femi.nwachukwu@example.net,+2345551265064,Lagos,Regular,2023-07-19,Website,2023-07-19 09:00:00
+1324,Uchenna Ogbu,01/08/1978,M,uchenna.ogbu@example.net,+2345552982493,Port Harcourt,Regular,2021-10-27,In store,2021-10-27 11:21:00
+1325,Victor Bakare,19/05/1996,m,victor.bakare@example.org,+2345557237737,PORT HARCOURT ,New,2025-11-04,In store,2025-11-04 13:10:00
+1326,Victor Salami,08/03/1982,M,victor.salami@example.com,05556613913,abuja,Regular,2021-06-18,In store,2021-06-18 18:25:00
+1327,Ahmed Nwosu,07/04/1963,Male,ahmed.nwosu@example.org,+2345559372623,Ibadan,Regular,2024-10-22,App,2024-10-22 11:13:00
+1328,Joy Fashola,27/12/1977,F,joy.fashola@example.org,05557411358,Abuja,New,2026-10-20,Website,2026-10-20 17:13:00
+1329,Ngozi Adeyemi,24/04/1963,F,ngozi.adeyemi@example.org,+234 555 527 1796,Ibadan,Regular,2022-06-06,Website,2022-06-06 14:49:00
+1330,Halima Adewale,28/05/1974,Female,halima.adewale1@example.com,05554665691,Port Harcourt,New,2026-07-13,App,2026-07-13 19:12:00
+1331,Yusuf Etim,18/02/1967,M,yusuf.etim@example.org,+2345551673559,Abuja,Loyal,2023-09-13,In store,2023-09-13 08:26:00
+1332,Lanre Uzor,01/04/1991,Male,lanre.uzor@example.org,+234 555 857 6464,Abuja,Loyal,2024-08-08,Website,2024-08-08 15:49:00
+1333,Halima Usman,07/10/1992,f,Halima.Usman@example.com,+234 555 863 9848,Port Harcourt,Regular,2025-05-31,App,2025-05-31 12:17:00
+1334,Ngozi Nwachukwu,29/11/1989,F,ngozi.nwachukwu@example.net,+234 555 187 1192, Ibadan,Regular,2021-02-20,In store,2021-02-20 16:58:00
+1335,Yetunde Ekwueme,16/04/1965,F,yetunde.ekwueme@example.net,05551145200,Abuja,New,2023-10-02,App,2023-10-02 20:12:00
+1336,Ifeoma Adebayo,22/07/1997,f,ifeoma.adebayo@example.com,05559697155,Abuja,Regular,2022-09-15,App,2022-09-15 15:15:00
+1337,Damilola Adewale,15/08/1971,F, damilola.adewale@example.net ,05557756163,Lagos,Loyal,2021-02-22,App,2021-02-22 18:51:00
+1338,Gbenga Obi,01/07/2003,Male,gbenga.obi@example.org,05558366385,Lagos,New,2025-12-22,App,2025-12-22 11:40:00
+1339,Kunle Danjuma,06/11/2004,M,kunle.danjuma@example.org,+234 555 318 8096,Lagos,Regular,2021-09-14,App,2021-09-14 11:25:00
+1340,Ifeanyi Effiong,12/04/1962,M,ifeanyi.effiong@example.com,+2345554711087,Abuja,New,2023-04-29,In store,2023-04-29 13:12:00
+1341,Victor Abubakar,22/01/1993,M,victor.abubakar@example.com,+2345555966346,Port Harcourt,New,2024-11-16,In store,2024-11-16 12:55:00
+1342,Daniel Obi,16/02/1995,M,daniel.obi@example.org,+2345558442255,Lagos,Regular,2022-02-15,In store,2022-02-15 15:06:00
+1343,Folake Olawale,07/11/2001,f,folake.olawale@example.net,+2345552182092,lagos,Regular,2022-04-18,Website,2022-04-18 11:07:00
+1344,Yusuf Nwosu,19/01/1973,Male,yusuf.nwosu@example.org,+234 555 516 9549,IBADAN ,Regular,2025-01-21,In store,2025-01-21 15:42:00
+1345,Ebere Uzor,30/12/1965,F,Ebere.Uzor1@example.com,05552477220,Port Harcourt,Regular,2023-07-06,Website,2023-07-06 20:10:00
+1346,Grace Fashola,29/09/1976,F,grace.fashola1@example.org,+234 555 977 7730,Port Harcourt,Regular,2022-11-14,In store,2022-11-14 08:33:00
+1347,Amaka Ogunleye,01/06/2005,Female,amaka.ogunleye@example.com,+2345556612522,Lagos,New,2026-08-15,App,2026-08-15 20:10:00
+1348,Esther Yusuf,29/12/1965,F,esther.yusuf@example.net,+234 555 803 5325,Abuja,Loyal,2021-05-22,Website,2021-05-22 15:32:00
+1349,Ibrahim Bello,04/12/1971,M,ibrahim.bello@example.com,+234 555 909 3744,Abuja,Loyal,2023-09-11,In store,2023-09-11 10:23:00
+1350,Lanre Fashola,16/03/1993,M,lanre.fashola@example.org,+234 555 215 1669,Abuja,New,2021-08-09,In store,2021-08-09 15:56:00
+1351,Amaka Bakare,04/07/1985,F,amaka.bakare@example.com,05552418835,Abuja,New,2026-03-10,Website,2026-03-10 14:54:00
+1352,Aisha Usman,20/06/1971,F,aisha.usman@example.net,05557629103,Ibadan,Loyal,2024-01-15,App,2024-01-15 08:04:00
+1353,Ikenna Olawale,06/11/2006,M,ikenna.olawale1@example.net,+2345553531291,Abuja,Regular,2022-03-04,In store,2022-03-04 14:10:00
+1354,Samuel Oyelaran,05/02/1959,Male,samuel.oyelaran@example.com,+2345552766381,Lagos,Loyal,2021-05-12,App,2021-05-12 09:36:00
+1355,Grace Salami,05/08/1959,F,grace.salami@example.com,+234 555 251 9733,Ibadan,New,2026-04-12,App,2026-04-12 20:25:00
+1356,Obinna Idris,11/11/1985,M,obinna.idris@example.org,+2345558082995,Lagos,Loyal,2022-02-11,In store,2022-02-11 15:53:00
+1357,Jide Ekwueme,24/02/1972,m,jide.ekwueme@example.net,+234 555 252 9675,Lagos,Regular,2023-04-15,In store,2023-04-15 17:41:00
+1358,Yusuf Afolabi,05/05/2001,M,yusuf.afolabi@example.org,+234 555 729 2485,Lagos,New,2026-08-17,In store,2026-08-17 13:13:00
+1359,Yetunde Balogun,16/05/1998,Female,yetunde.balogun@example.com,05559006568,Lagos,Loyal,2021-09-06,In store,2021-09-06 13:30:00
+1360,Lanre Danjuma,13/08/1987,M,LANRE.DANJUMA@EXAMPLE.COM,05551238490,Lagos,New,2026-03-21,App,2026-03-21 10:05:00
+1361,Funke Onyeka,25/11/1980,Female,funke.onyeka@example.com,+234 555 293 7476,Lagos,Loyal,2022-10-26,In store,2022-10-26 13:00:00
+1362,Aisha Effiong,19/09/2003,Female,aisha.effiong@example.org,05555143056,Ibadan,Regular,2024-01-24,In store,2024-01-24 19:07:00
+1363,Amaka Bakare,13/03/1969,F,amaka.bakare1@example.org,+2345559408797,Abuja,New,2023-11-05,In store,2023-11-05 13:56:00
+1364,Abdullahi Lawal,10/12/1984,Male,abdullahi.lawal1@example.com,05551776739,Lagos,New,2025-07-27,In store,2025-07-27 10:09:00
+1365,Esther Akinola,13/01/1967,F,esther.akinola@example.org,+2345558656745,Lagos,Regular,2023-03-26,In store,2023-03-26 09:14:00
+1366,Gbenga Afolabi,11/08/1999,M,gbenga.afolabi1@example.org,05553961295,Abuja,New,2026-07-24,In store,2026-07-24 10:56:00
+1367,Aliyu Lawal,20/07/1969,Male,ALIYU.LAWAL@EXAMPLE.ORG,+2345557973272,Lagos,Regular,2024-12-06,In store,2024-12-06 20:00:00
+1368,Efosa Nwachukwu,06/10/1981,Male,efosa.nwachukwu@example.org,+2345552861815,Lagos,Regular,2024-01-10,In store,2024-01-10 11:36:00
+1369,Nneka Nnaji,09/03/1989,f,nneka.nnaji@example.com,+234 555 240 9409,Lagos,New,2025-10-06,In store,2025-10-06 13:36:00
+1370,Usman Afolabi,16/09/1999,M,usman.afolabi@example.com,05556178119,Lagos,Loyal,2024-09-20,In store,2024-09-20 18:34:00
+1371,Yusuf Okafor,20/05/2005,M,yusuf.okafor@example.org,+234 555 573 2057,Abuja,Regular,2021-01-11,App,2021-01-11 08:19:00
+1372,Hauwa Adebayo,31/10/1999,F,hauwa.adebayo@example.org,05554443978,Port Harcourt,Loyal,2024-10-11,In store,2024-10-11 16:33:00
+1373,Ngozi Danjuma,16/01/1983,F,ngozi.danjuma1@example.net,05559747196,Ibadan,New,2024-07-29,In store,2024-07-29 15:43:00
+1374,Ngozi Danjuma,11/08/1976,F,ngozi.danjuma2@example.net,05553967978,Abuja,New,2022-07-27,App,2022-07-27 13:57:00
+1375,Salamatu Lawal,26/01/1980,F,salamatu.lawal@example.net,05552647686,IBADAN ,Regular,2022-08-12,In store,2022-08-12 16:11:00
+1376,Ikenna Nwachukwu,14/10/1988,M,ikenna.nwachukwu@example.com,+234 555 133 4539,Lagos,Loyal,2024-10-10,In store,2024-10-10 12:27:00
+1377,Folake Okeke,22/03/1994,F,folake.okeke@example.net,05551085655,Port Harcourt,Loyal,2023-03-21,App,2023-03-21 15:52:00
+1378,Wale Okoro,21/01/1993,M,wale.okoro@example.net,+2345558904983,Lagos,Regular,2024-01-07,In store,2024-01-07 11:56:00
+1379,Daniel Bakare,28/11/2002,M,DANIEL.BAKARE@EXAMPLE.ORG,+234 555 585 6712,Lagos,Loyal,2024-01-08,In store,2024-01-08 18:04:00
+1380,Kelechi Nwachukwu,09/11/1984,m,Kelechi.Nwachukwu@example.com,+2345556901848,Lagos,New,2026-10-08,In store,2026-10-08 12:59:00
+1381,Ebere Ajayi,24/11/1989,Female,ebere.ajayi@example.org,+2345556433495,Lagos,New,2026-06-13,App,2026-06-13 15:41:00
+1382,Kunle Effiong,21/07/1984,M,kunle.effiong@example.com,+234 555 357 9856,Abuja,New,2026-08-02,In store,2026-08-02 12:12:00
+1383,Tunde Adewale,17/12/1989,M,tunde.adewale@example.net,+2345552379263,Port Harcourt,Regular,2024-08-12,App,2024-08-12 11:51:00
+1384,Esther Effiong,29/03/1989,F,esther.effiong@example.net,+234 555 352 2763,Port Harcourt,Loyal,2021-09-11,In store,2021-09-11 14:02:00
+1385,Maryam Danjuma,05/04/1994,F,maryam.danjuma@example.org,+2345558043353,Abuja,Loyal,2025-03-27,In store,2025-03-27 19:48:00
+1386,Grace Nwachukwu,04/12/1973,F,grace.nwachukwu@example.com,05556675211,Lagos,New,2026-04-14,Website,2026-04-14 15:13:00
+1387,Nneka Ekwueme,19/05/1984,Female,nneka.ekwueme@example.net,+2345554599142, Abuja,Regular,2024-06-08,App,2024-06-08 12:15:00
+1388,Sani Balogun,12/08/1961,Male,sani.balogun@example.net,+2345556614075,Ibadan,New,2022-07-25,App,2022-07-25 15:35:00
+1389,Ada Yusuf,17/12/1972,Female,ada.yusuf@example.org,05559679407,Port Harcourt,Regular,2024-02-22,App,2024-02-22 16:53:00
+1390,Kelechi Ogunleye,24/07/2000,M, kelechi.ogunleye@example.com ,+2345558907638,Lagos,New,2025-06-19,App,2025-06-19 09:46:00
+1391,Dayo Adebayo,18/08/2002,m,dayo.adebayo@example.com,05554644477,Abuja,Regular,2021-03-31,In store,2021-03-31 17:31:00
+1392,Ahmed Etim,24/04/1969,Male,ahmed.etim@example.com,+234 555 949 2644,Port Harcourt,Loyal,2022-08-27,App,2022-08-27 13:15:00
+1393,Uchenna Chukwu,09/01/1964,m,uchenna.chukwu@example.org,+234 555 656 7883,Ibadan,New,2022-01-18,In store,2022-01-18 09:49:00
+1394,Daniel Okeke,12/02/1962,Male,daniel.okeke@example.net,+2345552078228,Abuja,New,2024-08-28,In store,2024-08-28 12:24:00
+1395,Chioma Garba,09/02/1959,f,chioma.garba@example.com,05557842489,Port Harcourt,New,2026-02-13,In store,2026-02-13 19:11:00
+1396,Sani Yusuf,12/06/1986,M,sani.yusuf@example.org,+234 555 348 7568,Lagos,New,2026-07-04,In store,2026-07-04 10:37:00
+1397,Joy Akinola,19/09/1975,F,joy.akinola@example.com,05559784704,Ibadan,New,2026-06-30,In store,2026-06-30 14:31:00
+1398,Lanre Okonkwo,17/07/1970,M,lanre.okonkwo@example.net,+234 555 523 1880,Lagos,New,2026-08-03,In store,2026-08-03 08:58:00
+1399,Grace Abubakar,01/04/1999,f,grace.abubakar@example.org,05551813997,port harcourt,Loyal,2021-04-04,App,2021-04-04 12:51:00
+1400,Musa Okoro,06/05/1958,M,musa.okoro@example.com,05557083262,Abuja,Regular,2023-10-16,In store,2023-10-16 12:10:00
+1401,Fatima Ekwueme,01/02/2004,F,fatima.ekwueme@example.com,+2345557936782,Lagos,New,2025-09-26,In store,2025-09-26 20:53:00
+1402,Musa Afolabi,12/11/2003,M,musa.afolabi@example.org,05554851416,abuja,Regular,2021-07-13,Website,2021-07-13 20:37:00
+1403,Ibrahim Obi,16/07/1985,Male,ibrahim.obi@example.net,+2345558345450,Abuja,New,2026-04-13,App,2026-04-13 15:40:00
+1404,Ifeanyi Abubakar,09/08/1986,M,ifeanyi.abubakar@example.org,+234 555 514 4221,Lagos,Regular,2023-08-14,App,2023-08-14 13:32:00
+1405,Ahmed Akinola,29/11/2005,m,ahmed.akinola@example.com,+2345552814309,Ibadan,Regular,2021-09-15,In store,2021-09-15 14:16:00
+1406,Usman Ekwueme,11/06/1978,m,usman.ekwueme@example.com,+2345551059561,Port Harcourt,New,2022-11-19,App,2022-11-19 08:53:00
+1407,Chukwudi Idris,09/09/1961,M,chukwudi.idris@example.org,+234 555 106 3377,Lagos,Regular,2025-03-23,In store,2025-03-23 10:16:00
+1408,Aisha Adeyemi,08/08/2001,F,aisha.adeyemi@example.org,+234 555 212 5638,Abuja,New,2025-08-26,In store,2025-08-26 08:08:00
+1409,Ebere Abubakar,09/04/1983,Female,ebere.abubakar@example.org,+234 555 227 7214,Abuja,Loyal,2024-05-07,In store,2024-05-07 20:25:00
+1410,Babatunde Okoro,03/12/1966,M,babatunde.okoro@example.net,+234 555 607 4951,Abuja,Regular,2021-04-19,App,2021-04-19 15:05:00
+1411,Folake Adebayo,28/02/2003,F,folake.adebayo@example.com,05559677672,Lagos,Regular,2021-09-02,In store,2021-09-02 12:21:00
+1412,Ifeanyi Adewale,12/02/1982,Male,ifeanyi.adewale@example.org,05556155106,lagos,Regular,2023-05-27,In store,2023-05-27 19:15:00
+1413,Kelechi Oyelaran,17/08/1964,M,kelechi.oyelaran@example.com,05553476398,Abuja,Loyal,2023-06-17,App,2023-06-17 19:02:00
+1414,Esther Ajayi,15/02/1978,Female,esther.ajayi@example.net,+2345555147646,Ibadan,New,2023-03-05,In store,2023-03-05 11:15:00
+1415,Kelechi Afolabi,03/04/1959,m,KELECHI.AFOLABI@EXAMPLE.COM,+234 555 426 8930,Abuja,Loyal,2021-04-28,In store,2021-04-28 10:57:00
+1416,Emeka Okafor,18/09/1970,M,emeka.okafor@example.org,05559061351,Abuja,New,2024-03-31,App,2024-03-31 17:57:00
+1417,Damilola Onyeka,11/03/1962,F,damilola.onyeka@example.org,+2345555684110,Abuja,Loyal,2023-12-01,Website,2023-12-01 12:39:00
+1418,Abdullahi Abubakar,28/08/1962,m,abdullahi.abubakar@example.org,+2345551104819,Lagos,New,2025-12-21,In store,2025-12-21 13:40:00
+1419,Folake Eze,24/06/1959,F,folake.eze@example.com,+2345559178039,Lagos,New,2026-04-09,In store,2026-04-09 18:20:00
+1420,Ikenna Chukwu,14/08/1964,M,ikenna.chukwu@example.com,+234 555 385 5934,Lagos,Regular,2023-02-18,Website,2023-02-18 14:43:00
+1421,Lanre Akinola,12/01/1976,Male,lanre.akinola@example.org,+2345555813468,Port Harcourt,Regular,2024-06-30,In store,2024-06-30 17:34:00
+1422,Daniel Ogunleye,23/12/1961,m,daniel.ogunleye@example.org,+2345555571349,Lagos,Loyal,2023-05-05,In store,2023-05-05 14:57:00
+1423,Aliyu Abubakar,11/12/1965,M, aliyu.abubakar@example.com ,05559227797,Lagos,Loyal,2021-09-29,In store,2021-09-29 16:40:00
+1424,Dayo Adewale,11/05/1987,m,dayo.adewale@example.org,05559958158,Ibadan,Regular,2023-10-24,In store,2023-10-24 19:27:00
+1425,Yetunde Abubakar,26/12/1971,F,yetunde.abubakar@example.com,+2345557942052,Lagos,New,2026-08-03,App,2026-08-03 17:21:00
+1426,Femi Onyeka,24/04/1972,Male,femi.onyeka@example.com,+2345553561735,Ibadan,Regular,2023-05-17,App,2023-05-17 15:51:00
+1427,Segun Eze,15/12/1983,m,segun.eze@example.org,+234 555 296 4701,Port Harcourt,Loyal,2021-06-07,In store,2021-06-07 20:25:00
+1428,Sade Danjuma,08/02/1963,F,sade.danjuma@example.net,+2345554044832,Lagos,Loyal,2023-04-05,Website,2023-04-05 19:30:00
+1429,Joy Nwachukwu,02/01/2005,F,joy.nwachukwu1@example.net,05558402710,Port Harcourt,New,2026-03-25,App,2026-03-25 08:52:00
+1430,Musa Adeyemi,19/08/2003,M,musa.adeyemi@example.net,+2345555156540,Lagos,New,2021-10-02,In store,2021-10-02 10:23:00
+1431,Ebere Effiong,05/01/1984,f,ebere.effiong@example.com,05556285521,Lagos,Regular,2025-05-13,App,2025-05-13 08:23:00
+1432,Nneka Nwosu,18/10/1980,F,Nneka.Nwosu@example.com,+234 555 766 9737,Lagos,New,2026-01-26,App,2026-01-26 11:41:00
+1433,Emeka Balogun,16/09/1974,Male,emeka.balogun1@example.net,+2345558487833,Port Harcourt,Regular,2024-11-01,In store,2024-11-01 16:50:00
+1434,Babatunde Okonkwo,02/07/2002,M,babatunde.okonkwo1@example.com,05557338607,Lagos,Regular,2023-04-12,In store,2023-04-12 18:38:00
+1435,Ada Akinola,05/04/1983,F,ada.akinola1@example.org,+234 555 761 3554,Ibadan,Loyal,2022-06-10,In store,2022-06-10 08:32:00
+1436,Chinedu Chukwu,03/07/1973,m, chinedu.chukwu@example.net ,+2345551431571,Abuja,Regular,2024-09-08,App,2024-09-08 10:37:00
+1437,Damilola Bakare,16/03/1996,F,damilola.bakare@example.org,+234 555 637 3393,port harcourt,New,2025-10-31,In store,2025-10-31 12:09:00
+1438,Aisha Ajayi,19/01/2000,F,aisha.ajayi@example.net,05559866699,Lagos,Regular,2024-06-18,In store,2024-06-18 19:30:00
+1439,Fatima Adewale,31/10/1988,F,fatima.adewale@example.com,05554116508,Ibadan,Regular,2021-08-19,In store,2021-08-19 18:25:00
+1440,Grace Salami,14/03/1977,F,grace.salami1@example.net,+2345551409272,Port Harcourt,New,2023-05-09,In store,2023-05-09 13:02:00
+1441,Kemi Afolabi,18/02/1972,f,kemi.afolabi@example.net,05555764459,Lagos,Loyal,2021-11-28,App,2021-11-28 14:37:00
+1442,Oluchi Adebayo,30/05/1992,Female,OLUCHI.ADEBAYO@EXAMPLE.COM,+2345554396609,Abuja,New,2026-07-08,In store,2026-07-08 09:52:00
+1443,Chinedu Idris,26/06/1978,M,chinedu.idris@example.org,05552237059,Lagos,New,2022-08-08,In store,2022-08-08 18:10:00
+1444,Rukayat Lawal,16/11/1966,Female,rukayat.lawal@example.com,05554213111,Ibadan,Regular,2022-11-08,App,2022-11-08 13:47:00
+1445,Nnamdi Yusuf,11/04/2006,M,nnamdi.yusuf@example.net,+234 555 354 9408,Lagos,Loyal,2024-10-10,Website,2024-10-10 10:30:00
+1446,Osaze Okonkwo,30/11/1978,M,osaze.okonkwo@example.org,+234 555 957 3571,Lagos,Regular,2021-02-20,App,2021-02-20 13:06:00
+1447,Adaeze Fashola,19/05/1991,F,adaeze.fashola@example.org,+2345553827152,Lagos,New,2026-05-18,App,2026-05-18 13:44:00
+1448,Rukayat Garba,15/08/1961,F, rukayat.garba@example.net ,+234 555 304 5630,Lagos,Regular,2021-02-18,In store,2021-02-18 11:31:00
+1449,Hauwa Yusuf,29/09/1979,f,hauwa.yusuf@example.org,+2345557395684,Abuja,New,2026-06-24,In store,2026-06-24 17:42:00
+1450,Folake Okoro,06/10/1968,F,folake.okoro@example.org,05557099320,Port Harcourt,Loyal,2024-12-28,In store,2024-12-28 13:17:00
+1451,Temitope Danjuma,26/09/2001,F,Temitope.Danjuma@example.com,+2345555662225,abuja,New,2026-01-29,In store,2026-01-29 09:19:00
+1452,Bayo Aminu,28/10/1976,Male,bayo.aminu@example.org,+2345553092417,Ibadan,New,2025-04-12,App,2025-04-12 12:08:00
+1453,Salamatu Bakare,31/03/1974,f,salamatu.bakare1@example.org,+234 555 930 9584,Ibadan,New,2025-07-26,App,2025-07-26 15:13:00
+1454,Chinedu Olawale,17/07/1996,M,chinedu.olawale@example.org,+234 555 683 3035,Lagos,Loyal,2021-10-19,Website,2021-10-19 10:46:00
+1455,Zainab Olawale,27/11/1979,F,zainab.olawale1@example.org,05556624072,Lagos,New,2025-04-16,App,2025-04-16 10:18:00
+1456,Obinna Bello,21/09/1992,M,obinna.bello@example.net,05554954427,Lagos,Regular,2025-01-11,Website,2025-01-11 18:35:00
+1457,Salamatu Idris,19/06/1981,f,salamatu.idris@example.com,05555083278,abuja,Loyal,2025-05-09,App,2025-05-09 17:11:00
+1458,Sani Okeke,07/01/1958,Male,sani.okeke1@example.net,+234 555 969 6557,Lagos,New,2026-01-04,App,2026-01-04 08:42:00
+1459,Kemi Bakare,30/11/1965,f,kemi.bakare1@example.net,+2345557776304,Ibadan,Regular,2025-05-28,In store,2025-05-28 08:01:00
+1460,Kunle Lawal,27/08/1992,m,kunle.lawal@example.org,+2345556924354,Port Harcourt,New,2026-01-25,In store,2026-01-25 18:55:00
+1461,Sani Mohammed,27/02/2002,Male,sani.mohammed1@example.com,+234 555 193 9326,Port Harcourt,Regular,2022-02-14,App,2022-02-14 10:19:00
+1462,Ibrahim Bello,12/04/1975,m,ibrahim.bello1@example.net,+2345554708554,Port Harcourt,New,2026-04-27,Website,2026-04-27 08:54:00
+1463,Precious Olawale,13/04/1963,F,precious.olawale@example.com,+234 555 284 7192,Lagos,Loyal,2023-03-21,App,2023-03-21 12:58:00
+1464,Gbenga Ogbu,24/09/1996,Male,gbenga.ogbu@example.net,05553687653,Abuja,Regular,2024-12-08,App,2024-12-08 12:34:00
+1465,Damilola Lawal,20/01/1989,F,damilola.lawal@example.org,+2345553443464,Lagos,Regular,2024-02-14,In store,2024-02-14 17:13:00
+1466,Babatunde Obi,13/04/1984,M,babatunde.obi@example.net,+234 555 531 4217,Lagos,New,2024-08-07,In store,2024-08-07 12:14:00
+1467,Busola Oyelaran,05/01/1976,F,busola.oyelaran@example.com,+2345553174704,port harcourt,New,2021-01-12,App,2021-01-12 13:13:00
+1468,Sani Effiong,29/07/1985,M,sani.effiong@example.com,+234 555 601 4406,Port Harcourt,New,2026-07-12,In store,2026-07-12 14:39:00
+1469,Suleiman Nwachukwu,29/08/1986,M,suleiman.nwachukwu@example.com,05554414635,Abuja,New,2025-10-24,App,2025-10-24 09:06:00
+1470,Ifeoma Nnaji,17/04/1960,Female,ifeoma.nnaji@example.org,+234 555 730 8175,Port Harcourt,Regular,2021-12-24,Website,2021-12-24 15:58:00
+1471,Chukwudi Nwosu,31/01/2006,M,chukwudi.nwosu@example.org,+234 555 895 8103,LAGOS ,New,2026-04-10,App,2026-04-10 18:43:00
+1472,Dayo Okonkwo,18/07/1959,m,dayo.okonkwo@example.org,05551838218,Port Harcourt,Regular,2022-02-08,In store,2022-02-08 20:28:00
+1473,Efosa Danjuma,10/01/1980,m,efosa.danjuma@example.net,+234 555 575 3164,Lagos,Regular,2022-09-21,App,2022-09-21 18:51:00
+1474,Emeka Balogun,15/05/1973,Male, emeka.balogun2@example.org ,05554447800,Lagos,New,2025-07-19,In store,2025-07-19 08:05:00
+1475,Sani Lawal,01/12/1994,M,sani.lawal@example.org,05559485793,abuja,New,2021-07-04,In store,2021-07-04 20:02:00
+1476,Fatima Etim,29/09/1960,F,FATIMA.ETIM@EXAMPLE.NET,+2345559903391,Ibadan,New,2025-10-01,In store,2025-10-01 17:12:00
+1477,Grace Adebayo,21/05/1992,F,grace.adebayo@example.net,+234 555 662 8206,Abuja,Loyal,2023-02-09,App,2023-02-09 13:59:00
+1478,Rukayat Ibrahim,30/10/1972,F,rukayat.ibrahim@example.com,05557889251,Lagos,New,2026-03-17,In store,2026-03-17 11:54:00
+1479,Daniel Obi,14/11/1962,M,daniel.obi1@example.net,05556505518,Ibadan,Loyal,2023-10-29,In store,2023-10-29 19:22:00
+1480,Kelechi Olawale,15/11/1993,M,kelechi.olawale1@example.org,+2345555157348,Lagos,Loyal,2022-05-22,App,2022-05-22 17:28:00
+1481,Ifeoma Mohammed,29/08/1964,f,Ifeoma.Mohammed@example.com,+2345559233305,Port Harcourt,Loyal,2024-06-07,In store,2024-06-07 13:49:00
+1482,Emeka Mohammed,17/06/1973,Male,emeka.mohammed@example.net,05559906635,Port Harcourt,Regular,2022-08-11,App,2022-08-11 12:33:00
+1483,Chinedu Fashola,26/01/1999,M,chinedu.fashola@example.org,+2345555366792,Lagos,Regular,2023-08-18,In store,2023-08-18 16:22:00
+1484,Ikenna Nnaji,28/10/1966,M,Ikenna.Nnaji@example.com,05557817567,Abuja,Loyal,2024-03-18,In store,2024-03-18 17:29:00
+1485,Ibrahim Nwachukwu,17/03/2002,M,ibrahim.nwachukwu@example.net,+234 555 701 3170,Lagos,Regular,2023-12-21,In store,2023-12-21 18:33:00
+1486,Lanre Salami,09/03/1969,m,lanre.salami@example.com,05559425262,Port Harcourt,Regular,2023-09-29,App,2023-09-29 08:48:00
+1487,Amaka Obi,23/11/2002,F,Amaka.Obi@example.com,+234 555 581 3168,Lagos,Regular,2022-07-28,App,2022-07-28 13:59:00
+1488,Kemi Balogun,21/07/1990,f,kemi.balogun1@example.org,05557145916,Abuja,New,2021-01-27,App,2021-01-27 09:44:00
+1489,Ebere Adeyemi,15/06/1971,F,ebere.adeyemi@example.com,05556884342,Ibadan,Regular,2022-06-19,In store,2022-06-19 10:08:00
+1490,Segun Ibrahim,21/10/1982,M,segun.ibrahim@example.net,+2345553761939,Lagos,Regular,2023-11-02,Website,2023-11-02 18:07:00
+1491,Bayo Ekwueme,14/12/1991,M,bayo.ekwueme@example.net,05555248009,Port Harcourt,Regular,2024-11-29,In store,2024-11-29 12:10:00
+1492,Zainab Salami,29/08/1994,f,zainab.salami@example.org,+2345552619746,Ibadan,Regular,2023-08-26,App,2023-08-26 08:26:00
+1493,Victor Abubakar,02/04/1980,M,victor.abubakar1@example.com,+234 555 470 3932,Port Harcourt,New,2026-07-22,Website,2026-07-22 09:13:00
+1494,Kemi Balogun,10/05/1998,F,kemi.balogun2@example.org,+2345554522904,Abuja,Loyal,2023-09-20,In store,2023-09-20 08:34:00
+1495,Bisi Abubakar,19/11/1962,Female,bisi.abubakar@example.org,+2345558926229,Ibadan,Loyal,2024-02-21,In store,2024-02-21 16:28:00
+1496,Adaeze Nwachukwu,05/06/1994,F,adaeze.nwachukwu1@example.org,+2345559132074, Abuja,New,2022-05-02,In store,2022-05-02 09:32:00
+1497,Sani Balogun,09/12/1966,m,sani.balogun1@example.org,+2345555252440,Ibadan,Loyal,2021-11-06,In store,2021-11-06 20:31:00
+1498,Sani Oyelaran,09/07/1996,M,sani.oyelaran@example.org,+234 555 949 4456,ABUJA ,Regular,2021-10-19,In store,2021-10-19 13:38:00
+1499,Ibrahim Aminu,21/08/1961,M,ibrahim.aminu@example.com,+2345559044307,Abuja,Regular,2022-10-08,In store,2022-10-08 14:11:00
+1500,Joy Danjuma,29/12/1988,Female,joy.danjuma@example.org,+2345559356780,Port Harcourt,New,2024-02-10,In store,2024-02-10 14:09:00
+1501,Obinna Salami,02/03/1977,M,obinna.salami@example.com,+2345557842060,Abuja,Regular,2023-07-21,App,2023-07-21 12:41:00
+1502,Ada Obi,29/07/2002,F,ada.obi@example.com,+2345558432719,Ibadan,Loyal,2022-02-16,In store,2022-02-16 15:23:00
+1503,Aliyu Ajayi,23/12/1971,M,aliyu.ajayi@example.org,+2345557834175,Abuja,Regular,2024-03-25,In store,2024-03-25 09:56:00
+1504,Rukayat Eze,28/06/1980,F,rukayat.eze@example.net,+2345558855641, Abuja,Regular,2024-08-08,In store,2024-08-08 12:10:00
+1505,Segun Okafor,17/05/1975,M,Segun.Okafor@example.com,05557728085,Abuja,Regular,2021-04-22,App,2021-04-22 12:50:00
+1506,Ada Aminu,07/07/1974,F,ada.aminu@example.net,05558508172,Ibadan,Regular,2024-10-17,In store,2024-10-17 14:02:00
+1507,Adaeze Oyelaran,17/03/2000,f,adaeze.oyelaran@example.org,+2345559424989,Lagos,Regular,2021-08-22,App,2021-08-22 08:00:00
+1508,Esther Salami,05/03/2005,Female,esther.salami@example.com,05552976150,Lagos,New,2024-05-13,In store,2024-05-13 14:11:00
+1509,Folake Ibrahim,26/06/1990,Female,folake.ibrahim@example.com,05557158171,Ibadan,New,2026-09-30,App,2026-09-30 15:22:00
+1510,Tolu Fashola,07/11/1964,Female,tolu.fashola@example.org,+2345556621369,Port Harcourt,New,2026-01-30,In store,2026-01-30 15:30:00
+1511,Precious Aminu,06/09/1991,F,precious.aminu1@example.net,+234 555 143 2017,port harcourt,New,2026-01-20,In store,2026-01-20 13:32:00
+1512,Busola Oyelaran,14/02/1990,F,busola.oyelaran1@example.org,+2345551681767,Ibadan,New,2021-06-14,In store,2021-06-14 10:34:00
+1513,Sade Garba,06/05/1987,F,sade.garba@example.org,+2345558503865,Lagos,New,2026-08-08,In store,2026-08-08 12:33:00
+1514,Tunde Okafor,18/02/1999,M,tunde.okafor@example.com,05551202165,Lagos,Regular,2021-06-23,In store,2021-06-23 15:49:00
+1515,Emeka Bakare,18/04/1985,M,EMEKA.BAKARE@EXAMPLE.ORG,+234 555 646 5800,Abuja,New,2022-07-09,App,2022-07-09 20:44:00
+1516,Ese Bakare,10/04/2000,F,ese.bakare@example.net,05558604583,Lagos,Loyal,2023-12-15,Website,2023-12-15 11:41:00
+1517,Dayo Ekwueme,20/12/1987,Male,dayo.ekwueme1@example.org,+234 555 147 7245,Lagos,Loyal,2022-05-13,In store,2022-05-13 10:18:00
+1518,Rukayat Adebayo,22/03/2006,F,RUKAYAT.ADEBAYO1@EXAMPLE.ORG,+2345559602349,Abuja,New,2026-06-17,In store,2026-06-17 10:12:00
+1519,Tolu Nwachukwu,02/12/1976,Female,tolu.nwachukwu@example.org,+234 555 216 5430,Lagos,Loyal,2023-03-17,In store,2023-03-17 14:07:00
+1520,Chiamaka Nwachukwu,28/08/2004,F,chiamaka.nwachukwu@example.org,+234 555 570 5293,Port Harcourt,New,2026-10-25,In store,2026-10-25 09:17:00
+1521,Zainab Mohammed,26/09/1983,Female,zainab.mohammed@example.com,+2345557928292,Port Harcourt,Regular,2023-08-14,In store,2023-08-14 18:58:00
+1522,Halima Mohammed,03/03/1990,Female,halima.mohammed@example.org,+234 555 138 4603,PORT HARCOURT ,New,2026-06-15,Website,2026-06-15 14:26:00
+1523,Tobi Chukwu,05/01/1964,m,tobi.chukwu1@example.net,+234 555 825 1317,Lagos,Loyal,2024-12-13,App,2024-12-13 09:27:00
+1524,Tolu Etim,06/07/1963,Female,tolu.etim@example.net,+234 555 496 8482,Lagos,Regular,2024-02-10,App,2024-02-10 09:04:00
+1525,Ifeanyi Obi,18/02/1967,Male,ifeanyi.obi1@example.com,+2345554768284,Lagos,Regular,2024-10-04,App,2024-10-04 19:35:00
+1526,Lanre Afolabi,16/08/1958,M,lanre.afolabi@example.com,05551039818,Ibadan,Loyal,2024-10-09,In store,2024-10-09 15:30:00
+1527,Ahmed Olawale,09/08/1971,m,ahmed.olawale@example.com,+234 555 639 6502,Ibadan,Loyal,2022-11-16,In store,2022-11-16 08:42:00
+1528,Tunde Etim,24/05/1974,M,tunde.etim@example.com,+2345554839786,Abuja,Loyal,2024-02-23,App,2024-02-23 10:44:00
+1529,Folake Usman,28/05/1974,F,folake.usman@example.com,+2345551048746,Ibadan,Loyal,2022-07-07,Website,2022-07-07 19:38:00
+1530,Bayo Yusuf,11/03/2005,Male,bayo.yusuf@example.org,+2345558951381,Lagos,New,2025-08-22,In store,2025-08-22 20:32:00
+1531,Amaka Mohammed,30/10/1990,F,amaka.mohammed@example.com,+2345553761214, Lagos,Loyal,2025-02-21,In store,2025-02-21 14:57:00
+1532,Aisha Okafor,08/05/2002,F,aisha.okafor@example.com,+2345553977609,Abuja,Regular,2022-04-30,App,2022-04-30 15:49:00
+1533,Fatima Etim,06/04/2004,Female,fatima.etim1@example.org,+2345552277843,Abuja,Regular,2024-04-20,In store,2024-04-20 08:11:00
+1534,Emeka Akinola,25/03/1975,M,emeka.akinola@example.com,+2345553046150,Abuja,New,2024-01-09,App,2024-01-09 13:42:00
+1535,Precious Oyelaran,02/12/1974,Female,precious.oyelaran@example.org,05559517558,Ibadan,Loyal,2022-06-05,In store,2022-06-05 11:48:00
+1536,Temitope Ibrahim,19/10/1987,Female,temitope.ibrahim@example.org,05555688435,Lagos,New,2025-09-23,In store,2025-09-23 13:04:00
+1537,Musa Yusuf,24/03/1978,M, musa.yusuf@example.com ,05557542441,Ibadan,New,2025-11-22,In store,2025-11-22 11:11:00
+1538,Temitope Danjuma,20/11/1976,Female,temitope.danjuma1@example.net,+234 555 864 8077,lagos,New,2023-11-08,In store,2023-11-08 10:24:00
+1539,Sani Nwosu,12/02/1973,M,sani.nwosu@example.org,+2345559302436,Lagos,Regular,2025-03-07,App,2025-03-07 16:31:00
+1540,Uche Nwachukwu,03/05/1961,Female,uche.nwachukwu@example.org,+234 555 413 1545,Lagos,Regular,2023-11-23,In store,2023-11-23 09:17:00
+1541,Ebere Nnaji,17/03/1999,F,EBERE.NNAJI@EXAMPLE.ORG,+234 555 468 1522,Abuja,Regular,2024-11-29,Website,2024-11-29 15:58:00
+1542,Tobi Adeyemi,25/03/1991,m,tobi.adeyemi@example.org,+2345555705093,Abuja,Loyal,2023-06-23,App,2023-06-23 18:17:00
+1543,Maryam Garba,24/05/1964,Female,maryam.garba@example.com,+2345558109724,Port Harcourt,New,2024-02-12,In store,2024-02-12 08:57:00
+1544,Sani Lawal,20/11/1985,m,sani.lawal1@example.net,+2345555446806,Lagos,Regular,2022-02-18,In store,2022-02-18 08:44:00
+1545,Yusuf Olawale,20/09/1968,m,yusuf.olawale@example.com,05551712782,Port Harcourt,Regular,2022-06-05,App,2022-06-05 12:05:00
+1546,Busola Balogun,05/08/1965,F,busola.balogun@example.net,+234 555 991 2779,Port Harcourt,Regular,2025-04-07,App,2025-04-07 17:04:00
+1547,Dayo Abubakar,09/04/2001,m, dayo.abubakar@example.com ,05557621365,Abuja,Regular,2024-04-05,Website,2024-04-05 17:17:00
+1548,Zainab Adewale,02/07/1979,Female,zainab.adewale@example.com,+234 555 588 8940,Lagos,New,2026-01-16,In store,2026-01-16 14:20:00
+1549,Obinna Adebayo,30/08/1989,Male,obinna.adebayo@example.net,+2345553308582,Ibadan,Loyal,2025-03-22,In store,2025-03-22 12:06:00
+1550,Obinna Garba,22/02/1967,M,obinna.garba@example.net,+234 555 612 9417,Abuja,New,2024-07-07,In store,2024-07-07 14:24:00
+1551,Wale Effiong,15/04/1960,Male,wale.effiong@example.net,05556596948,Port Harcourt,New,2025-12-04,In store,2025-12-04 16:45:00
+1552,Efosa Bello,06/08/1999,Male,efosa.bello@example.org,05553454795,Lagos,New,2024-05-01,App,2024-05-01 13:17:00
+1553,Aliyu Ajayi,03/06/2004,M,aliyu.ajayi1@example.net,+234 555 821 6944,Ibadan,New,2026-06-24,App,2026-06-24 12:41:00
+1554,Suleiman Balogun,18/02/1999,M,suleiman.balogun@example.net,+2345554643082,Lagos,New,2025-08-06,In store,2025-08-06 19:27:00
+1555,Sade Oyelaran,06/04/1992,Female,sade.oyelaran@example.net,+2345558806803,Ibadan,Regular,2023-08-30,In store,2023-08-30 10:04:00
+1556,Sade Salami,17/09/1977,Female,sade.salami@example.net,+234 555 413 1438,Port Harcourt,New,2026-10-17,In store,2026-10-17 12:24:00
+1557,Rukayat Nwosu,11/01/1985,f,rukayat.nwosu@example.net,05553888781,Abuja,New,2026-01-10,In store,2026-01-10 14:22:00
+1558,Daniel Nwachukwu,17/03/1988,M,daniel.nwachukwu1@example.net,05552114744,ABUJA ,Loyal,2023-02-14,In store,2023-02-14 18:50:00
+1559,Amaka Yusuf,28/05/2003,F, amaka.yusuf@example.net ,+2345554198213,Port Harcourt,Regular,2024-11-27,App,2024-11-27 19:16:00
+1560,Ahmed Usman,15/05/1971,M,ahmed.usman@example.net,+2345557467267,Lagos,Loyal,2023-07-27,App,2023-07-27 16:36:00
+1561,Hauwa Okeke,02/10/1963,F,hauwa.okeke@example.org,+234 555 228 7149,Lagos,Regular,2023-01-16,App,2023-01-16 12:18:00
+1562,Tolu Balogun,27/01/1978,F,tolu.balogun@example.net,+234 555 681 9891,Port Harcourt,Loyal,2023-05-23,In store,2023-05-23 18:49:00
+1563,Halima Okoro,21/09/2001,F,halima.okoro@example.org,+2345555894242,Abuja,New,2025-07-13,In store,2025-07-13 11:40:00
+1564,Adaeze Idris,04/02/2004,f,adaeze.idris@example.com,05556041451,Lagos,New,2026-03-11,In store,2026-03-11 20:54:00
+1565,Esther Fashola,01/07/1981,F, esther.fashola@example.com ,+2345553097657,lagos,Regular,2021-04-09,In store,2021-04-09 08:55:00
+1566,Ese Adebayo,06/01/1983,f,ese.adebayo@example.com,05552716716,Lagos,Regular,2021-10-16,In store,2021-10-16 16:40:00
+1567,Jide Ekwueme,07/08/1984,M,jide.ekwueme1@example.com,+2345554264898,Abuja,Loyal,2025-03-16,In store,2025-03-16 11:51:00
+1568,Ada Chukwu,25/02/2000,f,ada.chukwu1@example.org,05558762894,Lagos,New,2026-03-27,In store,2026-03-27 16:07:00
+1569,Blessing Adebayo,18/05/1996,F,blessing.adebayo@example.org,05559022021,Lagos,New,2026-09-02,Website,2026-09-02 16:17:00
+1570,Temitope Chukwu,19/04/1977,F,temitope.chukwu@example.org,+234 555 993 3540,Ibadan,Regular,2021-08-18,App,2021-08-18 18:33:00
+1571,Ada Etim,19/12/1985,Female,ada.etim@example.org,+234 555 186 3731,Ibadan,Loyal,2025-02-15,In store,2025-02-15 09:42:00
+1572,Salamatu Danjuma,26/01/1978,F,salamatu.danjuma@example.com,+2345557084325,Ibadan,New,2025-10-23,App,2025-10-23 09:29:00
+1573,Bisi Chukwu,30/10/1965,Female,bisi.chukwu1@example.com,+234 555 513 4137,Lagos,New,2026-06-13,Website,2026-06-13 16:15:00
+1574,Blessing Akinola,19/09/1961,F,blessing.akinola@example.org,+234 555 616 1355,Ibadan,Loyal,2021-12-27,In store,2021-12-27 15:09:00
+1575,Chiamaka Adebayo,30/09/1980,F,chiamaka.adebayo@example.org,05556693246,Ibadan,Regular,2023-11-17,In store,2023-11-17 19:39:00
+1576,Funke Mohammed,07/01/1967,F,funke.mohammed@example.net,05552352993,Abuja,New,2022-08-14,In store,2022-08-14 08:36:00
+1577,Ese Ekwueme,17/03/1995,F,ese.ekwueme@example.org,05553817245,Lagos,Regular,2023-02-08,App,2023-02-08 15:40:00
+1578,Bayo Afolabi,07/04/1981,m,bayo.afolabi@example.com,+2345552452846,Abuja,New,2025-11-07,Website,2025-11-07 09:11:00
+1579,Ahmed Balogun,14/08/1964,M,ahmed.balogun@example.com,+2345551563363,Abuja,New,2026-08-08,App,2026-08-08 10:39:00
+1580,Segun Adewale,25/06/1973,M,segun.adewale@example.net,+234 555 747 9214,Lagos,Regular,2022-03-04,App,2022-03-04 09:39:00
+1581,Esther Abubakar,16/03/1964,Female,esther.abubakar1@example.org,05558524260,Port Harcourt,Loyal,2022-07-31,In store,2022-07-31 10:52:00
+1582,Ebere Bello,27/08/1991,F,ebere.bello@example.net,+2345557318683,Abuja,New,2026-03-03,App,2026-03-03 11:10:00
+1583,Babatunde Okonkwo,28/02/1960,Male,babatunde.okonkwo2@example.org,+234 555 757 1514,Abuja,New,2022-10-08,In store,2022-10-08 10:04:00
+1584,Yetunde Obi,16/02/1969,Female,yetunde.obi2@example.com,05558366613,Ibadan,Loyal,2023-04-23,In store,2023-04-23 12:21:00
+1585,Yusuf Ajayi,06/11/1974,M,yusuf.ajayi1@example.net,05559419331,Ibadan,New,2026-06-13,In store,2026-06-13 17:29:00
+1586,Efosa Olawale,03/09/1968,Male,efosa.olawale@example.org,+234 555 889 5445,Lagos,New,2026-07-04,In store,2026-07-04 16:35:00
+1587,Ese Eze,19/11/1992,F,ese.eze@example.net,05559887343,Port Harcourt,Loyal,2022-12-03,In store,2022-12-03 20:24:00
+1588,Efosa Idris,06/05/1985,M,EFOSA.IDRIS1@EXAMPLE.ORG,+2345553526448,Port Harcourt,New,2026-04-17,App,2026-04-17 15:51:00
+1589,Zainab Usman,26/10/1970,F,zainab.usman@example.org,+2345553512903,Abuja,New,2026-02-28,In store,2026-02-28 13:41:00
+1590,Nneka Afolabi,27/11/1989,F,nneka.afolabi@example.org,+2345555841025,Ibadan,New,2025-06-07,In store,2025-06-07 18:18:00
+1591,Nneka Okoro,04/08/2003,F,nneka.okoro1@example.org,+2345555055929,Abuja,Loyal,2021-09-09,In store,2021-09-09 09:21:00
+1592,Victor Nwachukwu,02/11/1964,M,victor.nwachukwu@example.org,+2345559838180,Abuja,New,2026-04-13,App,2026-04-13 19:55:00
+1593,Nnamdi Yusuf,25/04/1960,Male, nnamdi.yusuf1@example.net ,+234 555 844 3959,Lagos,Regular,2022-02-23,App,2022-02-23 16:18:00
+1594,Chinedu Ajayi,11/02/2006,M,chinedu.ajayi@example.org,+234 555 547 1507,Ibadan,New,2026-03-03,In store,2026-03-03 11:10:00
+1595,Segun Bakare,19/11/1977,M,segun.bakare@example.com,+2345557241723,port harcourt,Regular,2021-06-01,Website,2021-06-01 13:40:00
+1596,Ada Ogunleye,04/06/1974,Female,ada.ogunleye@example.net,05554595289,Lagos,New,2026-04-23,App,2026-04-23 14:06:00
+1597,Ebere Adebayo,06/09/1972,f,ebere.adebayo@example.org,+2345553675842,Abuja,New,2026-07-17,In store,2026-07-17 14:03:00
+1598,Samuel Lawal,19/10/1971,M,samuel.lawal@example.net,05556923234,Lagos,New,2026-08-21,Website,2026-08-21 12:01:00
+1599,Ngozi Etim,12/04/1964,Female,ngozi.etim2@example.com,05558794655,Lagos,New,2026-06-30,In store,2026-06-30 11:33:00
+1600,Nneka Adebayo,21/03/2001,F,Nneka.Adebayo@example.com,+234 555 169 3958,Lagos,Loyal,2022-06-26,App,2022-06-26 10:48:00
+1601,Nneka Ogunleye,22/05/1977,F,nneka.ogunleye1@example.net,05559297175,Abuja,Loyal,2023-04-13,In store,2023-04-13 18:27:00
+1602,Usman Okeke,29/04/1997,M,usman.okeke@example.net,05553998023,lagos,Regular,2021-01-14,In store,2021-01-14 15:48:00
+1603,Femi Eze,14/02/1964,m,femi.eze@example.org,+234 555 498 4672,Lagos,New,2024-05-04,App,2024-05-04 16:26:00
+1604,Yusuf Idris,06/11/2000,M,yusuf.idris@example.net,+234 555 802 8297,Abuja,Regular,2024-11-22,In store,2024-11-22 15:27:00
+1605,Ifeoma Afolabi,08/02/1991,f,ifeoma.afolabi@example.com,+234 555 933 8557, Abuja,Regular,2022-07-22,Website,2022-07-22 12:28:00
+1606,Ahmed Adeyemi,07/05/1975,m,ahmed.adeyemi@example.com,+2345556408770,Ibadan,Regular,2024-08-10,In store,2024-08-10 18:31:00
+1607,Joy Okoro,11/05/1981,F,joy.okoro@example.org,+2345558366257,Ibadan,Regular,2022-08-01,In store,2022-08-01 16:24:00
+1608,Ngozi Bakare,04/05/1999,Female,ngozi.bakare@example.net,+2345553405114,Lagos,Regular,2023-07-01,App,2023-07-01 11:52:00
+1609,Ikenna Okonkwo,15/07/1961,M,ikenna.okonkwo@example.org,+2345559104155,Abuja,New,2026-04-11,In store,2026-04-11 14:51:00
+1610,Ngozi Ajayi,31/12/1970,F,ngozi.ajayi@example.com,05557043597,IBADAN ,Regular,2022-08-14,App,2022-08-14 11:43:00
+1611,Sani Okafor,14/05/1968,M,sani.okafor@example.com,05557991778,Lagos,Loyal,2022-08-02,Website,2022-08-02 18:07:00
+1612,Ikenna Chukwu,08/09/1980,m,ikenna.chukwu1@example.com,+2345554305969,Port Harcourt,New,2025-12-13,App,2025-12-13 14:12:00
+1613,Ifeoma Mohammed,09/03/1974,Female, ifeoma.mohammed1@example.net ,+234 555 160 1460,Abuja,Regular,2021-12-29,In store,2021-12-29 13:56:00
+1614,Efosa Salami,13/12/1964,M,efosa.salami@example.org,+234 555 711 6149,Ibadan,Regular,2021-08-30,In store,2021-08-30 18:44:00
+1615,Joy Okeke,12/05/1988,F,joy.okeke@example.com,+234 555 393 6241,Port Harcourt,New,2025-10-19,In store,2025-10-19 16:46:00
+1616,Folake Salami,26/07/1958,Female,folake.salami@example.org,+234 555 641 3874,Lagos,Loyal,2021-09-18,App,2021-09-18 16:11:00
+1617,Nnamdi Akinola,28/05/2003,Male, nnamdi.akinola1@example.org ,+234 555 999 5811,Ibadan,Loyal,2023-06-05,In store,2023-06-05 10:48:00
+1618,Salamatu Bakare,22/10/2002,F,salamatu.bakare2@example.net,+2345556411344,PORT HARCOURT ,New,2025-06-29,Website,2025-06-29 20:52:00
+1619,Busola Uzor,30/05/1973,Female,busola.uzor@example.net,05557316506,Lagos,Regular,2023-05-28,In store,2023-05-28 15:25:00
+1620,Chiamaka Idris,02/01/1973,Female,chiamaka.idris@example.net,05553019144,Port Harcourt,New,2025-09-03,In store,2025-09-03 12:23:00
+1621,Ibrahim Obi,06/11/1979,M,ibrahim.obi1@example.net,+234 555 210 1487,Lagos,Regular,2022-09-22,In store,2022-09-22 09:09:00
+1622,Yetunde Bello,18/07/1982,f,yetunde.bello@example.net,+2345559865681,Ibadan,New,2021-05-11,In store,2021-05-11 15:16:00
+1623,Emeka Usman,09/02/2002,M,emeka.usman@example.org,+234 555 892 7059,Lagos,New,2025-11-27,App,2025-11-27 08:36:00
+1624,Chiamaka Okafor,26/02/1995,F,Chiamaka.Okafor@example.com,+234 555 765 5873,Ibadan,New,2022-05-20,App,2022-05-20 10:12:00
+1625,Daniel Abubakar,02/12/1997,m,daniel.abubakar@example.net,+234 555 611 5552,Ibadan,New,2026-04-30,In store,2026-04-30 08:17:00
+1626,Osaze Balogun,09/09/1993,m,osaze.balogun@example.com,+234 555 796 6539,Lagos,Loyal,2024-01-27,In store,2024-01-27 11:44:00
+1627,Damilola Ajayi,30/06/1995,F,damilola.ajayi@example.com,+234 555 982 6411,Abuja,New,2023-10-27,App,2023-10-27 14:16:00
+1628,Folake Adewale,20/11/1959,F,folake.adewale@example.com,+2345551901197,Ibadan,New,2023-03-22,App,2023-03-22 17:19:00
+1629,Esther Akinola,27/11/1971,f,esther.akinola1@example.org,+234 555 605 3733,Abuja,New,2025-09-11,App,2025-09-11 14:40:00
+1630,Jide Okoro,20/10/1992,Male,jide.okoro@example.net,+2345557746531,PORT HARCOURT ,Loyal,2023-10-23,In store,2023-10-23 14:05:00
+1631,Tobi Lawal,24/11/1997,M,tobi.lawal@example.com,+2345556533345,Lagos,Loyal,2024-06-06,Website,2024-06-06 16:20:00
+1632,Suleiman Nwosu,04/12/1979,M,suleiman.nwosu@example.com,05557428187,Lagos,New,2026-01-17,Website,2026-01-17 09:52:00
+1633,Ifeanyi Usman,10/07/1991,m,ifeanyi.usman@example.net,05556923480,LAGOS ,Regular,2024-01-05,In store,2024-01-05 08:13:00
+1634,Daniel Idris,15/10/2000,m,DANIEL.IDRIS@EXAMPLE.ORG,05552032665,Abuja,Regular,2024-05-28,In store,2024-05-28 19:59:00
+1635,Babatunde Okeke,06/06/1998,M,babatunde.okeke@example.org,+2345551099366,Abuja,Regular,2025-01-12,In store,2025-01-12 15:53:00
+1636,Amaka Ibrahim,15/02/1960,Female,amaka.ibrahim@example.org,05553733519,LAGOS ,New,2026-05-15,In store,2026-05-15 18:53:00
+1637,Suleiman Okeke,04/01/1996,M,suleiman.okeke1@example.com,+2345557403820,abuja,Regular,2025-02-27,App,2025-02-27 09:11:00
+1638,Halima Ekwueme,06/06/1962,F,halima.ekwueme@example.org,+234 555 643 4323,Lagos,New,2026-06-28,App,2026-06-28 15:42:00
+1639,Usman Okeke,28/11/1990,M,usman.okeke1@example.com,+2345551523310,port harcourt,New,2026-10-07,App,2026-10-07 16:39:00
+1640,Grace Etim,26/10/1992,F,grace.etim@example.com,+234 555 402 1208,Lagos,New,2023-03-16,In store,2023-03-16 17:52:00
+1641,Nnamdi Ekwueme,26/06/1999,M,NNAMDI.EKWUEME@EXAMPLE.COM,+234 555 975 8730,Abuja,Loyal,2021-01-02,Website,2021-01-02 19:10:00
+1642,Samuel Adeyemi,16/02/1965,M,samuel.adeyemi@example.com,+234 555 730 3522,Lagos,Regular,2023-05-15,App,2023-05-15 13:38:00
+1643,Grace Fashola,21/10/1958,F,grace.fashola2@example.org,+234 555 327 3519,Abuja,New,2026-07-25,In store,2026-07-25 19:39:00
+1644,Blessing Garba,28/05/2005,Female,blessing.garba@example.net,+2345552937669,Abuja,Loyal,2021-07-04,In store,2021-07-04 17:59:00
+1645,Halima Lawal,15/11/1962,Female,halima.lawal@example.net,+2345552911856,ibadan,New,2021-05-12,App,2021-05-12 10:18:00
+1646,Lanre Idris,30/08/1983,M,lanre.idris@example.com,+234 555 582 8577,Ibadan,Loyal,2024-07-31,App,2024-07-31 17:02:00
+1647,Tunde Idris,14/02/1989,M,tunde.idris@example.org,+2345552787749,Lagos,Regular,2022-05-05,App,2022-05-05 17:57:00
+1648,Tobi Bello,13/07/1978,m,tobi.bello@example.org,+234 555 329 8143,Lagos,Regular,2022-11-16,Website,2022-11-16 20:00:00
+1649,Rukayat Yusuf,01/09/1993,Female,rukayat.yusuf@example.com,05556449887,Abuja,Loyal,2023-10-28,In store,2023-10-28 20:09:00
+1650,Samuel Uzor,27/05/1979,m,samuel.uzor1@example.com,+234 555 399 4240,PORT HARCOURT ,New,2026-06-28,In store,2026-06-28 12:28:00
+1651,Victor Onyeka,20/03/1977,Male,victor.onyeka@example.org,+234 555 509 8773,Lagos,New,2026-10-30,In store,2026-10-30 16:40:00
+1652,Lanre Garba,19/12/1978,m,lanre.garba@example.org,05559758883,Lagos,Regular,2024-12-21,App,2024-12-21 15:39:00
+1653,Temitope Yusuf,17/10/1980,F,temitope.yusuf@example.net,05555481628,Port Harcourt,New,2023-02-19,App,2023-02-19 09:10:00
+1654,Ifeoma Adeyemi,23/08/1967,F,ifeoma.adeyemi@example.net,+234 555 430 3226,Lagos,Regular,2023-10-20,In store,2023-10-20 15:06:00
+1655,Blessing Idris,07/05/1969,f,blessing.idris@example.com,+2345556003319,Abuja,Regular,2024-07-29,App,2024-07-29 15:52:00
+1656,Ngozi Nwosu,07/02/1961,f,ngozi.nwosu@example.com,+2345557514303,ibadan,Loyal,2024-08-07,App,2024-08-07 19:03:00
+1657,Precious Okafor,22/10/1989,f,precious.okafor1@example.org,05556989382,Abuja,Regular,2021-03-24,In store,2021-03-24 16:23:00
+1658,Yusuf Adeyemi,04/12/1981,M,yusuf.adeyemi@example.com,+234 555 745 3832,Lagos,Regular,2023-12-04,App,2023-12-04 20:35:00
+1659,Aisha Nnaji,19/11/2003,F,aisha.nnaji@example.com,+2345558388317,Abuja,Regular,2022-09-07,In store,2022-09-07 15:32:00
+1660,Aisha Nwosu,12/11/1977,F,aisha.nwosu@example.net,+2345555531125,Lagos,Regular,2025-01-13,In store,2025-01-13 17:41:00
+1661,Yusuf Fashola,10/01/1977,Male,yusuf.fashola@example.com,+2345556699303,Lagos,Regular,2021-11-01,App,2021-11-01 10:24:00
+1662,Salamatu Obi,09/11/1968,F,salamatu.obi@example.com,+234 555 114 7192,Port Harcourt,Regular,2022-07-24,In store,2022-07-24 13:23:00
+1663,Oluchi Akinola,12/06/1959,F,oluchi.akinola@example.com,+2345555995760,Lagos,Regular,2021-05-09,In store,2021-05-09 12:22:00
+1664,Ifeoma Ogunleye,27/07/1992,F,ifeoma.ogunleye@example.org,+2345556324160,Ibadan,New,2026-01-02,In store,2026-01-02 12:50:00
+1665,Hauwa Bello,12/02/2006,F,hauwa.bello@example.net,+2345555347796,Abuja,New,2025-09-20,In store,2025-09-20 11:30:00
+1666,Tobi Bakare,13/02/1979,M,tobi.bakare@example.net,+2345554746765,Port Harcourt,Loyal,2023-10-03,Website,2023-10-03 15:53:00
+1667,Sade Danjuma,16/04/1970,F,sade.danjuma1@example.com,+2345557433468,LAGOS ,New,2026-10-01,In store,2026-10-01 15:48:00
+1668,Jide Okonkwo,17/05/1977,M,jide.okonkwo@example.com,05554911104,Abuja,New,2026-04-16,Website,2026-04-16 09:44:00
+1669,Ahmed Effiong,27/04/2006,M,ahmed.effiong@example.net,05556247761,Ibadan,New,2021-12-22,In store,2021-12-22 17:02:00
+1670,Blessing Lawal,18/05/1983,F,blessing.lawal@example.com,+2345552112110,Lagos,Regular,2023-01-09,Website,2023-01-09 14:47:00
+1671,Aisha Chukwu,04/08/1969,F,aisha.chukwu@example.org,+2345556456516,Lagos,Loyal,2023-06-02,In store,2023-06-02 20:27:00
+1672,Ifeoma Okafor,10/11/1989,F,ifeoma.okafor@example.org,05551726058,Ibadan,New,2026-10-13,Website,2026-10-13 12:19:00
+1673,Blessing Uzor,28/05/2001,F,blessing.uzor@example.net,+2345557556693,Lagos,Loyal,2023-06-30,In store,2023-06-30 12:32:00
+1674,Yetunde Aminu,11/01/1963,f,yetunde.aminu@example.net,05557245946,Abuja,Loyal,2024-07-16,In store,2024-07-16 18:17:00
+1675,Chioma Okoro,24/03/2002,F,chioma.okoro@example.org,+234 555 392 9560,Abuja,New,2026-07-20,In store,2026-07-20 17:29:00
+1676,Daniel Effiong,13/08/1995,Male,daniel.effiong@example.com,05556001148,abuja,New,2026-09-13,In store,2026-09-13 14:53:00
+1677,Yetunde Eze,10/09/1996,F,yetunde.eze@example.net,+2345555853420,Abuja,Loyal,2025-02-28,In store,2025-02-28 18:19:00
+1678,Bayo Akinola,25/12/1987,M,bayo.akinola1@example.org,+2345555952298,Port Harcourt,New,2021-03-15,In store,2021-03-15 12:02:00
+1679,Daniel Adeyemi,08/11/2005,M,daniel.adeyemi@example.org,+234 555 781 4060,Lagos,Regular,2022-01-28,In store,2022-01-28 18:14:00
+1680,Chukwudi Bello,23/09/1971,m,chukwudi.bello@example.net,05555336755,Lagos,Regular,2022-09-08,In store,2022-09-08 13:59:00
+1681,Aliyu Ajayi,22/09/2002,M,aliyu.ajayi2@example.org,05554845449,Abuja,Regular,2021-01-21,App,2021-01-21 12:20:00
+1682,Halima Etim,26/05/1989,F,halima.etim@example.org,+2345554761050,Lagos,New,2026-08-24,App,2026-08-24 18:13:00
+1683,Grace Akinola,07/10/1967,F,grace.akinola@example.org,05557177911,Port Harcourt,New,2026-02-14,In store,2026-02-14 17:40:00
+1684,Ibrahim Ibrahim,15/05/1975,M,ibrahim.ibrahim@example.net,05559857574,LAGOS ,New,2023-09-29,In store,2023-09-29 18:59:00
+1685,Ifeoma Ogunleye,24/12/1984,f,ifeoma.ogunleye1@example.net,+2345554778487,Abuja,Regular,2021-04-12,In store,2021-04-12 18:54:00
+1686,Sani Adebayo,24/09/1986,M,sani.adebayo@example.org,+2345555562128,Abuja,New,2026-03-03,In store,2026-03-03 17:05:00
+1687,Rukayat Ekwueme,31/08/1989,F,Rukayat.Ekwueme1@example.com,05553561414,Abuja,Regular,2021-01-13,App,2021-01-13 09:46:00
+1688,Babatunde Garba,16/11/1981,m,babatunde.garba@example.com,+2345554291424,Lagos,Regular,2023-09-13,In store,2023-09-13 11:27:00
+1689,Blessing Ajayi,20/07/1991,F,blessing.ajayi@example.com,+2345557467034,Port Harcourt,New,2025-09-13,Website,2025-09-13 10:19:00
+1690,Kunle Okeke,31/03/1966,M, kunle.okeke@example.org ,05559533133,Lagos,New,2025-12-30,In store,2025-12-30 20:28:00
+1691,Jide Salami,21/11/2004,M,jide.salami@example.net,05554239253,Abuja,New,2021-07-24,In store,2021-07-24 09:16:00
+1692,Blessing Yusuf,27/04/1960,f,blessing.yusuf@example.com,+2345557256194, Abuja,Regular,2021-09-14,In store,2021-09-14 12:08:00
+1693,Yetunde Mohammed,07/01/2006,F,yetunde.mohammed@example.org,+234 555 888 6332,Ibadan,New,2021-07-11,App,2021-07-11 08:28:00
+1694,Kemi Adewale,29/04/1985,Female,kemi.adewale@example.net,+2345555303984,Ibadan,New,2025-12-10,In store,2025-12-10 18:34:00
+1695,Oluchi Okafor,10/07/1963,F,oluchi.okafor@example.net,05558549402,Abuja,New,2022-07-10,In store,2022-07-10 08:32:00
+1696,Ifeanyi Obi,01/03/1960,Male,ifeanyi.obi2@example.org,05554064472,Port Harcourt,New,2023-05-31,In store,2023-05-31 13:10:00
+1697,Sade Uzor,25/11/2001,F,sade.uzor@example.org,+234 555 330 3071,Lagos,Regular,2024-03-30,In store,2024-03-30 12:06:00
+1698,Folake Okeke,16/06/1992,F,folake.okeke1@example.net,+234 555 502 2959,Ibadan,New,2026-02-17,In store,2026-02-17 14:48:00
+1699,Chiamaka Aminu,02/01/1983,F,chiamaka.aminu@example.com,+2345556243851,Abuja,New,2026-04-03,App,2026-04-03 16:39:00
+1700,Chinedu Chukwu,29/12/1977,M,chinedu.chukwu1@example.net,+234 555 630 3365,Ibadan,Regular,2022-07-07,App,2022-07-07 12:06:00
+1701,Ngozi Idris,29/11/1984,f,ngozi.idris@example.org,+234 555 260 8471,Lagos,New,2021-07-01,In store,2021-07-01 17:09:00
+1702,Ifeoma Bakare,25/01/1985,F,ifeoma.bakare@example.com,+2345554559396,Ibadan,Loyal,2024-09-22,App,2024-09-22 18:19:00
+1703,Ibrahim Oyelaran,20/12/1995,m,ibrahim.oyelaran@example.net,05552572856,Port Harcourt,Regular,2023-11-13,App,2023-11-13 12:30:00
+1704,Ese Garba,25/11/1966,Female,ese.garba1@example.com,+2345555128693,port harcourt,New,2026-04-20,In store,2026-04-20 12:27:00
+1705,Kunle Idris,14/11/1992,M,kunle.idris@example.org,05554894971,Lagos,Loyal,2022-08-12,App,2022-08-12 13:05:00
+1706,Temitope Danjuma,21/06/1997,F,temitope.danjuma2@example.com,+234 555 186 5779,Lagos,Regular,2021-06-26,Website,2021-06-26 16:48:00
+1707,Tobi Garba,25/08/1971,m,tobi.garba@example.net,+2345558121984,Ibadan,Regular,2023-12-15,App,2023-12-15 10:07:00
+1708,Adaeze Uzor,31/01/2004,F,adaeze.uzor@example.com,+2345559747932,Lagos,Loyal,2025-03-21,App,2025-03-21 13:16:00
+1709,Ebere Eze,14/04/1989,Female,ebere.eze@example.org,+234 555 475 5254,Lagos,New,2025-09-28,App,2025-09-28 16:14:00
+1710,Ifeanyi Fashola,01/12/1988,M,ifeanyi.fashola@example.net,+234 555 136 7629,LAGOS ,New,2021-06-13,In store,2021-06-13 08:29:00
+1711,Chioma Obi,04/07/2000,F,chioma.obi@example.org,05552474081,Abuja,Regular,2023-04-04,App,2023-04-04 16:25:00
+1712,Ngozi Okeke,21/12/1958,Female,ngozi.okeke@example.org,+234 555 987 9514,Lagos,Regular,2021-08-04,In store,2021-08-04 10:11:00
+1713,Chioma Bakare,07/07/1981,f,chioma.bakare@example.org,+2345557693811,Lagos,New,2026-02-25,In store,2026-02-25 13:49:00
+1714,Bisi Okafor,09/08/2001,F,bisi.okafor@example.org,+2345557523759,Lagos,Loyal,2023-07-01,Website,2023-07-01 15:18:00
+1715,Babatunde Olawale,18/04/1987,m,babatunde.olawale@example.net,+234 555 591 7470,Port Harcourt,Regular,2024-04-10,In store,2024-04-10 18:25:00
+1716,Sade Danjuma,27/12/2004,F,sade.danjuma2@example.net,+234 555 603 1247,Ibadan,Loyal,2025-03-09,In store,2025-03-09 17:43:00
+1717,Yusuf Balogun,23/09/1980,m,yusuf.balogun@example.org,+2345554767040,Lagos,New,2021-04-29,In store,2021-04-29 16:02:00
+1718,Tolu Lawal,25/07/1976,F,tolu.lawal@example.org,05552055936,Abuja,Regular,2023-04-11,App,2023-04-11 11:58:00
+1719,Daniel Adebayo,11/04/2000,m,daniel.adebayo@example.com,+234 555 471 1373,Lagos,Loyal,2025-03-07,App,2025-03-07 20:03:00
+1720,Grace Okonkwo,31/07/1978,f,grace.okonkwo@example.com,+234 555 963 6787,Ibadan,Regular,2023-11-25,In store,2023-11-25 18:16:00
+1721,Sade Adeyemi,07/03/1995,Female,sade.adeyemi@example.com,+2345552776280,Abuja,Regular,2023-12-27,In store,2023-12-27 10:15:00
+1722,Dayo Fashola,27/08/1973,M,dayo.fashola@example.com,+2345557835708,Abuja,New,2026-09-23,In store,2026-09-23 11:25:00
+1723,Bayo Adewale,17/07/1961,M,bayo.adewale@example.com,+2345551854166,Lagos,New,2026-03-08,In store,2026-03-08 11:18:00
+1724,Chukwudi Bakare,19/11/1998,M,chukwudi.bakare1@example.com,+234 555 564 9061,Lagos,New,2022-07-24,App,2022-07-24 20:11:00
+1725,Usman Danjuma,04/05/1962,M,usman.danjuma@example.org,+2345555026186,Ibadan,New,2026-04-12,In store,2026-04-12 18:30:00
+1726,Chiamaka Nnaji,13/04/1979,F,Chiamaka.Nnaji@example.com,+234 555 473 8859,Lagos,New,2025-08-26,App,2025-08-26 17:34:00
+1727,Aisha Okoro,29/11/1999,F,aisha.okoro@example.com,05555183155,Lagos,Loyal,2024-12-15,In store,2024-12-15 12:42:00
+1728,Amaka Nnaji,14/04/2005,Female,amaka.nnaji@example.com,05554929052,Abuja,New,2024-01-24,App,2024-01-24 13:40:00
+1729,Busola Afolabi,31/10/1975,f,busola.afolabi@example.com,+2345558978692,Ibadan,Regular,2025-01-23,App,2025-01-23 13:18:00
+1730,Ebere Etim,03/06/1985,F,ebere.etim@example.com,+234 555 579 3088,Lagos,Regular,2024-05-23,In store,2024-05-23 17:59:00
+1731,Kemi Nwosu,16/10/1985,F,kemi.nwosu@example.com,+2345557713855,Port Harcourt,Loyal,2022-10-07,App,2022-10-07 16:41:00
+1732,Damilola Danjuma,30/06/1976,Female,damilola.danjuma@example.com,+234 555 213 2031,Lagos,Loyal,2021-12-16,In store,2021-12-16 09:47:00
+1733,Bayo Garba,14/07/1962,Male,bayo.garba@example.org,+2345559344958,Lagos,New,2026-07-05,In store,2026-07-05 19:28:00
+1734,Precious Ekwueme,26/01/1966,F,precious.ekwueme@example.org,05555596271,Abuja,New,2023-02-21,In store,2023-02-21 14:41:00
+1735,Yusuf Ogbu,10/02/1966,M,yusuf.ogbu@example.net,+2345559613669,Abuja,New,2021-11-25,In store,2021-11-25 11:03:00
+1736,Funke Nwachukwu,13/09/1966,F,funke.nwachukwu@example.net,+234 555 492 1273,Lagos,Regular,2022-02-05,Website,2022-02-05 19:16:00
+1737,Musa Ogunleye,04/03/2002,M,musa.ogunleye@example.net,+2345551068834,Ibadan,New,2026-08-14,In store,2026-08-14 20:48:00
+1738,Uchenna Ibrahim,11/01/1973,M,uchenna.ibrahim@example.net,+234 555 870 5425,Ibadan,Loyal,2024-06-09,In store,2024-06-09 18:28:00
+1739,Kemi Yusuf,26/02/1971,F,kemi.yusuf@example.com,+2345557672574,Lagos,Loyal,2021-04-11,In store,2021-04-11 14:16:00
+1740,Femi Aminu,05/08/1966,M,femi.aminu@example.org,05559238274,Port Harcourt,Regular,2021-07-15,In store,2021-07-15 14:39:00
+1741,Sade Nwosu,20/02/1991,Female,sade.nwosu@example.org,05555715461,Ibadan,New,2022-03-02,In store,2022-03-02 11:08:00
+1742,Grace Idris,27/01/1995,Female,grace.idris@example.net,05552737034,Abuja,Loyal,2023-05-22,In store,2023-05-22 11:41:00
+1743,Samuel Idris,15/06/1970,Male,samuel.idris@example.com,+234 555 952 2809,Ibadan,New,2025-09-01,In store,2025-09-01 20:35:00
+1744,Kemi Balogun,30/06/1997,f,kemi.balogun3@example.com,05557429154,Lagos,Loyal,2021-12-23,App,2021-12-23 16:16:00
+1745,Obinna Bakare,13/10/1965,Male,obinna.bakare1@example.com,+2345552513629,Lagos,Regular,2021-04-21,In store,2021-04-21 10:59:00
+1746,Ifeanyi Adeyemi,01/10/1997,M,ifeanyi.adeyemi1@example.org,+234 555 762 6113,Abuja,Regular,2021-01-31,App,2021-01-31 18:46:00
+1747,Ikenna Nwosu,03/05/1967,M,ikenna.nwosu@example.org,05551978608,Lagos,Loyal,2025-01-26,App,2025-01-26 19:05:00
+1748,Ngozi Adeyemi,02/07/1978,f,ngozi.adeyemi1@example.net,+234 555 907 1925,Abuja,Regular,2025-01-31,In store,2025-01-31 11:38:00
+1749,Uchenna Salami,04/12/1989,M,uchenna.salami@example.net,+2345554063591,Lagos,New,2025-07-03,In store,2025-07-03 12:42:00
+1750,Blessing Mohammed,21/08/1987,F,blessing.mohammed@example.com,+2345553177285,Abuja,Loyal,2023-04-16,In store,2023-04-16 15:59:00
+1751,Rukayat Balogun,22/08/1978,F,rukayat.balogun@example.net,+2345554791220,Ibadan,Regular,2022-11-29,In store,2022-11-29 19:34:00
+1752,Funke Akinola,01/04/1967,F,funke.akinola@example.com,+2345552335125,Abuja,Loyal,2021-08-19,In store,2021-08-19 10:50:00
+1753,Nnamdi Nwosu,16/05/1961,Male,nnamdi.nwosu@example.com,+2345559639347,Lagos,Regular,2024-04-28,In store,2024-04-28 12:58:00
+1754,Victor Nwachukwu,08/10/1958,M,victor.nwachukwu1@example.com,+2345556405277,Abuja,Regular,2022-06-17,App,2022-06-17 12:13:00
+1755,Salamatu Mohammed,12/06/1968,f,salamatu.mohammed@example.net,05552199818,Lagos,Regular,2022-09-02,In store,2022-09-02 14:12:00
+1756,Babatunde Ajayi,02/07/2006,M,babatunde.ajayi@example.net,05553829088,Port Harcourt,Regular,2024-12-24,In store,2024-12-24 15:55:00
+1757,Zainab Nnaji,06/04/1983,f,zainab.nnaji@example.com,05552958914,Ibadan,Regular,2025-03-10,In store,2025-03-10 10:58:00
+1758,Dayo Fashola,27/07/1987,M,dayo.fashola1@example.net,+2345553711498,Port Harcourt,Loyal,2022-05-12,In store,2022-05-12 16:33:00
+1759,Ngozi Idris,23/11/1999,F,ngozi.idris1@example.org,+234 555 408 2522,Ibadan,Regular,2025-03-23,App,2025-03-23 08:41:00
+1760,Oluchi Balogun,07/04/1992,Female,OLUCHI.BALOGUN@EXAMPLE.NET,+234 555 397 4579,LAGOS ,Regular,2021-08-22,App,2021-08-22 15:28:00
+1761,Temitope Lawal,07/06/1965,F,temitope.lawal@example.net,05551687493,Lagos,New,2026-06-18,App,2026-06-18 12:12:00
+1762,Ada Idris,20/07/1974,f,ada.idris@example.com,+234 555 312 3638,Port Harcourt,Regular,2024-10-10,App,2024-10-10 15:25:00
+1763,Chioma Okafor,31/10/1997,Female,chioma.okafor@example.org,05556326890,Ibadan,Regular,2021-11-19,In store,2021-11-19 16:31:00
+1764,Esther Uzor,24/12/1984,F,esther.uzor1@example.com,+234 555 968 2266,Lagos,Regular,2023-06-09,App,2023-06-09 18:10:00
+1765,Ifeanyi Salami,17/08/2003,M,ifeanyi.salami@example.org,+234 555 408 9711,Ibadan,Regular,2024-02-28,Website,2024-02-28 20:27:00
+1766,Tobi Chukwu,25/11/1977,m,tobi.chukwu2@example.net,+234 555 277 7382,ABUJA ,Loyal,2024-04-16,In store,2024-04-16 19:54:00
+1767,Halima Aminu,11/09/1962,Female,halima.aminu@example.com,+2345553893013,port harcourt,New,2026-10-01,Website,2026-10-01 19:01:00
+1768,Amaka Nwachukwu,16/09/1967,F,amaka.nwachukwu@example.net,+234 555 366 2514,Lagos,Regular,2025-04-17,Website,2025-04-17 11:49:00
+1769,Funke Adeyemi,04/02/1974,F,funke.adeyemi@example.com,05557564568,Abuja,Regular,2022-03-23,In store,2022-03-23 18:13:00
+1770,Chukwudi Nwachukwu,08/03/1977,M,chukwudi.nwachukwu@example.com,05551165725,Abuja,Loyal,2024-02-06,App,2024-02-06 14:11:00
+1771,Nneka Adewale,08/09/1970,Female,nneka.adewale@example.net,05557676699,Lagos,Loyal,2021-05-10,In store,2021-05-10 10:09:00
+1772,Blessing Uzor,22/06/1993,F,blessing.uzor1@example.com,+2345556465632,Port Harcourt,Loyal,2023-09-25,App,2023-09-25 11:23:00
+1773,Wale Effiong,17/07/1981,M,Wale.Effiong1@example.com,+234 555 418 8651,Lagos,Loyal,2023-06-29,In store,2023-06-29 17:25:00
+1774,Yetunde Olawale,08/09/2005,f,yetunde.olawale@example.net,+234 555 777 4489,Port Harcourt,New,2026-09-25,App,2026-09-25 09:48:00
+1775,Temitope Etim,12/04/2006,F,temitope.etim@example.net,+234 555 131 9778,Port Harcourt,Regular,2021-07-06,In store,2021-07-06 09:09:00
+1776,Daniel Mohammed,25/11/1965,M,Daniel.Mohammed@example.com,+234 555 893 5940,Port Harcourt,New,2025-10-20,In store,2025-10-20 14:35:00
+1777,Chiamaka Nwosu,02/06/1972,F,chiamaka.nwosu@example.org,+2345555142776,Ibadan,New,2023-05-24,In store,2023-05-24 12:49:00
+1778,Bayo Oyelaran,02/02/1974,M,bayo.oyelaran1@example.org,05556327996,Ibadan,New,2026-06-24,App,2026-06-24 15:29:00
+1779,Uchenna Oyelaran,11/01/1980,Male,uchenna.oyelaran@example.net,05555274752,Lagos,Regular,2021-01-08,In store,2021-01-08 15:53:00
+1780,Ifeanyi Eze,20/01/1983,M,ifeanyi.eze@example.net,05556175506,Lagos,Loyal,2023-04-17,In store,2023-04-17 17:49:00
+1781,Jide Afolabi,27/12/1975,M,jide.afolabi@example.org,05559183057,Port Harcourt,New,2026-08-18,App,2026-08-18 14:19:00
+1782,Rukayat Etim,09/10/1969,F,rukayat.etim@example.com,+234 555 628 7057,Lagos,Regular,2024-04-20,Website,2024-04-20 10:17:00
+1783,Chioma Effiong,07/01/1981,F,chioma.effiong1@example.com,+234 555 147 8190,Port Harcourt,Regular,2021-03-14,In store,2021-03-14 16:31:00
+1784,Daniel Ogbu,06/08/1987,M,Daniel.Ogbu@example.com,+234 555 468 3868,Lagos,Loyal,2023-07-04,App,2023-07-04 11:18:00
+1785,Grace Usman,21/08/1988,F,GRACE.USMAN@EXAMPLE.NET,+2345557091827,Port Harcourt,Regular,2025-03-13,Website,2025-03-13 12:13:00
+1786,Chinedu Yusuf,26/01/2005,Male,chinedu.yusuf@example.com,05558772693,Abuja,Loyal,2023-02-04,In store,2023-02-04 18:28:00
+1787,Jide Chukwu,10/03/1992,Male,jide.chukwu@example.com,+2345557533734,Lagos,Regular,2025-05-16,In store,2025-05-16 12:41:00
+1788,Abdullahi Nwosu,02/07/1974,M,abdullahi.nwosu1@example.org,+2345557462005,Lagos,New,2021-01-12,In store,2021-01-12 19:22:00
+1789,Fatima Okeke,16/08/1978,Female,fatima.okeke@example.org,+2345555716209,Ibadan,New,2026-07-11,In store,2026-07-11 11:44:00
+1790,Ebere Obi,25/03/1992,F,ebere.obi@example.net,05559702105,Abuja,New,2024-05-06,In store,2024-05-06 08:21:00
+1791,Ifeanyi Mohammed,23/03/1981,m,ifeanyi.mohammed@example.com,05555173156,Lagos,New,2026-01-03,App,2026-01-03 13:29:00
+1792,Wale Ajayi,22/08/1960,M,wale.ajayi@example.com,+2345551556105,Port Harcourt,Regular,2021-11-22,In store,2021-11-22 09:45:00
+1793,Femi Effiong,13/11/2001,m,femi.effiong@example.com,+2345559451883,Ibadan,Regular,2024-07-19,App,2024-07-19 10:52:00
+1794,Joy Adeyemi,03/08/1964,Female,joy.adeyemi@example.com,05558363193,ABUJA ,New,2021-01-08,In store,2021-01-08 14:12:00
+1795,Obinna Garba,21/07/1985,M,obinna.garba1@example.net,+2345557037454,Lagos,Loyal,2021-10-14,In store,2021-10-14 19:35:00
+1796,Precious Ogunleye,29/09/1979,Female,Precious.Ogunleye@example.com,+2345555359594,Port Harcourt,Regular,2025-05-09,In store,2025-05-09 16:37:00
+1797,Chukwudi Nwachukwu,15/11/1988,M,Chukwudi.Nwachukwu1@example.com,+2345556801531,Lagos,Loyal,2024-05-16,Website,2024-05-16 19:24:00
+1798,Obinna Lawal,02/03/1982,M,obinna.lawal@example.net,+2345556381218,Ibadan,New,2026-02-18,In store,2026-02-18 10:18:00
+1799,Gbenga Idris,08/10/1958,m,gbenga.idris@example.com,+234 555 870 3621,Lagos,Loyal,2024-03-17,In store,2024-03-17 18:01:00
+1800,Abdullahi Effiong,11/03/1991,m,abdullahi.effiong@example.com,+2345558573454,Abuja,New,2026-05-14,In store,2026-05-14 16:35:00
+1801,Busola Lawal,17/10/1991,F,busola.lawal@example.org,+2345555931158,Lagos,New,2026-10-20,In store,2026-10-20 10:26:00
+1802,Fatima Ekwueme,15/10/1970,F, fatima.ekwueme1@example.com ,+2345555987166,Abuja,Loyal,2021-01-07,Website,2021-01-07 16:52:00
+1803,Adaeze Obi,23/03/1991,F,adaeze.obi@example.net,+234 555 649 3310,Abuja,New,2026-10-30,In store,2026-10-30 20:00:00
+1804,Sade Aminu,03/01/1975,f,sade.aminu1@example.org,+234 555 257 1425,Ibadan,Regular,2021-10-19,In store,2021-10-19 11:59:00
+1805,Yusuf Akinola,18/08/2004,m,yusuf.akinola@example.net,+234 555 631 4763,Lagos,New,2023-01-03,Website,2023-01-03 19:55:00
+1806,Halima Balogun,22/03/1958,Female,halima.balogun@example.org,+234 555 843 8869,Lagos,New,2026-03-08,App,2026-03-08 19:48:00
+1807,Daniel Obi,17/08/1986,M,daniel.obi2@example.net,05553566004,Lagos,New,2025-09-18,App,2025-09-18 13:15:00
+1808,Tunde Nnaji,04/10/1996,M,tunde.nnaji@example.org,+2345551344016,Abuja,Regular,2021-04-29,App,2021-04-29 18:34:00
+1809,Chiamaka Effiong,30/06/1992,F,chiamaka.effiong1@example.com,+2345553544181,Port Harcourt,New,2026-01-14,App,2026-01-14 10:35:00
+1810,Temitope Olawale,20/01/1979,F,temitope.olawale@example.net,+2345554133503,Port Harcourt,Loyal,2025-01-05,In store,2025-01-05 16:20:00
+1811,Chiamaka Fashola,23/04/1993,F,chiamaka.fashola@example.net,+234 555 514 1298,Port Harcourt,New,2025-07-15,In store,2025-07-15 20:28:00
+1812,Ibrahim Ekwueme,22/04/1980,M,ibrahim.ekwueme1@example.com,05558138964,Lagos,Loyal,2023-04-22,In store,2023-04-22 13:27:00
+1813,Gbenga Afolabi,08/01/1989,M,gbenga.afolabi2@example.com,+234 555 561 3138,Ibadan,New,2023-10-13,App,2023-10-13 15:00:00
+1814,Femi Balogun,29/09/1994,M,femi.balogun@example.org,+2345554921488,port harcourt,New,2025-08-12,In store,2025-08-12 17:37:00
+1815,Abdullahi Adebayo,25/12/1980,M,abdullahi.adebayo@example.com,+2345557394658,Lagos,New,2026-10-11,App,2026-10-11 13:45:00
+1816,Daniel Mohammed,09/10/1981,M,daniel.mohammed1@example.net,+234 555 428 6824,Abuja,Regular,2021-12-11,Website,2021-12-11 19:20:00
+1817,Zainab Chukwu,21/05/1980,F,zainab.chukwu@example.org,+234 555 160 6041,Abuja,Regular,2025-03-18,In store,2025-03-18 18:11:00
+1818,Segun Nwosu,16/03/1980,m,segun.nwosu@example.net,05552053950,Abuja,Regular,2021-05-17,App,2021-05-17 10:51:00
+1819,Tolu Olawale,16/08/1967,F,tolu.olawale@example.org,+234 555 569 3518,Port Harcourt,Loyal,2021-12-21,App,2021-12-21 20:17:00
+1820,Aliyu Effiong,17/10/1977,Male,aliyu.effiong@example.org,05559018096,Lagos,Loyal,2021-03-29,In store,2021-03-29 14:22:00
+1821,Ifeanyi Ogunleye,17/01/1984,M,IFEANYI.OGUNLEYE@EXAMPLE.COM,+234 555 800 3659,Lagos,Loyal,2022-01-13,In store,2022-01-13 15:30:00
+1822,Daniel Yusuf,11/04/1961,M,daniel.yusuf@example.net,+2345554691732,Abuja,Loyal,2021-09-30,Website,2021-09-30 13:27:00
+1823,Kemi Mohammed,28/06/1988,F,kemi.mohammed@example.org,05558726997,Abuja,Regular,2023-09-28,App,2023-09-28 20:24:00
+1824,Uchenna Nnaji,10/02/1998,Male,uchenna.nnaji@example.org,+2345555063123,Lagos,New,2026-04-28,In store,2026-04-28 11:45:00
+1825,Babatunde Nnaji,09/09/1963,M,babatunde.nnaji1@example.net,+2345553929984,Ibadan,Regular,2022-06-03,In store,2022-06-03 10:49:00
+1826,Ada Oyelaran,03/07/1994,Female,ada.oyelaran1@example.com,+234 555 453 1242,Abuja,New,2026-06-30,Website,2026-06-30 17:04:00
+1827,Efosa Yusuf,22/06/1994,M,efosa.yusuf@example.org,05555481644,Lagos,Regular,2021-08-16,In store,2021-08-16 19:14:00
+1828,Samuel Adebayo,26/04/1962,M,samuel.adebayo@example.org,+234 555 824 9902,Abuja,Regular,2021-12-01,In store,2021-12-01 11:09:00
+1829,Aisha Adebayo,19/08/1982,F,aisha.adebayo1@example.net,+234 555 528 3296,Lagos,Regular,2021-10-26,In store,2021-10-26 15:14:00
+1830,Sade Danjuma,20/04/1984,Female,sade.danjuma3@example.net,+2345556383099,Port Harcourt,Regular,2024-09-04,App,2024-09-04 19:56:00
+1831,Tunde Adewale,14/04/1975,Male,tunde.adewale1@example.com,+2345554943161,Abuja,Regular,2022-01-14,In store,2022-01-14 08:52:00
+1832,Tunde Aminu,28/11/1995,Male,tunde.aminu@example.net,+2345559784901,Port Harcourt,New,2026-03-22,Website,2026-03-22 19:11:00
+1833,Amaka Garba,01/05/1985,F,amaka.garba@example.org,+234 555 854 1793,Lagos,Loyal,2025-05-31,In store,2025-05-31 16:02:00
+1834,Musa Balogun,12/10/1969,M,musa.balogun@example.net,05551063165,Lagos,New,2025-09-02,App,2025-09-02 20:03:00
+1835,Precious Lawal,20/02/1965,f, precious.lawal@example.org ,+234 555 476 4090,Ibadan,New,2026-09-30,App,2026-09-30 14:14:00
+1836,Kemi Nwosu,27/04/1990,Female,kemi.nwosu1@example.com,+2345553074865,Lagos,Regular,2024-02-20,In store,2024-02-20 12:19:00
+1837,Salamatu Okoro,14/07/1959,F,salamatu.okoro@example.net,+234 555 532 8656,Abuja,New,2026-05-28,Website,2026-05-28 17:40:00
+1838,Busola Yusuf,14/05/1987,F,busola.yusuf@example.org,+234 555 157 5772,Lagos,Loyal,2021-04-18,App,2021-04-18 16:58:00
+1839,Rukayat Yusuf,05/04/1970,f,rukayat.yusuf1@example.com,+234 555 515 7806,Ibadan,Regular,2021-01-05,App,2021-01-05 11:31:00
+1840,Chiamaka Adebayo,26/10/1974,Female,chiamaka.adebayo1@example.org,+2345553909687,Abuja,Loyal,2021-03-24,In store,2021-03-24 08:59:00
+1841,Jide Obi,28/06/1972,Male,jide.obi@example.com,+234 555 446 5962,Abuja,Regular,2022-12-11,App,2022-12-11 16:07:00
+1842,Samuel Nwachukwu,10/11/1975,M,samuel.nwachukwu@example.org,+234 555 282 7977,Abuja,Regular,2024-07-20,In store,2024-07-20 19:25:00
+1843,Tunde Etim,28/11/1978,m,TUNDE.ETIM1@EXAMPLE.COM,05551259740,Abuja,New,2026-01-29,In store,2026-01-29 19:27:00
+1844,Bayo Nnaji,07/03/1974,M,bayo.nnaji1@example.org,+234 555 644 9078,Lagos,New,2026-03-18,In store,2026-03-18 19:46:00
+1845,Bisi Garba,28/02/1958,Female,bisi.garba@example.org,+2345558828986,Lagos,Regular,2023-07-16,In store,2023-07-16 11:36:00
+1846,Yetunde Salami,24/03/2000,f,yetunde.salami2@example.org,+234 555 434 9848,Lagos,Regular,2024-12-14,Website,2024-12-14 12:08:00
+1847,Tunde Onyeka,30/03/1973,M,tunde.onyeka@example.com,+234 555 600 1368,Abuja,New,2026-09-21,In store,2026-09-21 16:09:00
+1848,Suleiman Ibrahim,02/11/1966,M,suleiman.ibrahim@example.com,+2345558886753,Lagos,Regular,2022-12-16,App,2022-12-16 17:25:00
+1849,Osaze Idris,06/04/1979,M,osaze.idris1@example.net,+2345551743380,Port Harcourt,Regular,2024-03-10,In store,2024-03-10 08:27:00
+1850,Victor Mohammed,19/12/1962,m,victor.mohammed@example.net,+2345551014363,lagos,Loyal,2024-01-20,In store,2024-01-20 14:02:00
+1851,Kunle Abubakar,23/09/2001,M,kunle.abubakar@example.org,+2345552409467,Lagos,Regular,2024-08-10,App,2024-08-10 19:08:00
+1852,Esther Uzor,17/06/1976,F,esther.uzor2@example.com,05558912694,Lagos,Loyal,2023-08-28,In store,2023-08-28 18:58:00
+1853,Segun Aminu,10/07/2001,m,segun.aminu@example.com,05553249467,Port Harcourt,Regular,2023-05-16,App,2023-05-16 14:01:00
+1854,Uchenna Idris,26/06/1989,M,uchenna.idris@example.net,05555295047,Port Harcourt,New,2026-02-26,In store,2026-02-26 17:03:00
+1855,Zainab Nwosu,18/07/1984,Female,zainab.nwosu@example.org,+234 555 913 5967,Port Harcourt,New,2025-10-17,In store,2025-10-17 13:17:00
+1856,Tolu Ibrahim,31/10/2005,F,tolu.ibrahim@example.org,+2345552747176,Port Harcourt,Loyal,2022-10-14,App,2022-10-14 16:03:00
+1857,Ebere Adebayo,11/05/1969,Female,ebere.adebayo1@example.net,05558694249,Abuja,Regular,2021-09-18,App,2021-09-18 17:54:00
+1858,Blessing Idris,25/12/1972,F,blessing.idris1@example.com,+2345557966202,Lagos,New,2025-11-11,In store,2025-11-11 18:11:00
+1859,Gbenga Idris,03/08/1991,M,gbenga.idris1@example.com,05555932539,Ibadan,New,2025-11-07,App,2025-11-07 20:02:00
+1860,Chiamaka Onyeka,05/07/1975,F,chiamaka.onyeka1@example.com,+234 555 646 9131,Port Harcourt,New,2026-01-26,In store,2026-01-26 19:54:00
+1861,Blessing Balogun,30/11/1992,F,blessing.balogun@example.net,+234 555 339 2443,ibadan,New,2026-06-24,App,2026-06-24 14:15:00
+1862,Ngozi Yusuf,05/07/1964,F,ngozi.yusuf@example.net,+2345556134967,Abuja,Loyal,2021-02-16,In store,2021-02-16 19:51:00
+1863,Emeka Yusuf,30/12/1989,m,emeka.yusuf@example.org,05552551639,Abuja,New,2026-06-16,Website,2026-06-16 09:05:00
+1864,Precious Salami,23/03/1962,Female,precious.salami@example.org,+2345552172588,Abuja,Regular,2021-07-05,In store,2021-07-05 12:55:00
+1865,Dayo Nnaji,10/01/1990,m,dayo.nnaji@example.net,+2345558977509,Abuja,Loyal,2022-04-25,In store,2022-04-25 16:55:00
+1866,Tobi Ogbu,09/11/1978,M,tobi.ogbu@example.org,+2345551959140,Lagos,Loyal,2021-01-04,App,2021-01-04 12:58:00
+1867,Emeka Balogun,27/07/1958,Male,emeka.balogun3@example.com,+2345554982628,Ibadan,New,2026-04-19,Website,2026-04-19 15:38:00
+1868,Zainab Ajayi,20/05/2002,f,zainab.ajayi@example.net,+2345554757370,Port Harcourt,Loyal,2024-11-25,App,2024-11-25 09:57:00
+1869,Ebere Salami,26/10/1982,F,ebere.salami@example.org,05556043865,ABUJA ,New,2024-05-20,App,2024-05-20 20:54:00
+1870,Chukwudi Chukwu,20/12/1998,M,chukwudi.chukwu1@example.com,05557506676,lagos,New,2025-04-18,App,2025-04-18 08:50:00
+1871,Busola Adeyemi,24/08/1988,F,busola.adeyemi@example.net,+234 555 447 2262,Port Harcourt,Regular,2024-07-18,App,2024-07-18 09:33:00
+1872,Efosa Ogbu,03/10/1971,m,efosa.ogbu@example.com,05556037145,Ibadan,Loyal,2023-02-05,Website,2023-02-05 20:24:00
+1873,Rukayat Garba,25/03/1982,F,rukayat.garba1@example.net,05559205294,Lagos,New,2025-11-09,In store,2025-11-09 19:28:00
+1874,Suleiman Mohammed,28/04/2005,M,suleiman.mohammed@example.org,+234 555 250 1503,Ibadan,Regular,2023-08-26,App,2023-08-26 09:53:00
+1875,Bayo Mohammed,17/08/1967,M,bayo.mohammed@example.com,+2345551519675,Abuja,Loyal,2025-01-22,Website,2025-01-22 09:48:00
+1876,Esther Garba,06/09/1968,F,esther.garba@example.com,+234 555 330 9704,Lagos,Loyal,2021-10-19,App,2021-10-19 08:25:00
+1877,Amaka Adebayo,20/02/2004,F,amaka.adebayo@example.com,+2345553169443,Lagos,New,2026-02-28,In store,2026-02-28 10:11:00
+1878,Samuel Nwosu,25/11/1991,M,samuel.nwosu@example.com,+2345553613129,Abuja,Regular,2022-01-13,App,2022-01-13 18:47:00
+1879,Busola Olawale,20/08/1968,F,Busola.Olawale@example.com,+2345557824546,Ibadan,Loyal,2023-05-01,App,2023-05-01 08:52:00
+1880,Chiamaka Aminu,19/10/1995,F,chiamaka.aminu1@example.org,05553331571,Abuja,Regular,2021-07-22,In store,2021-07-22 13:54:00
+1881,Bayo Mohammed,28/03/1995,M,bayo.mohammed1@example.com,+2345558351826,Abuja,Regular,2021-09-23,Website,2021-09-23 14:07:00
+1882,Hauwa Obi,07/11/1998,F,hauwa.obi1@example.net,05554421064,Lagos,Regular,2021-03-24,In store,2021-03-24 20:43:00
+1883,Bayo Mohammed,18/06/1963,m,bayo.mohammed2@example.net,+234 555 599 6220,Lagos,New,2025-07-25,App,2025-07-25 16:56:00
+1884,Osaze Okonkwo,23/02/1985,M,osaze.okonkwo1@example.net,05558063274,Abuja,Loyal,2021-02-08,Website,2021-02-08 15:32:00
+1885,Joy Adebayo,14/03/1965,f,joy.adebayo1@example.com,05556606715,Port Harcourt,Loyal,2024-10-07,App,2024-10-07 08:11:00
+1886,Fatima Uzor,19/03/1963,Female,fatima.uzor@example.net,05559655304,Abuja,New,2026-06-11,In store,2026-06-11 13:00:00
+1887,Nnamdi Ibrahim,24/12/1990,M,nnamdi.ibrahim@example.com,+2345559804029,Port Harcourt,New,2026-05-17,In store,2026-05-17 12:08:00
+1888,Damilola Yusuf,14/11/1971,Female,damilola.yusuf1@example.com,05555614887,Lagos,Regular,2023-01-12,In store,2023-01-12 18:12:00
+1889,Segun Nnaji,21/06/2000,M,segun.nnaji@example.org,+234 555 185 9369,Ibadan,Regular,2024-05-12,In store,2024-05-12 08:17:00
+1890,Jide Usman,26/06/1970,M,jide.usman@example.net,+234 555 896 5476,Lagos,New,2025-06-18,App,2025-06-18 15:47:00
+1891,Sade Danjuma,08/03/1992,Female,sade.danjuma4@example.net,+234 555 941 5074,Lagos,Loyal,2022-12-28,App,2022-12-28 15:17:00
+1892,Nnamdi Usman,20/06/1998,Male,nnamdi.usman@example.net,+234 555 277 7012,Lagos,Loyal,2024-09-22,App,2024-09-22 11:24:00
+1893,Chukwudi Ogbu,06/09/1966,Male,chukwudi.ogbu@example.net,+234 555 379 8308,Abuja,Loyal,2023-05-30,App,2023-05-30 17:12:00
+1894,Salamatu Nwosu,09/10/1991,F,salamatu.nwosu@example.net,05556027442,Lagos,Regular,2023-07-08,In store,2023-07-08 11:16:00
+1895,Hauwa Effiong,08/04/1972,f,hauwa.effiong@example.net,05557655793,Ibadan,New,2026-10-24,App,2026-10-24 09:14:00
+1896,Hauwa Lawal,26/05/1969,F,hauwa.lawal@example.org,+2345556394598,Abuja,New,2022-08-26,In store,2022-08-26 18:58:00
+1897,Tobi Bello,23/01/1976,M,tobi.bello1@example.net,+2345554224470,Abuja,Regular,2021-12-22,App,2021-12-22 10:51:00
+1898,Uchenna Ogunleye,16/06/1986,M,uchenna.ogunleye@example.org,+234 555 939 6057,Lagos,Regular,2024-06-02,In store,2024-06-02 14:36:00
+1899,Abdullahi Etim,30/09/1994,Male,abdullahi.etim@example.net,05557664063,Port Harcourt,Regular,2024-04-21,In store,2024-04-21 16:11:00
+1900,Aisha Ogbu,04/05/1962,F,aisha.ogbu@example.net,05554868586, Port Harcourt,New,2025-08-01,App,2025-08-01 13:51:00
+1901,Ebere Oyelaran,03/01/1961,F, ebere.oyelaran@example.com ,05552467086,Port Harcourt,New,2021-05-24,In store,2021-05-24 13:09:00
+1902,Uchenna Mohammed,04/10/1977,M,uchenna.mohammed1@example.org,+234 555 988 7397,Lagos,Regular,2022-10-24,In store,2022-10-24 17:26:00
+1903,Amaka Adebayo,16/08/1977,f,amaka.adebayo1@example.com,+2345554412032,Abuja,Regular,2023-09-11,In store,2023-09-11 12:54:00
+1904,Sade Danjuma,01/11/1970,F,sade.danjuma5@example.org,+234 555 903 5002,abuja,Regular,2023-08-20,In store,2023-08-20 12:31:00
+1905,Maryam Ekwueme,14/07/1984,Female,Maryam.Ekwueme@example.com,05559416202,Port Harcourt,New,2026-07-31,In store,2026-07-31 19:09:00
+1906,Rukayat Ajayi,10/07/1985,Female,rukayat.ajayi@example.com,+2345555523139,Abuja,New,2025-12-21,In store,2025-12-21 19:53:00
+1907,Ibrahim Adewale,12/12/1966,M,IBRAHIM.ADEWALE@EXAMPLE.NET,+2345559484513,Lagos,Regular,2022-01-09,In store,2022-01-09 09:25:00
+1908,Wale Okonkwo,18/06/2003,m,wale.okonkwo@example.com,05559513456,IBADAN ,New,2026-04-25,In store,2026-04-25 13:31:00
+1909,Samuel Bakare,11/01/2006,M,samuel.bakare@example.net,+234 555 449 7782,Ibadan,New,2023-05-03,In store,2023-05-03 10:11:00
+1910,Nneka Idris,07/05/1985,f,nneka.idris@example.net,+2345552984291,Lagos,New,2026-09-17,In store,2026-09-17 15:05:00
+1911,Busola Akinola,23/12/1978,Female,BUSOLA.AKINOLA@EXAMPLE.NET,05558417783,Abuja,Loyal,2021-01-20,App,2021-01-20 16:37:00
+1912,Segun Balogun,26/12/1990,Male,Segun.Balogun@example.com,+2345552305785,Ibadan,New,2026-06-17,App,2026-06-17 20:18:00
+1913,Kemi Ekwueme,05/01/1997,F,kemi.ekwueme@example.org,+2345556116563,Lagos,Regular,2021-04-15,In store,2021-04-15 20:02:00
+1914,Ikenna Uzor,08/01/1974,M,ikenna.uzor@example.net,05552744745,Ibadan,Regular,2021-07-19,In store,2021-07-19 15:36:00
+1915,Tolu Garba,23/03/1966,F,tolu.garba@example.net,+2345551386412,Port Harcourt,Regular,2025-04-03,In store,2025-04-03 17:00:00
+1916,Rukayat Effiong,12/11/1970,f,rukayat.effiong@example.com,+234 555 987 4358,Abuja,New,2024-06-07,App,2024-06-07 18:44:00
+1917,Blessing Lawal,18/02/1982,F,blessing.lawal1@example.org,+2345552575046,Abuja,New,2023-10-11,In store,2023-10-11 15:02:00
+1918,Blessing Nwachukwu,09/04/1981,Female,blessing.nwachukwu1@example.net,05553071405,Lagos,Regular,2022-11-15,In store,2022-11-15 17:08:00
+1919,Tobi Akinola,15/09/1964,m,tobi.akinola@example.net,+2345552778547,Port Harcourt,Regular,2022-10-18,In store,2022-10-18 18:57:00
+1920,Amaka Uzor,10/09/2002,F,amaka.uzor@example.com,+234 555 822 5398,Ibadan,Regular,2021-06-07,In store,2021-06-07 14:35:00
+1921,Nnamdi Effiong,09/07/1965,m,nnamdi.effiong@example.org,+2345555764504,ibadan,New,2025-08-24,App,2025-08-24 09:07:00
+1922,Bisi Ekwueme,24/09/1964,F,bisi.ekwueme@example.com,+234 555 596 7582,Lagos,Regular,2021-10-24,App,2021-10-24 13:21:00
+1923,Dayo Okeke,13/06/1991,M,dayo.okeke@example.org,+234 555 457 6946,Port Harcourt,Regular,2023-07-20,Website,2023-07-20 17:33:00
+1924,Jide Danjuma,28/11/1982,M,jide.danjuma@example.org,+234 555 464 8063,Abuja,Regular,2022-10-14,In store,2022-10-14 19:52:00
+1925,Suleiman Onyeka,10/05/1971,M,suleiman.onyeka@example.com,05556294858,Lagos,Regular,2024-11-26,Website,2024-11-26 19:30:00
+1926,Ngozi Nwachukwu,30/09/1963,F,ngozi.nwachukwu1@example.org,+234 555 819 1087,Lagos,New,2025-01-26,In store,2025-01-26 09:58:00
+1927,Bayo Ogunleye,26/10/1975,m,bayo.ogunleye@example.org,+234 555 559 2812,Ibadan,Regular,2024-03-16,App,2024-03-16 14:44:00
+1928,Daniel Olawale,21/02/1988,M,daniel.olawale@example.org,+2345556802063,Port Harcourt,New,2023-02-14,In store,2023-02-14 14:37:00
+1929,Joy Adewale,17/06/2004,f,joy.adewale@example.com,+234 555 755 6340,Abuja,Regular,2022-04-15,App,2022-04-15 14:15:00
+1930,Yusuf Yusuf,12/09/2004,m, yusuf.yusuf@example.com ,+234 555 232 3490,Lagos,New,2026-02-11,App,2026-02-11 16:20:00
+1931,Funke Ajayi,12/11/1984,F,funke.ajayi@example.com,+234 555 155 4096,Lagos,New,2025-12-15,App,2025-12-15 20:56:00
+1932,Emeka Okoro,22/06/1999,M,emeka.okoro@example.com,+234 555 592 3068,lagos,New,2026-04-18,In store,2026-04-18 19:09:00
+1933,Damilola Salami,29/12/2005,F,damilola.salami1@example.net,+234 555 773 6291,Abuja,Regular,2022-07-02,App,2022-07-02 08:55:00
+1934,Chioma Ajayi,13/03/1977,f,chioma.ajayi1@example.org,+2345556348549,Ibadan,Loyal,2021-01-25,In store,2021-01-25 08:08:00
+1935,Ahmed Olawale,04/06/1981,Male,ahmed.olawale1@example.com,05554556924,Lagos,New,2024-08-10,In store,2024-08-10 17:54:00
+1936,Ikenna Adeyemi,05/01/1981,M,IKENNA.ADEYEMI@EXAMPLE.NET,05559855183,Lagos,New,2026-02-13,App,2026-02-13 14:28:00
+1937,Segun Obi,07/02/1986,M,segun.obi@example.com,+2345557935973,Lagos,New,2023-04-03,In store,2023-04-03 08:06:00
+1938,Temitope Garba,12/04/1969,F,temitope.garba@example.org,+2345551124798,Lagos,Loyal,2021-06-30,App,2021-06-30 14:00:00
+1939,Busola Chukwu,05/05/1978,F,busola.chukwu@example.org,+2345557647334,Abuja,New,2021-05-01,In store,2021-05-01 16:29:00
+1940,Esther Salami,30/11/2000,F,esther.salami1@example.org,05557776710,Ibadan,New,2026-09-13,In store,2026-09-13 18:34:00
+1941,Uche Adewale,21/11/1996,f,uche.adewale@example.net,05553026196,Abuja,Regular,2023-07-02,Website,2023-07-02 14:29:00
+1942,Halima Abubakar,06/10/1994,Female,Halima.Abubakar@example.com,+234 555 537 4902,Ibadan,New,2026-07-05,In store,2026-07-05 14:18:00
+1943,Halima Abubakar,09/02/2006,F, halima.abubakar1@example.org ,+2345556494095,Lagos,New,2025-12-17,App,2025-12-17 13:54:00
+1944,Tolu Aminu,02/03/1984,F, tolu.aminu@example.net ,+2345557184369,Lagos,Regular,2023-05-06,In store,2023-05-06 10:52:00
+1945,Emeka Danjuma,21/01/1985,Male,Emeka.Danjuma@example.com,+234 555 732 1926,Abuja,Regular,2023-06-03,App,2023-06-03 11:23:00
+1946,Suleiman Ajayi,07/04/1988,Male,suleiman.ajayi@example.com,05559997051,Port Harcourt,New,2026-03-04,In store,2026-03-04 20:10:00
+1947,Segun Ogbu,19/07/1986,M,segun.ogbu@example.com,+2345553396798,Port Harcourt,Loyal,2024-05-22,App,2024-05-22 14:26:00
+1948,Amaka Idris,16/03/1988,F,amaka.idris@example.org,+2345558395775,ABUJA ,Loyal,2024-07-26,App,2024-07-26 17:14:00
+1949,Jide Aminu,09/07/1968,M, jide.aminu@example.com ,+234 555 543 6120,Ibadan,New,2025-11-10,Website,2025-11-10 20:33:00
+1950,Esther Etim,05/02/1983,F,esther.etim@example.org,+2345558566108,Lagos,New,2024-08-20,In store,2024-08-20 13:44:00
+1951,Nneka Bello,10/06/1985,F,NNEKA.BELLO@EXAMPLE.NET,+234 555 255 4583,Lagos,New,2026-05-20,In store,2026-05-20 19:12:00
+1952,Fatima Bello,05/08/2003,F,fatima.bello@example.org,+234 555 482 8970,Ibadan,New,2026-07-20,In store,2026-07-20 16:42:00
+1953,Oluchi Adeyemi,22/02/1964,F,oluchi.adeyemi1@example.org,+2345556653690,Lagos,New,2023-10-30,App,2023-10-30 16:22:00
+1954,Rukayat Ibrahim,09/02/1980,F,rukayat.ibrahim1@example.net,05557018490,Port Harcourt,New,2025-11-05,In store,2025-11-05 17:01:00
+1955,Uchenna Fashola,01/07/2004,M,uchenna.fashola@example.net,+2345551633026,Port Harcourt,Regular,2023-12-24,Website,2023-12-24 16:19:00
+1956,Nnamdi Nwachukwu,08/07/2003,Male,nnamdi.nwachukwu@example.org,+234 555 807 6418,Lagos,Regular,2022-01-25,In store,2022-01-25 10:52:00
+1957,Lanre Ajayi,18/06/2005,M,lanre.ajayi@example.com,+2345555719923,Ibadan,New,2024-07-23,In store,2024-07-23 12:16:00
+1958,Dayo Adewale,02/08/1976,M,dayo.adewale1@example.com,05559993905,Ibadan,Regular,2022-09-13,In store,2022-09-13 20:12:00
+1959,Emeka Mohammed,18/06/1980,M,emeka.mohammed1@example.net,05557382595,Abuja,New,2026-02-28,In store,2026-02-28 14:53:00
+1960,Ibrahim Fashola,21/08/1963,M,ibrahim.fashola@example.com,+2345558572980,Port Harcourt,New,2021-12-04,In store,2021-12-04 11:43:00
+1961,Rukayat Mohammed,23/06/1974,F,rukayat.mohammed@example.com,+234 555 161 2023,Port Harcourt,Regular,2025-05-29,In store,2025-05-29 10:48:00
+1962,Nneka Bakare,19/08/1964,F,nneka.bakare@example.org,+234 555 935 8828,Port Harcourt,New,2026-06-06,In store,2026-06-06 13:15:00
+1963,Esther Yusuf,30/11/1960,Female,esther.yusuf1@example.net,+2345551935812,Lagos,New,2025-11-14,In store,2025-11-14 19:47:00
+1964,Babatunde Oyelaran,09/06/1958,m,babatunde.oyelaran@example.com,+2345556667656,Ibadan,New,2025-08-31,App,2025-08-31 08:11:00
+1965,Bisi Nwosu,24/07/1985,Female,bisi.nwosu@example.com,+234 555 294 8780,ibadan,Regular,2022-11-20,App,2022-11-20 13:44:00
+1966,Blessing Idris,19/09/1977,F,Blessing.Idris2@example.com,05559472179,Port Harcourt,Regular,2024-04-11,In store,2024-04-11 13:08:00
+1967,Sade Okafor,26/12/1967,F,sade.okafor@example.net,+2345554881311,Port Harcourt,Loyal,2022-01-04,In store,2022-01-04 17:45:00
+1968,Halima Danjuma,17/02/1985,f,halima.danjuma@example.com,+234 555 550 8773,Abuja,New,2026-08-15,In store,2026-08-15 20:42:00
+1969,Musa Chukwu,08/06/1982,M,Musa.Chukwu@example.com,05551973307,Lagos,Loyal,2024-06-07,In store,2024-06-07 13:47:00
+1970,Temitope Garba,02/12/1990,F,temitope.garba1@example.com,+234 555 569 5481,Port Harcourt,Loyal,2022-09-28,App,2022-09-28 19:14:00
+1971,Fatima Adewale,11/09/2001,F,fatima.adewale1@example.org,05556521597,Abuja,New,2022-12-19,In store,2022-12-19 19:27:00
+1972,Precious Akinola,31/10/1961,Female, precious.akinola@example.org ,+234 555 650 2357,Lagos,New,2025-08-15,In store,2025-08-15 10:48:00
+1973,Sade Ibrahim,03/11/1992,F,sade.ibrahim@example.org,05557729837,Ibadan,Loyal,2022-02-01,In store,2022-02-01 19:37:00
+1974,Ngozi Usman,14/05/2002,F,ngozi.usman@example.org,+234 555 678 4194,Ibadan,Loyal,2023-04-03,In store,2023-04-03 11:06:00
+1975,Chinedu Idris,30/11/1989,M,chinedu.idris1@example.com,05557383785,Ibadan,Loyal,2024-12-12,App,2024-12-12 11:30:00
+1976,Salamatu Aminu,21/03/1966,F,salamatu.aminu@example.org,05558218277,Lagos,New,2022-06-12,In store,2022-06-12 08:51:00
+1977,Ahmed Usman,23/09/1972,M,ahmed.usman1@example.org,+234 555 531 4308,Lagos,Regular,2022-11-23,In store,2022-11-23 08:53:00
+1978,Musa Fashola,09/10/1970,M,musa.fashola@example.net,+2345557356489,Lagos,Regular,2022-03-22,In store,2022-03-22 14:55:00
+1979,Aliyu Chukwu,10/08/1981,M,ALIYU.CHUKWU1@EXAMPLE.NET,+2345559835283,ibadan,Loyal,2022-04-28,In store,2022-04-28 19:26:00
+1980,Suleiman Okafor,16/01/1968,M,suleiman.okafor@example.net,05554408593,Abuja,New,2026-02-19,In store,2026-02-19 20:05:00
+1981,Amaka Bello,19/09/1958,F,amaka.bello@example.com,+234 555 613 8214,Lagos,Loyal,2021-07-08,App,2021-07-08 09:47:00
+1982,Ifeoma Uzor,26/06/1986,F,ifeoma.uzor@example.com,+234 555 165 5849,Abuja,Loyal,2024-02-05,In store,2024-02-05 12:10:00
+1983,Aisha Effiong,01/10/1958,Female,aisha.effiong1@example.net,05556034689,Lagos,New,2021-10-16,App,2021-10-16 13:19:00
+1984,Kemi Nnaji,27/05/1993,Female,kemi.nnaji@example.net,+2345556873249,Lagos,Loyal,2024-10-14,Website,2024-10-14 17:40:00
+1985,Folake Adewale,01/09/1975,F,folake.adewale1@example.com,+234 555 622 9516,Abuja,Regular,2024-03-11,App,2024-03-11 17:03:00
+1986,Joy Eze,05/11/1958,F,joy.eze@example.org,+234 555 373 9597,Port Harcourt,Regular,2022-05-28,App,2022-05-28 11:05:00
+1987,Samuel Uzor,23/12/2005,M,samuel.uzor2@example.net,+234 555 966 6894,Lagos,Regular,2021-07-03,In store,2021-07-03 12:10:00
+1988,Aliyu Okonkwo,06/10/1985,M,aliyu.okonkwo@example.org,+234 555 152 1647,Lagos,New,2026-07-28,In store,2026-07-28 15:36:00
+1989,Ibrahim Idris,12/03/2004,Male,ibrahim.idris@example.com,+234 555 492 8849,Ibadan,Regular,2022-07-09,In store,2022-07-09 10:00:00
+1990,Daniel Eze,27/08/2001,M,daniel.eze1@example.org,+2345557906020,Abuja,Loyal,2025-02-02,In store,2025-02-02 20:01:00
+1991,Adaeze Ibrahim,24/06/1961,f,adaeze.ibrahim@example.org,+2345559456327,Lagos,Loyal,2024-07-30,App,2024-07-30 11:46:00
+1992,Kemi Okafor,17/09/1976,f,kemi.okafor@example.org,+2345558024019,Port Harcourt,New,2025-03-04,In store,2025-03-04 17:31:00
+1993,Adaeze Abubakar,03/11/2005,F,adaeze.abubakar@example.com,05552664501,Ibadan,Regular,2022-08-27,In store,2022-08-27 14:29:00
+1994,Ese Aminu,05/04/2000,F,ese.aminu1@example.net,+2345558984761,Ibadan,Loyal,2021-04-11,In store,2021-04-11 14:06:00
+1995,Bayo Ogunleye,20/11/1999,m,bayo.ogunleye1@example.org,05551401433,Abuja,New,2026-05-07,App,2026-05-07 09:46:00
+1996,Grace Nwosu,05/09/1971,Female,grace.nwosu@example.org,05551506091,Ibadan,New,2026-08-18,App,2026-08-18 13:25:00
+1997,Ebere Ogbu,04/04/1962,F,ebere.ogbu@example.com,05559367688,Port Harcourt,Regular,2022-08-05,In store,2022-08-05 09:05:00
+1998,Bayo Uzor,12/12/2005,M,bayo.uzor@example.com,05551468147,Lagos,Regular,2021-02-25,In store,2021-02-25 09:21:00
+1999,Tobi Eze,11/03/1973,M,tobi.eze@example.com,+234 555 577 7200,Lagos,Loyal,2024-08-14,App,2024-08-14 10:31:00
+2000,Hauwa Danjuma,29/10/2005,f,hauwa.danjuma@example.com,05551429132,Ibadan,Regular,2021-06-03,In store,2021-06-03 13:18:00
+2001,Obinna Adewale,31/08/1988,Male,OBINNA.ADEWALE@EXAMPLE.NET,05558983055,Ibadan,New,2026-05-13,In store,2026-05-13 20:47:00
+2002,Aisha Ogbu,12/04/1989,f,aisha.ogbu1@example.com,05552026618,Abuja,Loyal,2024-12-25,In store,2024-12-25 08:03:00
+2003,Usman Danjuma,14/09/1972,m,usman.danjuma1@example.org,+234 555 121 9819,Port Harcourt,New,2026-05-07,In store,2026-05-07 10:30:00
+2004,Obinna Salami,16/02/1960,M,obinna.salami1@example.com,+234 555 584 8480,Ibadan,Regular,2023-10-24,In store,2023-10-24 10:05:00
+2005,Ese Ajayi,14/01/1976,Female,ESE.AJAYI@EXAMPLE.COM,+234 555 679 1927,Lagos,New,2026-02-24,In store,2026-02-24 10:40:00
+2006,Kelechi Obi,10/07/1993,Male,kelechi.obi@example.org,+2345552141957,Lagos,Loyal,2022-08-28,App,2022-08-28 16:44:00
+2007,Dayo Ekwueme,01/08/1990,M,dayo.ekwueme2@example.net,05558081412,Ibadan,New,2023-11-27,In store,2023-11-27 15:32:00
+2008,Gbenga Etim,06/05/1985,M,gbenga.etim1@example.com,05558015333,Abuja,Regular,2021-11-17,In store,2021-11-17 14:57:00
+2009,Maryam Akinola,28/09/2002,F,maryam.akinola1@example.org,+234 555 689 4022,Lagos,Regular,2021-09-23,In store,2021-09-23 17:46:00
+2010,Daniel Etim,13/05/1978,m,daniel.etim@example.net,+234 555 549 2444,Ibadan,Regular,2021-04-23,In store,2021-04-23 14:51:00
+2011,Uche Mohammed,29/05/1978,Female,uche.mohammed@example.org,+234 555 434 1716,lagos,New,2025-07-15,In store,2025-07-15 17:29:00
+2012,Bisi Olawale,10/07/1967,F,bisi.olawale@example.org,+234 555 278 5983,Ibadan,Loyal,2021-12-19,In store,2021-12-19 09:56:00
+2013,Musa Nnaji,26/05/2005,M,musa.nnaji@example.com,+2345551889026,Lagos,Loyal,2023-09-08,In store,2023-09-08 11:39:00
+2014,Ebere Lawal,27/11/1969,Female,ebere.lawal@example.net,+2345556406335,Abuja,Loyal,2022-08-03,App,2022-08-03 20:09:00
+2015,Amaka Nwachukwu,23/06/1958,F,amaka.nwachukwu1@example.com,+234 555 969 9323,Lagos,New,2021-02-21,In store,2021-02-21 19:21:00
+2016,Tolu Etim,08/01/1986,f,tolu.etim1@example.org,+234 555 542 9927,Port Harcourt,Regular,2023-04-04,In store,2023-04-04 14:23:00
+2017,Musa Okoro,22/08/1992,Male,musa.okoro1@example.org,05554617798,Abuja,Loyal,2024-01-14,In store,2024-01-14 14:52:00
+2018,Adaeze Okoro,10/04/1964,F,adaeze.okoro@example.net,+2345553012974,Ibadan,Regular,2022-01-11,App,2022-01-11 09:33:00
+2019,Ese Ogunleye,04/07/1976,F,ese.ogunleye@example.net,+2345558823167,Port Harcourt,Loyal,2022-10-10,In store,2022-10-10 10:17:00
+2020,Temitope Balogun,09/12/1969,F,temitope.balogun1@example.com,+234 555 454 8715,Lagos,Loyal,2022-01-07,In store,2022-01-07 10:35:00
+2021,Ada Ajayi,15/12/1977,F,ada.ajayi@example.org,05556357152,Port Harcourt,New,2026-01-16,In store,2026-01-16 14:00:00
+2022,Busola Lawal,06/08/1993,F,busola.lawal1@example.org,+234 555 139 9471, Lagos,Regular,2023-11-04,In store,2023-11-04 09:50:00
+2023,Wale Etim,19/05/2000,m,wale.etim@example.org,+234 555 911 3151,Ibadan,Loyal,2022-06-21,App,2022-06-21 17:18:00
+2024,Chukwudi Bello,22/07/1959,M,chukwudi.bello1@example.org,+234 555 775 7121,Abuja,Regular,2024-03-06,In store,2024-03-06 08:06:00
+2025,Adaeze Nwosu,16/10/2001,Female,adaeze.nwosu@example.com,05553365438,Lagos,New,2025-08-08,In store,2025-08-08 20:25:00
+2026,Folake Nnaji,03/04/2002,f,folake.nnaji@example.com,+2345555713594,Abuja,Regular,2021-11-28,In store,2021-11-28 19:53:00
+2027,Tobi Eze,21/06/1984,M,tobi.eze1@example.org,+234 555 617 5746,Port Harcourt,New,2025-12-12,App,2025-12-12 17:37:00
+2028,Zainab Effiong,25/09/1996,F,zainab.effiong@example.org,+2345551248283,Lagos,New,2022-04-06,In store,2022-04-06 09:25:00
+2029,Busola Ogunleye,13/08/1987,F,busola.ogunleye@example.net,+2345553181955,Lagos,New,2025-07-30,App,2025-07-30 20:40:00
+2030,Bisi Aminu,02/04/1980,F,bisi.aminu1@example.org,05558503820,Lagos,New,2026-06-28,In store,2026-06-28 09:59:00
+2031,Segun Garba,13/04/1963,Male, segun.garba@example.org ,+2345554327072,Abuja,New,2022-08-29,In store,2022-08-29 14:20:00
+2032,Funke Idris,08/06/1973,f,funke.idris@example.org,+234 555 796 7931,Ibadan,Regular,2023-09-30,In store,2023-09-30 12:08:00
+2033,Aisha Bello,07/06/1976,F,aisha.bello@example.org,+2345556131779,Lagos,Loyal,2022-02-09,In store,2022-02-09 10:19:00
+2034,Yusuf Obi,26/08/1999,M,yusuf.obi@example.net,05555668878,Abuja,New,2026-01-24,Website,2026-01-24 14:11:00
+2035,Segun Abubakar,18/03/1977,M,segun.abubakar@example.com,+234 555 719 5016,Abuja,New,2026-04-15,App,2026-04-15 15:44:00
+2036,Nnamdi Nwosu,11/01/1984,Male,nnamdi.nwosu1@example.net,05554635283,Abuja,Regular,2024-04-21,In store,2024-04-21 12:31:00
+2037,Usman Adebayo,13/04/1981,M,usman.adebayo@example.org,05559648189,Lagos,Regular,2023-06-07,In store,2023-06-07 14:06:00
+2038,Abdullahi Ibrahim,09/03/1991,M,ABDULLAHI.IBRAHIM@EXAMPLE.NET,+2345557656864,Lagos,New,2025-10-27,Website,2025-10-27 16:17:00
+2039,Funke Nnaji,25/04/1981,F,funke.nnaji@example.com,+234 555 499 3157,Abuja,Regular,2022-10-24,In store,2022-10-24 11:18:00
+2040,Ifeanyi Okonkwo,30/11/1976,m,ifeanyi.okonkwo@example.org,+234 555 941 2668,Abuja,Regular,2023-08-16,In store,2023-08-16 09:03:00
+2041,Kemi Mohammed,29/06/1975,F,kemi.mohammed1@example.net,+234 555 241 4666,Lagos,New,2025-11-30,In store,2025-11-30 17:17:00
+2042,Tobi Bello,28/04/1985,M,tobi.bello2@example.com,05551657543,Ibadan,Regular,2021-01-13,Website,2021-01-13 12:47:00
+2043,Lanre Okonkwo,20/08/2006,m,lanre.okonkwo1@example.net,+234 555 184 5504,Ibadan,Regular,2021-10-18,In store,2021-10-18 17:43:00
+2044,Maryam Salami,01/01/1967,F,maryam.salami@example.org,05553472905,Lagos,Loyal,2023-10-03,In store,2023-10-03 13:26:00
+2045,Sade Nwachukwu,19/09/1972,F,sade.nwachukwu1@example.net,+2345558856621,Ibadan,New,2026-06-09,In store,2026-06-09 11:20:00
+2046,Rukayat Garba,22/09/2004,f,rukayat.garba2@example.com,+2345553988272,Lagos,New,2025-07-19,App,2025-07-19 11:15:00
+2047,Salamatu Abubakar,25/11/1966,F,salamatu.abubakar@example.net,+2345554875279,Lagos,Loyal,2024-03-05,In store,2024-03-05 12:29:00
+2048,Damilola Obi,15/12/1979,f,Damilola.Obi@example.com,05554286211,Abuja,Regular,2021-08-25,In store,2021-08-25 14:31:00
+2049,Damilola Uzor,31/01/1983,F,damilola.uzor@example.com,+2345551778158,Abuja,New,2021-07-30,In store,2021-07-30 19:43:00
+2050,Zainab Danjuma,14/03/1979,F,zainab.danjuma@example.net,+234 555 762 7874,Abuja,Loyal,2022-07-27,Website,2022-07-27 09:36:00
+2051,Funke Afolabi,06/06/1967,F,funke.afolabi@example.net,+234 555 594 3765,Port Harcourt,Regular,2024-11-23,In store,2024-11-23 10:31:00
+2052,Abdullahi Ajayi,19/02/1992,M,abdullahi.ajayi@example.net,+234 555 895 5780,Ibadan,Loyal,2022-10-21,In store,2022-10-21 15:31:00
+2053,Efosa Lawal,12/01/1968,m,efosa.lawal@example.com,+234 555 444 8790,Lagos,New,2026-05-22,App,2026-05-22 11:55:00
+2054,Obinna Oyelaran,13/05/1974,m,obinna.oyelaran@example.net,+2345556193556,Lagos,Regular,2024-02-23,App,2024-02-23 11:36:00
+2055,Sade Chukwu,13/10/1979,f,sade.chukwu@example.com,+2345551179857,Port Harcourt,Loyal,2021-05-28,In store,2021-05-28 20:26:00
+2056,Usman Oyelaran,17/07/1972,M, usman.oyelaran@example.com ,05555576180,Abuja,Regular,2021-07-02,In store,2021-07-02 09:41:00
+2057,Kemi Usman,22/03/1990,F,kemi.usman@example.com,+2345553177054,Abuja,New,2024-08-07,In store,2024-08-07 13:55:00
+2058,Grace Oyelaran,13/06/1959,F,grace.oyelaran@example.org,+2345554354180,Port Harcourt,Loyal,2022-04-17,App,2022-04-17 13:57:00
+2059,Dayo Oyelaran,30/05/1984,M,dayo.oyelaran@example.org,+2345552209937,Lagos,Regular,2022-11-30,App,2022-11-30 08:16:00
+2060,Kunle Okafor,25/02/1980,M,kunle.okafor@example.com,05559519134,IBADAN ,New,2026-09-19,App,2026-09-19 20:30:00
+2061,Maryam Aminu,10/12/1974,F,maryam.aminu@example.org,05558105657,Port Harcourt,New,2026-07-04,Website,2026-07-04 19:46:00
+2062,Ikenna Adebayo,06/09/1983,M,ikenna.adebayo@example.org,05553408175,Abuja,New,2026-10-25,In store,2026-10-25 12:26:00
+2063,Tunde Salami,03/07/1970,M,tunde.salami@example.org,05556597083,Lagos,Loyal,2021-08-12,In store,2021-08-12 13:56:00
+2064,Aisha Akinola,24/05/1998,F,aisha.akinola@example.net,+2345555087991,Abuja,New,2026-07-08,App,2026-07-08 10:14:00
+2065,Halima Okeke,10/09/1971,f,halima.okeke@example.org,+2345555016703,Lagos,New,2025-08-19,In store,2025-08-19 17:48:00
+2066,Zainab Ajayi,22/06/1961,f,Zainab.Ajayi1@example.com,+234 555 810 9209,Lagos,New,2025-09-06,App,2025-09-06 15:01:00
+2067,Chiamaka Nwosu,26/05/1984,F,chiamaka.nwosu1@example.org,+234 555 746 8782,Lagos,New,2026-10-13,In store,2026-10-13 20:00:00
+2068,Chukwudi Balogun,19/11/1974,M,chukwudi.balogun1@example.com,05553929891, Lagos,Loyal,2022-08-18,In store,2022-08-18 15:55:00
+2069,Tolu Danjuma,04/10/1982,F,tolu.danjuma@example.org,+234 555 726 6192,Lagos,New,2025-11-14,In store,2025-11-14 09:29:00
+2070,Victor Salami,29/11/2006,M,victor.salami1@example.org,05555939825,Abuja,New,2025-10-18,App,2025-10-18 20:57:00
+2071,Maryam Okafor,23/08/1971,f,maryam.okafor@example.net,+234 555 991 7219,Ibadan,New,2024-06-04,Website,2024-06-04 18:28:00
+2072,Ifeanyi Usman,11/04/1969,M,ifeanyi.usman1@example.net,+2345555421990,Abuja,New,2026-05-31,App,2026-05-31 12:14:00
+2073,Nneka Okeke,06/12/1977,F,nneka.okeke@example.com,05557122515,Port Harcourt,New,2026-05-25,In store,2026-05-25 11:39:00
+2074,Folake Idris,21/05/2000,f,folake.idris@example.net,+234 555 775 1966,Lagos,New,2022-12-06,App,2022-12-06 11:44:00
+2075,Ahmed Chukwu,29/11/1973,m,AHMED.CHUKWU@EXAMPLE.NET,+234 555 834 3199,Port Harcourt,Regular,2023-07-13,App,2023-07-13 10:02:00
+2076,Obinna Onyeka,18/09/1964,M,obinna.onyeka@example.net,+234 555 199 7218,Lagos,New,2023-02-07,Website,2023-02-07 15:25:00
+2077,Nneka Okoro,08/08/1971,F,nneka.okoro2@example.org,+2345551152083,Abuja,Loyal,2021-06-08,App,2021-06-08 10:57:00
+2078,Aliyu Lawal,25/11/1967,m,aliyu.lawal1@example.com,+2345552817000, Port Harcourt,Loyal,2022-06-29,In store,2022-06-29 16:59:00
+2079,Rukayat Okafor,10/06/1962,Female,rukayat.okafor@example.com,+234 555 401 8303,Lagos,New,2024-05-06,App,2024-05-06 17:31:00
+2080,Kemi Ogbu,03/02/1977,Female,kemi.ogbu@example.com,+234 555 527 9622,Abuja,New,2022-01-01,Website,2022-01-01 15:53:00
+2081,Sani Effiong,25/07/1967,M,sani.effiong1@example.net,05559006548,Port Harcourt,Regular,2024-08-26,In store,2024-08-26 15:11:00
+2082,Ibrahim Onyeka,16/08/1968,Male,ibrahim.onyeka1@example.com,05558538097,Ibadan,Regular,2024-04-11,Website,2024-04-11 16:34:00
+2083,Grace Okonkwo,27/09/1986,F,grace.okonkwo1@example.net,05558183989,LAGOS ,Loyal,2021-12-13,In store,2021-12-13 17:44:00
+2084,Oluchi Balogun,23/07/1979,F,oluchi.balogun1@example.org,+234 555 256 3622, Lagos,Loyal,2024-09-02,In store,2024-09-02 09:39:00
+2085,Ebere Ajayi,26/03/1999,F,ebere.ajayi1@example.net,05557173642,Lagos,Loyal,2024-09-13,In store,2024-09-13 12:07:00
+2086,Grace Eze,04/09/1960,F,Grace.Eze@example.com,+2345557827812,Lagos,New,2025-06-16,App,2025-06-16 17:32:00
+2087,Yetunde Bakare,11/03/2004,F,yetunde.bakare@example.org,05552148596,Abuja,Loyal,2023-11-01,App,2023-11-01 13:15:00
+2088,Halima Okoro,07/03/1959,F,halima.okoro1@example.net,+234 555 530 2726,Ibadan,Loyal,2022-12-12,In store,2022-12-12 14:41:00
+2089,Aisha Mohammed,28/04/2005,F,aisha.mohammed@example.net,05552195314,Ibadan,Loyal,2022-05-15,In store,2022-05-15 10:59:00
+2090,Halima Usman,14/03/1992,F,halima.usman1@example.org,+2345558269586,Abuja,Regular,2021-07-01,In store,2021-07-01 08:45:00
+2091,Adaeze Olawale,01/06/1961,f,adaeze.olawale@example.com,05553296251,Port Harcourt,Regular,2024-12-05,Website,2024-12-05 19:18:00
+2092,Ngozi Nwosu,10/02/1962,f,Ngozi.Nwosu1@example.com,+234 555 797 2501,Ibadan,New,2026-02-21,App,2026-02-21 13:14:00
+2093,Emeka Adeyemi,02/10/1991,M,emeka.adeyemi@example.com,05557684637,Lagos,Regular,2022-02-16,App,2022-02-16 17:55:00
+2094,Fatima Obi,22/04/1969,F,fatima.obi@example.net,+2345559425518,Abuja,New,2025-12-31,In store,2025-12-31 08:38:00
+2095,Ikenna Okoro,24/01/1987,M,Ikenna.Okoro@example.com,+2345559351155,Abuja,Regular,2023-01-20,App,2023-01-20 16:55:00
+2096,Ikenna Idris,23/07/1971,M,ikenna.idris@example.net,+2345551695550,Port Harcourt,Loyal,2023-05-29,In store,2023-05-29 15:06:00
+2097,Ahmed Oyelaran,02/07/2002,m,ahmed.oyelaran1@example.com,+2345559251446,Lagos,New,2022-03-22,In store,2022-03-22 14:19:00
+2098,Suleiman Afolabi,08/01/1958,m,suleiman.afolabi@example.net,05553878544,Port Harcourt,Regular,2021-05-08,App,2021-05-08 18:44:00
+2099,Tobi Lawal,03/02/1991,M,tobi.lawal1@example.net,+2345557534044,Lagos,New,2025-11-21,In store,2025-11-21 09:38:00
+2100,Lanre Aminu,17/11/1989,M,lanre.aminu@example.org,+2345556948086,Abuja,New,2023-07-20,In store,2023-07-20 16:54:00
+2101,Kunle Ogbu,25/05/1986,M, kunle.ogbu@example.net ,+2345551919769,Port Harcourt,New,2022-08-01,App,2022-08-01 19:39:00
+2102,Zainab Okafor,03/03/1988,f,zainab.okafor1@example.com,05555558344,Lagos,New,2026-09-22,App,2026-09-22 11:42:00
+2103,Chiamaka Okonkwo,20/10/1995,F,chiamaka.okonkwo@example.com,05557419837,Port Harcourt,New,2024-01-03,Website,2024-01-03 12:16:00
+2104,Fatima Afolabi,25/08/1992,f,fatima.afolabi@example.net,+234 555 962 1060,Lagos,New,2025-06-10,In store,2025-06-10 18:15:00
+2105,Jide Effiong,14/09/1989,Male,jide.effiong@example.net,+234 555 489 3783,Ibadan,Regular,2024-09-07,In store,2024-09-07 16:21:00
+2106,Nneka Nwosu,03/01/1996,F,nneka.nwosu1@example.net,+2345557529616,Abuja,Loyal,2024-09-08,In store,2024-09-08 09:46:00
+2107,Ahmed Olawale,07/03/1994,M,ahmed.olawale2@example.net,+2345554235051,Port Harcourt,New,2026-02-26,In store,2026-02-26 11:13:00
+2108,Wale Lawal,28/11/1966,M,wale.lawal@example.com,05558715671,Abuja,Loyal,2022-07-15,In store,2022-07-15 09:35:00
+2109,Maryam Yusuf,29/01/1966,Female,Maryam.Yusuf@example.com,+2345552281913,Ibadan,New,2024-06-19,App,2024-06-19 17:17:00
+2110,Efosa Afolabi,21/04/1995,Male,efosa.afolabi@example.net,+2345551939102,Lagos,Regular,2023-02-28,App,2023-02-28 16:42:00
+2111,Grace Adebayo,22/05/2003,F,grace.adebayo1@example.org,+2345556631803,Ibadan,Loyal,2024-02-14,In store,2024-02-14 09:40:00
+2112,Folake Effiong,05/04/1975,F,folake.effiong@example.net,05554872874,Ibadan,Loyal,2024-08-31,App,2024-08-31 20:58:00
+2113,Busola Danjuma,05/08/1980,f,busola.danjuma@example.org,+2345556414295,Port Harcourt,Regular,2025-05-28,In store,2025-05-28 10:20:00
+2114,Sade Balogun,28/12/1993,F,sade.balogun@example.com,05551698067,Abuja,New,2022-03-05,App,2022-03-05 14:38:00
+2115,Tunde Usman,23/03/1979,Male,tunde.usman@example.net,+2345556411490,Ibadan,New,2026-09-30,In store,2026-09-30 19:14:00
+2116,Dayo Lawal,08/05/1967,M,dayo.lawal@example.com,05553965149,Ibadan,Loyal,2023-03-15,In store,2023-03-15 14:34:00
+2117,Yusuf Effiong,05/04/2006,M,yusuf.effiong@example.com,05553116819,Lagos,Loyal,2024-01-27,In store,2024-01-27 16:11:00
+2118,Usman Ogunleye,09/09/1975,M,usman.ogunleye@example.org,05554636221,Ibadan,New,2024-11-18,In store,2024-11-18 08:44:00
+2119,Chinedu Oyelaran,12/06/1959,M,chinedu.oyelaran@example.net,+234 555 685 4490,Abuja,Regular,2023-02-19,In store,2023-02-19 17:19:00
+2120,Dayo Adeyemi,05/01/1994,M,dayo.adeyemi@example.org,05551552999,Port Harcourt,New,2026-04-26,App,2026-04-26 13:54:00
+2121,Bayo Akinola,15/03/1968,M,bayo.akinola2@example.org,+234 555 975 5206,port harcourt,Regular,2021-06-08,App,2021-06-08 10:41:00
+2122,Funke Danjuma,09/10/1987,F,funke.danjuma@example.net,+234 555 142 8617,Lagos,New,2026-04-27,In store,2026-04-27 16:04:00
+2123,Amaka Oyelaran,10/09/1965,F,amaka.oyelaran1@example.com,+2345555337899,Abuja,New,2025-09-01,App,2025-09-01 19:52:00
+2124,Ifeoma Etim,26/12/1986,F,ifeoma.etim@example.org,05554789078,Ibadan,Loyal,2024-12-16,In store,2024-12-16 11:35:00
+2125,Dayo Okafor,10/03/1974,M,Dayo.Okafor@example.com,05556885007,Ibadan,Loyal,2024-05-31,In store,2024-05-31 14:02:00
+2126,Chiamaka Okeke,25/09/1989,F,chiamaka.okeke@example.com,05556983936,Abuja,Loyal,2022-10-03,In store,2022-10-03 08:36:00
+2127,Ikenna Okoro,26/02/1969,M,ikenna.okoro1@example.org,+2345552859230,Lagos,Loyal,2022-08-08,In store,2022-08-08 08:51:00
+2128,Jide Yusuf,18/05/2003,Male,Jide.Yusuf@example.com,+234 555 928 9077,Port Harcourt,Loyal,2021-08-02,App,2021-08-02 19:10:00
+2129,Halima Effiong,21/03/1962,F,halima.effiong@example.net,+2345551417478,PORT HARCOURT ,New,2021-08-28,App,2021-08-28 08:20:00
+2130,Chukwudi Usman,29/09/1994,M,chukwudi.usman@example.net,05554798266,Lagos,New,2025-08-02,App,2025-08-02 10:30:00
+2131,Blessing Bakare,15/08/1974,F,blessing.bakare1@example.net,05558929833,Lagos,New,2026-05-29,App,2026-05-29 14:23:00
+2132,Hauwa Balogun,08/05/1961,f,hauwa.balogun@example.com,+234 555 661 5964,Lagos,Regular,2024-11-27,App,2024-11-27 18:47:00
+2133,Aliyu Danjuma,07/04/1979,M,aliyu.danjuma@example.com,+234 555 218 3753,abuja,Loyal,2023-06-18,In store,2023-06-18 08:46:00
+2134,Babatunde Ogbu,14/08/2003,m,babatunde.ogbu@example.com,+234 555 662 5038,Ibadan,Regular,2021-12-02,In store,2021-12-02 20:39:00
+2135,Victor Afolabi,13/01/1972,M,victor.afolabi@example.com,05554682213,LAGOS ,New,2025-10-10,App,2025-10-10 16:37:00
+2136,Efosa Okeke,23/04/1995,M,efosa.okeke@example.org,05552568723,lagos,Loyal,2025-05-07,In store,2025-05-07 10:47:00
+2137,Funke Nnaji,23/05/1963,F,funke.nnaji1@example.net,+2345553681170,abuja,New,2025-08-13,In store,2025-08-13 16:04:00
+2138,Samuel Okoro,19/08/2006,Male,SAMUEL.OKORO@EXAMPLE.COM,05551599716,Abuja,Regular,2024-12-21,In store,2024-12-21 17:05:00
+2139,Maryam Ogbu,06/07/1998,F,maryam.ogbu@example.org,+234 555 325 8567,Lagos,Regular,2023-08-26,App,2023-08-26 12:48:00
+2140,Kelechi Balogun,20/06/1975,m,kelechi.balogun@example.org,05554838363,Lagos,Loyal,2025-03-11,In store,2025-03-11 08:20:00
+2141,Amaka Bakare,15/11/1969,f,AMAKA.BAKARE2@EXAMPLE.COM,+234 555 651 1302,Lagos,Loyal,2022-10-31,App,2022-10-31 09:18:00
+2142,Ngozi Nwachukwu,13/01/1989,F,ngozi.nwachukwu2@example.com,05559043304,ibadan,Regular,2025-03-14,App,2025-03-14 16:36:00
+2143,Osaze Bakare,11/07/1999,Male,Osaze.Bakare@example.com,05555618319,Port Harcourt,New,2026-03-17,App,2026-03-17 15:20:00
+2144,Ibrahim Uzor,16/03/1974,M,ibrahim.uzor@example.net,+2345553077327,Ibadan,Loyal,2024-02-11,App,2024-02-11 14:26:00
+2145,Yetunde Nwachukwu,08/07/1980,F,yetunde.nwachukwu@example.com,05557161898,Lagos,New,2025-06-15,In store,2025-06-15 08:32:00
+2146,Zainab Adebayo,13/11/1995,Female,zainab.adebayo@example.net,+234 555 395 7304,Lagos,Loyal,2021-10-09,In store,2021-10-09 16:13:00
+2147,Precious Obi,16/08/1974,f,precious.obi@example.net,+2345553226869,Port Harcourt,Loyal,2024-06-28,In store,2024-06-28 13:11:00
+2148,Tolu Abubakar,06/05/2001,f,tolu.abubakar@example.net,+234 555 321 2950,Port Harcourt,New,2021-07-29,In store,2021-07-29 09:22:00
+2149,Efosa Aminu,15/04/2003,m,efosa.aminu@example.net,05554115386,Port Harcourt,Loyal,2023-12-15,In store,2023-12-15 15:41:00
+2150,Dayo Aminu,09/02/1976,Male,dayo.aminu1@example.net,+2345554525568,Lagos,New,2026-09-01,In store,2026-09-01 08:09:00
+2151,Chinedu Onyeka,04/02/1999,M, chinedu.onyeka@example.com ,+234 555 898 5085,Lagos,Regular,2023-06-24,In store,2023-06-24 11:10:00
+2152,Chinedu Nwachukwu,25/02/1993,M,CHINEDU.NWACHUKWU@EXAMPLE.NET,+234 555 422 7262,Lagos,New,2025-07-26,App,2025-07-26 20:41:00
+2153,Aisha Okonkwo,22/10/1974,F,aisha.okonkwo@example.net,05553221334,Lagos,New,2026-09-08,In store,2026-09-08 20:30:00
+2154,Ngozi Okoro,05/07/1970,F,ngozi.okoro@example.net,+234 555 630 5627,Abuja,Loyal,2021-09-28,Website,2021-09-28 08:44:00
+2155,Efosa Uzor,07/04/1988,Male,efosa.uzor@example.org,+234 555 118 6356,IBADAN ,Regular,2021-05-13,App,2021-05-13 17:09:00
+2156,Efosa Etim,03/02/1997,M,efosa.etim@example.net,05552017657,Lagos,Loyal,2022-10-04,App,2022-10-04 18:38:00
+2157,Nneka Mohammed,22/04/1988,F,nneka.mohammed@example.org,+234 555 348 4910,Abuja,Regular,2024-11-07,App,2024-11-07 08:03:00
+2158,Funke Ajayi,21/03/1988,F,funke.ajayi1@example.net,05558151616,Lagos,New,2026-08-12,In store,2026-08-12 11:34:00
+2159,Babatunde Nwachukwu,29/09/1975,M,babatunde.nwachukwu@example.com,+2345554459795,Abuja,Loyal,2021-02-26,In store,2021-02-26 20:00:00
+2160,Blessing Adeyemi,10/10/1987,F,blessing.adeyemi1@example.net,05552185810,Ibadan,New,2026-05-18,App,2026-05-18 09:16:00
+2161,Chukwudi Ibrahim,25/08/1978,M,chukwudi.ibrahim@example.org,05552765229,abuja,New,2026-10-06,In store,2026-10-06 20:26:00
+2162,Maryam Adewale,20/11/1967,F,maryam.adewale@example.net,+2345558736076,Abuja,New,2025-06-27,In store,2025-06-27 14:28:00
+2163,Abdullahi Etim,27/08/2002,Male,abdullahi.etim1@example.net,+2345551631662,Lagos,Loyal,2022-07-10,App,2022-07-10 18:02:00
+2164,Ada Usman,16/05/1974,f,ADA.USMAN@EXAMPLE.COM,05552102822,Port Harcourt,Regular,2023-04-11,App,2023-04-11 11:17:00
+2165,Uchenna Uzor,04/07/1963,m,UCHENNA.UZOR@EXAMPLE.ORG,+2345554691696,Abuja,New,2023-12-05,In store,2023-12-05 15:37:00
+2166,Temitope Nnaji,07/07/1965,f,temitope.nnaji1@example.org,+2345558111097,Lagos,New,2026-07-10,In store,2026-07-10 08:56:00
+2167,Yusuf Yusuf,15/12/2000,Male,yusuf.yusuf1@example.com,05552946856,Ibadan,Regular,2024-09-21,Website,2024-09-21 15:28:00
+2168,Gbenga Okoro,13/06/1966,Male,gbenga.okoro@example.net,+2345554791259,ABUJA ,New,2026-05-05,In store,2026-05-05 15:10:00
+2169,Busola Mohammed,30/05/1990,F,busola.mohammed@example.org,+2345555983574,Lagos,New,2026-07-19,Website,2026-07-19 20:01:00
+2170,Yetunde Adebayo,29/11/1999,f,yetunde.adebayo@example.com,+234 555 965 9455,Ibadan,New,2025-12-01,In store,2025-12-01 10:06:00
+2171,Kelechi Ajayi,24/11/1981,m,kelechi.ajayi1@example.com,+234 555 160 1941,Port Harcourt,Loyal,2022-08-25,In store,2022-08-25 09:13:00
+2172,Amaka Fashola,22/10/1960,f,amaka.fashola@example.net,+2345557772826,Lagos,Regular,2023-06-06,In store,2023-06-06 15:13:00
+2173,Ikenna Aminu,29/05/1970,M,ikenna.aminu@example.org,+2345551625605,Port Harcourt,New,2026-09-22,Website,2026-09-22 13:49:00
+2174,Nneka Bello,02/03/1982,F,nneka.bello1@example.com,+2345551748799,Lagos,New,2025-12-07,App,2025-12-07 09:59:00
+2175,Babatunde Fashola,12/09/1964,M,babatunde.fashola@example.org,05553848914,Lagos,Regular,2021-12-28,Website,2021-12-28 12:15:00
+2176,Ikenna Ogbu,01/12/1985,m,ikenna.ogbu@example.net,+234 555 783 9315,Lagos,Loyal,2023-08-02,App,2023-08-02 14:17:00
+2177,Ngozi Ogbu,01/10/1990,Female,ngozi.ogbu@example.com,+234 555 368 8716,Lagos,New,2025-12-03,App,2025-12-03 14:42:00
+2178,Chinedu Nwosu,29/08/2000,M,chinedu.nwosu@example.com,+2345555095433,Abuja,Loyal,2023-05-13,In store,2023-05-13 12:06:00
+2179,Maryam Lawal,08/11/2005,Female,maryam.lawal@example.org,05554834070,Abuja,Regular,2022-06-12,In store,2022-06-12 13:45:00
+2180,Emeka Eze,10/09/1991,m,emeka.eze@example.org,+2345555306453,Port Harcourt,Loyal,2024-12-19,In store,2024-12-19 16:03:00
+2181,Aisha Ajayi,23/12/1991,F,aisha.ajayi1@example.net,+2345552943686,Abuja,New,2022-04-13,In store,2022-04-13 16:26:00
+2182,Tunde Idris,26/05/1979,m,tunde.idris1@example.net,+2345557394341,Ibadan,Loyal,2024-06-30,In store,2024-06-30 14:39:00
+2183,Kunle Mohammed,30/08/1977,m,kunle.mohammed@example.com,05559211816,Port Harcourt,Loyal,2022-01-04,App,2022-01-04 11:15:00
+2184,Babatunde Mohammed,01/12/1997,Male,babatunde.mohammed@example.net,+2345551095348,Abuja,New,2026-07-26,In store,2026-07-26 12:27:00
+2185,Joy Olawale,23/04/2006,F,joy.olawale@example.net,+234 555 841 9106,Ibadan,Regular,2024-12-30,In store,2024-12-30 11:15:00
+2186,Ifeanyi Adewale,06/04/1992,M,ifeanyi.adewale1@example.com,05554917723,Lagos,New,2022-02-06,In store,2022-02-06 17:13:00
+2187,Chukwudi Adeyemi,20/07/1984,m,chukwudi.adeyemi@example.com,05553832834,Port Harcourt,New,2026-07-05,In store,2026-07-05 14:01:00
+2188,Uche Yusuf,28/01/1975,Female,uche.yusuf@example.org,+2345558456646,Lagos,New,2026-06-13,App,2026-06-13 11:31:00
+2189,Grace Ogunleye,01/09/1985,F,grace.ogunleye@example.org,+2345555414714,Abuja,New,2021-09-07,In store,2021-09-07 09:18:00
+2190,Gbenga Adeyemi,03/01/1994,M,gbenga.adeyemi@example.org,05558587702,Lagos,Regular,2021-04-30,In store,2021-04-30 16:18:00
+2191,Yusuf Oyelaran,20/06/1966,m,yusuf.oyelaran2@example.net,+2345556479441,Abuja,Loyal,2024-09-15,In store,2024-09-15 19:54:00
+2192,Ngozi Ekwueme,19/12/1995,F,ngozi.ekwueme@example.org,05557256641,Lagos,New,2026-10-22,In store,2026-10-22 13:56:00
+2193,Ikenna Danjuma,18/01/1984,M,ikenna.danjuma@example.net,+234 555 848 7824,Abuja,Regular,2021-09-29,App,2021-09-29 18:11:00
+2194,Sani Mohammed,14/06/1991,m,sani.mohammed2@example.com,05553805790,Lagos,New,2026-01-20,In store,2026-01-20 08:12:00
+2195,Kemi Ogbu,26/04/2003,F,kemi.ogbu1@example.com,+2345554365301,Ibadan,Regular,2022-03-16,In store,2022-03-16 09:35:00
+2196,Aisha Effiong,29/07/1982,f,aisha.effiong2@example.net,+2345556589918,Lagos,Loyal,2023-09-18,In store,2023-09-18 19:27:00
+2197,Esther Akinola,23/01/2002,f,esther.akinola2@example.org,+234 555 812 1577,Lagos,Regular,2024-12-05,App,2024-12-05 16:26:00
+2198,Suleiman Yusuf,20/06/2005,M,suleiman.yusuf@example.com,05552663678,Ibadan,New,2026-08-01,In store,2026-08-01 11:27:00
+2199,Bayo Bakare,21/08/1990,Male,bayo.bakare@example.org,+2345559693757,Ibadan,New,2024-02-14,In store,2024-02-14 10:15:00
+2200,Rukayat Mohammed,03/08/1986,Female,rukayat.mohammed1@example.com,+234 555 218 1360,Port Harcourt,New,2025-02-07,App,2025-02-07 08:14:00

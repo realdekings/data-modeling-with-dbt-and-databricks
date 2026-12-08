@@ -1,0 +1,16 @@
+.DS_Store
+
+# dbt
+target/
+dbt_packages/
+logs/
+
+# Python
+.venv/
+venv/
+__pycache__/
+
+# Never commit credentials
+.env
+profiles.yml
+.databrickscfg
